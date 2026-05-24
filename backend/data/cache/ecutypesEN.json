@@ -1,0 +1,990 @@
+[
+  {
+    "key": "ABS",
+    "value": "ABS/ASC/DSC|Anti-lock braking system"
+  },
+  {
+    "key": "ACC",
+    "value": "ACC|Active cruise control"
+  },
+  {
+    "key": "ACP",
+    "value": "ACP|Audio control panel"
+  },
+  {
+    "key": "ACPH",
+    "value": "ACPH|Audio control panel rear"
+  },
+  {
+    "key": "AFP",
+    "value": "AFP|Active accelerator pedal"
+  },
+  {
+    "key": "AHK",
+    "value": "AHK|Rear axle kinematics"
+  },
+  {
+    "key": "AHM",
+    "value": "AHM|Trailer control module"
+  },
+  {
+    "key": "AL",
+    "value": "AL/AFS|Active front steering"
+  },
+  {
+    "key": "ALBVB",
+    "value": "ALBVB|Active backrest width adjustment - passenger"
+  },
+  {
+    "key": "ALBVF",
+    "value": "ALBVF|Active backrest width adjustment - driver"
+  },
+  {
+    "key": "ALC",
+    "value": "ALC|Adaptive light control"
+  },
+  {
+    "key": "AMP",
+    "value": "AMP|Audio amplifier"
+  },
+  {
+    "key": "APM",
+    "value": "APM|Auxiliary power module"
+  },
+  {
+    "key": "ARS",
+    "value": "ARS|Active roll stabilization"
+  },
+  {
+    "key": "ARS_H",
+    "value": "ARSH|Active roll stabilization rear"
+  },
+  {
+    "key": "ASA",
+    "value": "ASA|Active steering actuator control unit"
+  },
+  {
+    "key": "ASD",
+    "value": "ASD|Active sound design"
+  },
+  {
+    "key": "ASDA",
+    "value": "ASDA|Active sound design exterior"
+  },
+  {
+    "key": "BAT12HAD",
+    "value": "BAT12HAD|Battery unit 12V Highly automated driving"
+  },
+  {
+    "key": "BATT48",
+    "value": "BATT|Battery control unit 48V"
+  },
+  {
+    "key": "BEHO",
+    "value": "BEHO|Police / emergency module"
+  },
+  {
+    "key": "BPCM",
+    "value": "BPCM|Battery pack control module"
+  },
+  {
+    "key": "BSK",
+    "value": "BSK|Battery memory control slave"
+  },
+  {
+    "key": "CAS",
+    "value": "CAS|Car access system (immobilizer)"
+  },
+  {
+    "key": "CCCA",
+    "value": "CCC-A|Car communication computer applications"
+  },
+  {
+    "key": "CCCANT",
+    "value": "CCC-ANT|Car communication computer - antenna/tuner"
+  },
+  {
+    "key": "CCCASK",
+    "value": "CCC-ASK|Car communication computer - audio system controller"
+  },
+  {
+    "key": "CCCBO",
+    "value": "CCC-BO|Car communication computer"
+  },
+  {
+    "key": "CCU",
+    "value": "CCU|Combined charger unit"
+  },
+  {
+    "key": "CDC",
+    "value": "CDC|CD-Changer / iPod interface"
+  },
+  {
+    "key": "CDCDSP",
+    "value": "CDC/DSP|Audio CD-changer DSP"
+  },
+  {
+    "key": "CDM",
+    "value": "CDM|Coach door module"
+  },
+  {
+    "key": "CEM",
+    "value": "CEM|Clean energy module"
+  },
+  {
+    "key": "CGW",
+    "value": "CGW|CAN gateway"
+  },
+  {
+    "key": "CID",
+    "value": "CID|Central information display"
+  },
+  {
+    "key": "CIDF2",
+    "value": "CIDF2|Central information display - rear right"
+  },
+  {
+    "key": "CIDF",
+    "value": "CIDF|Central information display - rear"
+  },
+  {
+    "key": "CIM",
+    "value": "CIM|Chassis integration module"
+  },
+  {
+    "key": "CON",
+    "value": "CON/ZBE|Controller (iDrive)"
+  },
+  {
+    "key": "CPM",
+    "value": "CPM|Car pad module"
+  },
+  {
+    "key": "CSM",
+    "value": "CSM|Car sharing module"
+  },
+  {
+    "key": "CVM",
+    "value": "CVM/CTM|Convertible top module"
+  },
+  {
+    "key": "CVMS",
+    "value": "CVMS|Convertible top module"
+  },
+  {
+    "key": "DAB",
+    "value": "DAB|Digital audio broadcast (DAB) tuner"
+  },
+  {
+    "key": "DMEDDE",
+    "value": "DME/DDE|Digital motor/diesel electronics"
+  },
+  {
+    "key": "DCS",
+    "value": "DCS|Driver camera system"
+  },
+  {
+    "key": "DMEDDESLAVE",
+    "value": "DME/DDE SLAVE|Digital motor/diesel electronics (slave)"
+  },
+  {
+    "key": "DSM",
+    "value": "DSM|Parking brake / direct shifter module"
+  },
+  {
+    "key": "DWA",
+    "value": "DWA/SINE|Anti-theft alarm system / siren"
+  },
+  {
+    "key": "ECALL",
+    "value": "ECALL|E-Call"
+  },
+  {
+    "key": "EDC",
+    "value": "EDC|Electronic damping control"
+  },
+  {
+    "key": "EDCSHL",
+    "value": "EDCSHL|Electronic damping satellite - rear left"
+  },
+  {
+    "key": "EDCSHR",
+    "value": "EDCSHR|Electronic damping satellite - rear right"
+  },
+  {
+    "key": "EDCSVL",
+    "value": "EDCSVL|Electronic damping satellite - front left"
+  },
+  {
+    "key": "EDCSVR",
+    "value": "EDCSVR|Electronic damping satellite - front right"
+  },
+  {
+    "key": "EGS2",
+    "value": "EGS2|Electronic gearbox control unit II"
+  },
+  {
+    "key": "EGS",
+    "value": "EGS|Electronic gearbox control unit"
+  },
+  {
+    "key": "EHC",
+    "value": "EHC|Electronic height control"
+  },
+  {
+    "key": "EKK",
+    "value": "EKK|Electronic air contitioning compressor"
+  },
+  {
+    "key": "EKM",
+    "value": "EKM|Elektronick� modul vozidla"
+  },
+  {
+    "key": "EKPS",
+    "value": "EKPS|Electronic fuel pump"
+  },
+  {
+    "key": "ELV",
+    "value": "ELV|Electric steering column lock"
+  },
+  {
+    "key": "ARSH",
+    "value": "ARSH|Active roll stabilization rear"
+  },
+  {
+    "key": "EME",
+    "value": "EME|Electric motor electronics"
+  },
+  {
+    "key": "EME2",
+    "value": "EME2|Electric motor electronics II"
+  },
+  {
+    "key": "EME_RE",
+    "value": "EMERE|Electric motor electronics range extender"
+  },
+  {
+    "key": "EMF",
+    "value": "EMF|Electronic parking brake"
+  },
+  {
+    "key": "EMPI",
+    "value": "EMPI|Electrical motor pump inverter"
+  },
+  {
+    "key": "ENS",
+    "value": "ENS|Ethernet-switch"
+  },
+  {
+    "key": "EPS",
+    "value": "EPS|Electronic power steering"
+  },
+  {
+    "key": "EWS",
+    "value": "EWS|Electronic immobilizer"
+  },
+  {
+    "key": "FBI",
+    "value": "FBI|Flexible BUS Interface"
+  },
+  {
+    "key": "FKA",
+    "value": "FKA|Rear air conditioning"
+  },
+  {
+    "key": "FLA",
+    "value": "FLA|High-beam assistant"
+  },
+  {
+    "key": "FRM",
+    "value": "FRM|Footwell module"
+  },
+  {
+    "key": "FRR_HL",
+    "value": "FRR_HL|Full range radar version - rear left"
+  },
+  {
+    "key": "FRR_HR",
+    "value": "FRR_HR|Full range radar version - rear right"
+  },
+  {
+    "key": "FZD",
+    "value": "FZD|Function centre roof module"
+  },
+  {
+    "key": "GHAS",
+    "value": "GHAS/QSG|Rear axle control module"
+  },
+  {
+    "key": "GWS",
+    "value": "GWS|Gear selector"
+  },
+  {
+    "key": "GZAL",
+    "value": "GZAL|Targeted lighting - left"
+  },
+  {
+    "key": "GZAR",
+    "value": "GZAR|Targeted lighting - right"
+  },
+  {
+    "key": "HC",
+    "value": "HC|Heading control lane change warning"
+  },
+  {
+    "key": "HCP",
+    "value": "HCP|Hybrid control processor"
+  },
+  {
+    "key": "HKA",
+    "value": "HKA|Rear climate control"
+  },
+  {
+    "key": "HKFM",
+    "value": "HKFM|Rear functions module"
+  },
+  {
+    "key": "HKL",
+    "value": "HKL|Automatic rear-lid lift"
+  },
+  {
+    "key": "HPAD1A",
+    "value": "HPAD|High platform automated driving processor 1A"
+  },
+  {
+    "key": "HPAD1B",
+    "value": "HPAD|High platform automated driving processor 1B"
+  },
+  {
+    "key": "HPAD2A",
+    "value": "HPAD|High platform automated driving processor 2A"
+  },
+  {
+    "key": "HPAD2B",
+    "value": "HPAD|High platform automated driving processor 2B"
+  },
+  {
+    "key": "HPAD",
+    "value": "HPAD|High platform automated driving"
+  },
+  {
+    "key": "HPADSC",
+    "value": "HPADSC|High platform automated driving safety controller"
+  },
+  {
+    "key": "HPADSPP",
+    "value": "HPADSPP|High platform automated driving processor 2"
+  },
+  {
+    "key": "HSR",
+    "value": "HSR|Rear-wheel slip control"
+  },
+  {
+    "key": "HUD",
+    "value": "HUD|Head-Up-Display"
+  },
+  {
+    "key": "IBOC",
+    "value": "IBOC|In band-on channel radio"
+  },
+  {
+    "key": "IHKA",
+    "value": "IHKA|Automatic air conditioning"
+  },
+  {
+    "key": "IHKAR",
+    "value": "IHKAR|Rear automatic air conditioning"
+  },
+  {
+    "key": "IRK",
+    "value": "IRK|Interior camera"
+  },
+  {
+    "key": "JBE",
+    "value": "JBE|Junction box"
+  },
+  {
+    "key": "KAFAS",
+    "value": "KAFAS|Camera-based driver assistance system"
+  },
+  {
+    "key": "KBM",
+    "value": "KBM|Body basic module"
+  },
+  {
+    "key": "KHI",
+    "value": "KHI|Headphone-Interface"
+  },
+  {
+    "key": "KLE",
+    "value": "KLE|Universal charging extension"
+  },
+  {
+    "key": "KOMBI",
+    "value": "KOMBI|Instrument cluster"
+  },
+  {
+    "key": "LDARDH",
+    "value": "LDARDH|Light detection and ranging  - roof back"
+  },
+  {
+    "key": "LDARDL",
+    "value": "LDARDL|Light detection and ranging  - roof left"
+  },
+  {
+    "key": "LDARDR",
+    "value": "LDARDR|Light detection and ranging  - roof right"
+  },
+  {
+    "key": "LDARDV",
+    "value": "LDARDV|Light detection and ranging  - roof front"
+  },
+  {
+    "key": "LDARHL",
+    "value": "LDARHL|Light detection and ranging  - rear left"
+  },
+  {
+    "key": "LDARHR",
+    "value": "LDARHR|Light detection and ranging  - rear right"
+  },
+  {
+    "key": "LDARVL",
+    "value": "LDARVL|Light detection and ranging  - front left"
+  },
+  {
+    "key": "LDARVM",
+    "value": "LDARVM|Light detection and ranging  - front centre"
+  },
+  {
+    "key": "LDARVR",
+    "value": "LDARVR|Light detection and ranging  - front right"
+  },
+  {
+    "key": "LDMICM",
+    "value": "LDM/ICM|Longitudal dynamic management"
+  },
+  {
+    "key": "LEM",
+    "value": "LEM|Light effect manager"
+  },
+  {
+    "key": "LHML",
+    "value": "LHML|LED headlight module - left"
+  },
+  {
+    "key": "LHMR",
+    "value": "LHMR|LED headlight module - right"
+  },
+  {
+    "key": "LIM",
+    "value": "LIM|Charging module"
+  },
+  {
+    "key": "LM",
+    "value": "LM|Light module"
+  },
+  {
+    "key": "LSM",
+    "value": "LSM|Steering column memory"
+  },
+  {
+    "key": "LWS",
+    "value": "LWS|Steering angle sensor"
+  },
+  {
+    "key": "MCPA",
+    "value": "MCPA|Motor control processor A"
+  },
+  {
+    "key": "MCPB",
+    "value": "MCPB|Motor control processor B"
+  },
+  {
+    "key": "MFL",
+    "value": "MFL|Multifunction steering wheel"
+  },
+  {
+    "key": "MMC",
+    "value": "MMC|Multimedia changer"
+  },
+  {
+    "key": "MMCD",
+    "value": "MMCD|Multimedia changer DSP"
+  },
+  {
+    "key": "MMIF",
+    "value": "MMIF|Car comunication computer - rear"
+  },
+  {
+    "key": "MMIFC",
+    "value": "MMIFC|MOST/CAN-Gateway - rear"
+  },
+  {
+    "key": "MOSTGW",
+    "value": "MOSTGW|MOST/CAN-Gateway (radio)"
+  },
+  {
+    "key": "MPAD",
+    "value": "MPAD|MID platform automated driving performance processor"
+  },
+  {
+    "key": "MPADH",
+    "value": "MPADH|MID platform automated driving 4 core plus"
+  },
+  {
+    "key": "MPADHSC",
+    "value": "MPADHSC|MID platform automated driving 4 core plus safety controller"
+  },
+  {
+    "key": "MPADSSC",
+    "value": "MPADSSC|MID platform automated driving smart safety controller"
+  },
+  {
+    "key": "NAV",
+    "value": "NAV|Navigation"
+  },
+  {
+    "key": "NIV",
+    "value": "NIV|Night vision"
+  },
+  {
+    "key": "NVC",
+    "value": "NVC|Night vision camera"
+  },
+  {
+    "key": "OBC",
+    "value": "OBC|OnBoard charger"
+  },
+  {
+    "key": "OC",
+    "value": "OC|Occupant classification"
+  },
+  {
+    "key": "PCU48",
+    "value": "PCU48|Power control unit 48V"
+  },
+  {
+    "key": "PCU",
+    "value": "PCU|Power control unit"
+  },
+  {
+    "key": "PDC",
+    "value": "PDC|Park distance control"
+  },
+  {
+    "key": "PGS",
+    "value": "PGS|Passive Go system"
+  },
+  {
+    "key": "PM",
+    "value": "PM|Power module"
+  },
+  {
+    "key": "PMA",
+    "value": "PMA|Parking maneuver assistant"
+  },
+  {
+    "key": "RADIO",
+    "value": "RADIO|Radio / audio system module"
+  },
+  {
+    "key": "RAD_SAT",
+    "value": "RAD/SAT|Satellite radio / tuner module"
+  },
+  {
+    "key": "RDC",
+    "value": "RDC|Tire pressure monitoring"
+  },
+  {
+    "key": "RDME",
+    "value": "RDME|Range-extender motor electronics / hybrid interface module"
+  },
+  {
+    "key": "REM",
+    "value": "REM|Rear electronic module"
+  },
+  {
+    "key": "REMA_L",
+    "value": "REMA_L|Seat belt retractor - left"
+  },
+  {
+    "key": "REMA_R",
+    "value": "REMA_R|Seat belt retractor - right"
+  },
+  {
+    "key": "RFK",
+    "value": "RFK|Rear-view camera system"
+  },
+  {
+    "key": "RLM_1L",
+    "value": "RLM_1L|Rear light module 1 - left"
+  },
+  {
+    "key": "RLM_1R",
+    "value": "RLM_1R|Rear light module 1 -  right"
+  },
+  {
+    "key": "RLM_2L",
+    "value": "RLM_2L|Rear light module 2 - left"
+  },
+  {
+    "key": "RLM_2R",
+    "value": "RLM_2R|Rear light module 2 - right"
+  },
+  {
+    "key": "RLS",
+    "value": "RLS|Rain, light, and solar sensor"
+  },
+  {
+    "key": "RSE",
+    "value": "RSE|Rear seat entertainment"
+  },
+  {
+    "key": "RSE_HL",
+    "value": "RSE_HL|Smart monitor - rear left"
+  },
+  {
+    "key": "RSE_HM",
+    "value": "RSE_HM|Smart monitor - rear centre"
+  },
+  {
+    "key": "RSE_HR",
+    "value": "RSE_HR|Smart monitor - rear right"
+  },
+  {
+    "key": "SAF",
+    "value": "SAF|Semi-active suspension"
+  },
+  {
+    "key": "SAS",
+    "value": "SAS|Special equipment controller"
+  },
+  {
+    "key": "SASL",
+    "value": "SASL|Satellite A-pillar - left"
+  },
+  {
+    "key": "SAS2",
+    "value": "SAS2|Special equipment driver assistance"
+  },
+  {
+    "key": "SASR",
+    "value": "SASR|Satellite A-pillar - right"
+  },
+  {
+    "key": "SBA",
+    "value": "SBA|Sensotronic brake actuation"
+  },
+  {
+    "key": "SBSL",
+    "value": "SBSL|Satellite B-pillar - left"
+  },
+  {
+    "key": "SBSR",
+    "value": "SBSR|Satellite B-pillar - right"
+  },
+  {
+    "key": "SCR",
+    "value": "SCR|Selective catalytic reduction"
+  },
+  {
+    "key": "SEC",
+    "value": "SEC|Security vehicle module"
+  },
+  {
+    "key": "SECUR",
+    "value": "SECUR|Security module"
+  },
+  {
+    "key": "SFZ",
+    "value": "SFZ|Satellite vehicle centre"
+  },
+  {
+    "key": "SGE48",
+    "value": "SGE48|Starter generator"
+  },
+  {
+    "key": "SGE",
+    "value": "SGE|Starter generator"
+  },
+  {
+    "key": "SHD",
+    "value": "SHD|Roof unit, slide/tilt sunroof"
+  },
+  {
+    "key": "SHZH",
+    "value": "SHZH|Fuel powered external heater"
+  },
+  {
+    "key": "SINE",
+    "value": "SINE|Siren and tilt alarm sensor"
+  },
+  {
+    "key": "SM",
+    "value": "SM|Seat memory"
+  },
+  {
+    "key": "SMBF",
+    "value": "SMBF|Seat memory passenger"
+  },
+  {
+    "key": "SMBFH",
+    "value": "SMBFH|Seat memory rear passenger"
+  },
+  {
+    "key": "SME",
+    "value": "SME|Memory management electronics"
+  },
+  {
+    "key": "SMES1",
+    "value": "SMES1|Memory management electronics 1"
+  },
+  {
+    "key": "SMES2",
+    "value": "SMES2|Memory management electronics 2"
+  },
+  {
+    "key": "SMFA",
+    "value": "SMFA|Seat memory driver"
+  },
+  {
+    "key": "SMFAH",
+    "value": "SMFAH|Seat memory rear driver"
+  },
+  {
+    "key": "SPM",
+    "value": "SPM|Mirror passenger door"
+  },
+  {
+    "key": "SPNMHL",
+    "value": "SPNMHL|Seat pneumatic module - rear left"
+  },
+  {
+    "key": "SPNMHR",
+    "value": "SPNMHR|Seat pneumatic module - rear right"
+  },
+  {
+    "key": "SPNMVL",
+    "value": "SPNMVL|Seat pneumatic module - front left"
+  },
+  {
+    "key": "SPNMVR",
+    "value": "SPNMVR|Seat pneumatic module - front right"
+  },
+  {
+    "key": "SRS",
+    "value": "SRS|Airbag supplementary restraint system"
+  },
+  {
+    "key": "SRRECU",
+    "value": "SRRECU|Short range radar"
+  },
+  {
+    "key": "SRR_HL",
+    "value": "SRR_HL|Short range radar - rear left"
+  },
+  {
+    "key": "SRR_HR",
+    "value": "SRR_HR|Short range radar - rear right"
+  },
+  {
+    "key": "SRR_L",
+    "value": "SRR_L|Short range radar - left"
+  },
+  {
+    "key": "SRR_R",
+    "value": "SRR_R|Short range radar - right"
+  },
+  {
+    "key": "SRR_VL",
+    "value": "SRR_VL|Short range radar - front left"
+  },
+  {
+    "key": "SRR_VR",
+    "value": "SRR_VR|Short range radar - front right"
+  },
+  {
+    "key": "SSFA",
+    "value": "SSFA|Airbag satellite driver seat"
+  },
+  {
+    "key": "SSH",
+    "value": "SSH|Airbag satellite rear seat"
+  },
+  {
+    "key": "STVL",
+    "value": "STVL|Airbag satellite - front left door"
+  },
+  {
+    "key": "STVR",
+    "value": "STVR|Airbag satellite - front right door"
+  },
+  {
+    "key": "SVS",
+    "value": "SVS|Speech processing system"
+  },
+  {
+    "key": "SVT",
+    "value": "SVT|Servotronic (electronic power steering)"
+  },
+  {
+    "key": "SZL",
+    "value": "SZL|Switch module steering column"
+  },
+  {
+    "key": "SZM",
+    "value": "SZM|Switch module central"
+  },
+  {
+    "key": "SZMF",
+    "value": "SZMF|Switch module central - rear"
+  },
+  {
+    "key": "TBX",
+    "value": "TBX|Touchbox"
+  },
+  {
+    "key": "TCUULF",
+    "value": "TCU/ULF|Telematic control unit"
+  },
+  {
+    "key": "TEE1",
+    "value": "TEE|Traction e-machine electronics"
+  },
+  {
+    "key": "TEE2",
+    "value": "TEE2|Traction e-machine electronics 2"
+  },
+  {
+    "key": "TFE",
+    "value": "TFE|Tank electronics"
+  },
+  {
+    "key": "TMBF",
+    "value": "TMBF|Door control module - passenger"
+  },
+  {
+    "key": "TMBFH",
+    "value": "TMBFH|Door control module - passenger rear"
+  },
+  {
+    "key": "TMFA",
+    "value": "TMFA|Door control module - driver"
+  },
+  {
+    "key": "TMFAH",
+    "value": "TMFAH|Door control module - driver rear"
+  },
+  {
+    "key": "TMSL",
+    "value": "TMSL|Driver module headlight - left"
+  },
+  {
+    "key": "TMSR",
+    "value": "TMSR|Driver module headlight - right"
+  },
+  {
+    "key": "TRSVC",
+    "value": "TRSVC|Top, rear, sideview camera"
+  },
+  {
+    "key": "UEB",
+    "value": "UEB|Roll-over sensor"
+  },
+  {
+    "key": "UP_FPP",
+    "value": "UP_FPP|Urban Pilot Computing Processor"
+  },
+  {
+    "key": "UP_SC",
+    "value": "UP_SC|Urban Pilot Safety Controller"
+  },
+  {
+    "key": "UP_SPP",
+    "value": "UP_SPP|Urban Pilot Computing Processor 2"
+  },
+  {
+    "key": "USS",
+    "value": "USS|Ultrasonic side sensors"
+  },
+  {
+    "key": "VGS",
+    "value": "VGS|Transfer case control unit"
+  },
+  {
+    "key": "VANOS",
+    "value": "VANOS"
+  },
+  {
+    "key": "VGSH",
+    "value": "VGSH|Vehicle sound generator rear"
+  },
+  {
+    "key": "VID",
+    "value": "VID/TVM|Video module / TV module"
+  },
+  {
+    "key": "VIP",
+    "value": "VIP|Virtual integration platform"
+  },
+  {
+    "key": "VSW",
+    "value": "VSW|Video switch"
+  },
+  {
+    "key": "VVT_B1",
+    "value": "VVT_B1|Variable valve timing bank 1"
+  },
+  {
+    "key": "VVT_B2",
+    "value": "VVT_B2|Variable valve timing bank 2"
+  },
+  {
+    "key": "WCA_H",
+    "value": "WCA_H|Wireless charging - rear"
+  },
+  {
+    "key": "WCA_V",
+    "value": "WCA_V|Wireless charging - front"
+  },
+  {
+    "key": "WIM",
+    "value": "WIM|Wiper motor module"
+  },
+  {
+    "key": "XENONL",
+    "value": "XENONL|Xenon light - left"
+  },
+  {
+    "key": "XENONR",
+    "value": "XENONR|Xenon light - right"
+  },
+  {
+    "key": "ZBEF",
+    "value": "ZBEF|Controller (iDrive) - rear"
+  },
+  {
+    "key": "ZFE",
+    "value": "ZFE|Central chassis electronics basic"
+  },
+  {
+    "key": "ZGM",
+    "value": "ZGW/ZGM/KGM|Central gateway module"
+  },
+  {
+    "key": "ZHZ",
+    "value": "ZHZ|Additional heater"
+  },
+  {
+    "key": "ZINS",
+    "value": "ZINS|Additional instruments chronometer"
+  },
+  {
+    "key": "ZKE",
+    "value": "ZKE|Central chassis module"
+  },
+  {
+    "key": "ZV",
+    "value": "ZV|Central module"
+  }
+]

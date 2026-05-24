@@ -1,0 +1,310 @@
+[
+  {
+    "key": "aC",
+    "value": "A/C"
+  },
+  {
+    "key": "automaticClimateControlEquipment",
+    "value": "Automatic climate control, equipment"
+  },
+  {
+    "key": "boschBbNumber",
+    "value": "Bosch BB number"
+  },
+  {
+    "key": "busIndex",
+    "value": "BUS: index"
+  },
+  {
+    "key": "cameraSerialNumber",
+    "value": "Camera serial number"
+  },
+  {
+    "key": "chassisNumber",
+    "value": "Chassis number"
+  },
+  {
+    "key": "chassisNumberFromController",
+    "value": "Chassis number from controller"
+  },
+  {
+    "key": "codingIndex",
+    "value": "Coding index"
+  },
+  {
+    "key": "controlModuleRecognition",
+    "value": "Control-module recognition"
+  },
+  {
+    "key": "controlModuleSerialNumber",
+    "value": "Control module serial number"
+  },
+  {
+    "key": "controlUnitSerialNumber",
+    "value": "Control unit serial number"
+  },
+  {
+    "key": "countrySpecificEquipment",
+    "value": "Country-specific equipment"
+  },
+  {
+    "key": "cruiseControl",
+    "value": "Cruise control"
+  },
+  {
+    "key": "dataReference",
+    "value": "Data reference"
+  },
+  {
+    "key": "dataStatus",
+    "value": "Data status"
+  },
+  {
+    "key": "dataVersionNumber",
+    "value": "Data version number"
+  },
+  {
+    "key": "dataVersionPartNumber",
+    "value": "Data version part number"
+  },
+  {
+    "key": "dateOfManufacture",
+    "value": "Date of manufacture"
+  },
+  {
+    "key": "dateOfManufactureDay",
+    "value": "Date of manufacture, day"
+  },
+  {
+    "key": "dateOfManufactureMonth",
+    "value": "Date of manufacture, month"
+  },
+  {
+    "key": "dateOfProduction",
+    "value": "Date of production"
+  },
+  {
+    "key": "dayOfProduction",
+    "value": "Day of production"
+  },
+  {
+    "key": "dayOfProductionRls",
+    "value": "Day of production RLS"
+  },
+  {
+    "key": "diagnosIndex",
+    "value": "Diagnos index"
+  },
+  {
+    "key": "diagnosIndexRls",
+    "value": "Diagnos index RLS"
+  },
+  {
+    "key": "driveInstalled",
+    "value": "Drive installed"
+  },
+  {
+    "key": "ecuManufacturerSPartNumber",
+    "value": "ECU manufacturer's part number"
+  },
+  {
+    "key": "ecuManufacturerSSoftwareVersion",
+    "value": "ECU manufacturer's software version"
+  },
+  {
+    "key": "electricFanControl",
+    "value": "Electric fan control"
+  },
+  {
+    "key": "enginePower",
+    "value": "Engine power"
+  },
+  {
+    "key": "flashVersionNumber",
+    "value": "Flash version number"
+  },
+  {
+    "key": "frontSensorNumber",
+    "value": "Front sensor number"
+  },
+  {
+    "key": "fuelType",
+    "value": "Fuel type"
+  },
+  {
+    "key": "hardwareNumber",
+    "value": "Hardware number"
+  },
+  {
+    "key": "hardwarePartNumber",
+    "value": "Hardware part number"
+  },
+  {
+    "key": "hardwareVersion",
+    "value": "Hardware version"
+  },
+  {
+    "key": "hardwareVersionNumber",
+    "value": "Hardware version number"
+  },
+  {
+    "key": "hudManufacturerNumberHud",
+    "value": "HUD Manufacturer number [HUD]"
+  },
+  {
+    "key": "hwPartNumber",
+    "value": "HW part number"
+  },
+  {
+    "key": "identificationControlModuleVariant",
+    "value": "Identification control module variant"
+  },
+  {
+    "key": "ledHeadlightLeftHardwareNumber",
+    "value": "LED-headlight left hardware number"
+  },
+  {
+    "key": "ledHeadlightLeftManufacturerCode",
+    "value": "LED-headlight left manufacturer code"
+  },
+  {
+    "key": "ledHeadlightLeftSerialNumberForTms",
+    "value": "LED-headlight left serial number for TMS"
+  },
+  {
+    "key": "ledHeadlightRightHardwareNumber",
+    "value": "LED-headlight right Hardware number"
+  },
+  {
+    "key": "ledHeadlightRightSerialNumberForTms",
+    "value": "LED-headlight right Serial number for TMS"
+  },
+  {
+    "key": "logisticNumber",
+    "value": "Logistic number"
+  },
+  {
+    "key": "manufacturerPartNumber",
+    "value": "Manufacturer part number"
+  },
+  {
+    "key": "mechanicVersionNumber",
+    "value": "Mechanic version number"
+  },
+  {
+    "key": "opticsVersionNumber",
+    "value": "Optics version number"
+  },
+  {
+    "key": "partNumber",
+    "value": "Part number"
+  },
+  {
+    "key": "partNumberRls",
+    "value": "Part number RLS"
+  },
+  {
+    "key": "powerWindowDriverSideSupplier",
+    "value": "power window driver side supplier"
+  },
+  {
+    "key": "powerWindowPassengerSideSupplier",
+    "value": "power window passenger side Supplier"
+  },
+  {
+    "key": "powerWindowRearDriverSideSupplier",
+    "value": "power window rear driver side Supplier"
+  },
+  {
+    "key": "powerWindowRearPassengerSideSupplier",
+    "value": "power window rear passenger side Supplier"
+  },
+  {
+    "key": "programReference",
+    "value": "Program reference"
+  },
+  {
+    "key": "rearSensorNumber",
+    "value": "Rear sensor number"
+  },
+  {
+    "key": "rightLedHeadlightManufacturerCode",
+    "value": "right LED-headlight manufacturer Code"
+  },
+  {
+    "key": "serialNumber",
+    "value": "Serial number"
+  },
+  {
+    "key": "softwareCode",
+    "value": "Software Code"
+  },
+  {
+    "key": "softwareVersion",
+    "value": "Software version"
+  },
+  {
+    "key": "softwareVersionNumber",
+    "value": "Software version number"
+  },
+  {
+    "key": "supplier",
+    "value": "Supplier"
+  },
+  {
+    "key": "supplierRls",
+    "value": "Supplier RLS"
+  },
+  {
+    "key": "systemName",
+    "value": "System name"
+  },
+  {
+    "key": "systemVariant",
+    "value": "System variant"
+  },
+  {
+    "key": "temicProductionData",
+    "value": "Temic production data"
+  },
+  {
+    "key": "transmission",
+    "value": "Transmission"
+  },
+  {
+    "key": "variantIndex",
+    "value": "Variant index"
+  },
+  {
+    "key": "variantIndexRls",
+    "value": "Variant index RLS"
+  },
+  {
+    "key": "vehicleTypeEncoding",
+    "value": "Vehicle type encoding"
+  },
+  {
+    "key": "versionName",
+    "value": "Version name"
+  },
+  {
+    "key": "versionOfProgram",
+    "value": "Version of program"
+  },
+  {
+    "key": "versionTimeStamp",
+    "value": "Version time stamp"
+  },
+  {
+    "key": "vin",
+    "value": "VIN"
+  },
+  {
+    "key": "vin1112",
+    "value": "VIN 11-12"
+  },
+  {
+    "key": "vin1317",
+    "value": "VIN 13-17"
+  }
+]

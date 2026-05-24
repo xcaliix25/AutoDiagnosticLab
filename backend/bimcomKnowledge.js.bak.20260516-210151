@@ -1,0 +1,134 @@
+﻿import fs from "fs"
+import path from "path"
+
+const ROOT = path.resolve("../bimcom-data")
+
+function walkFiles(dir) {
+  const out = []
+
+  for (const item of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, item.name)
+
+    if (item.isDirectory()) out.push(...walkFiles(full))
+    else out.push(full)
+  }
+
+  return out
+}
+
+function parseLngFile(content) {
+  return content
+    .split(/\r?\n/)
+    .filter(Boolean)
+    .map((line) => {
+      const [left = "", ...rest] = line.split("=")
+      return {
+        key: left.trim(),
+        value: rest.join("=").trim()
+      }
+    })
+    .filter((row) => row.key || row.value)
+}
+
+function getKind(relative) {
+  const lower = relative.toLowerCase()
+
+  if (lower.endsWith(".lng")) return "language-map"
+  if (lower.endsWith(".dat")) return "binary-database"
+  if (lower.endsWith(".url")) return "web-reference"
+  if (lower.endsWith(".json")) return "inventory"
+  return "unknown"
+}
+
+export function loadBimcomKnowledge() {
+  const allFiles = walkFiles(ROOT)
+  const files = {}
+  const inventory = []
+
+  const stats = {
+    totalFiles: 0,
+    totalEntries: 0,
+    lngFiles: 0,
+    datFiles: 0,
+    urlFiles: 0,
+    jsonFiles: 0
+  }
+
+  for (const full of allFiles) {
+    const relative = path.relative(ROOT, full).replaceAll("\\", "/")
+    const ext = path.extname(full).toLowerCase()
+    const stat = fs.statSync(full)
+
+    stats.totalFiles++
+
+    if (ext === ".lng") stats.lngFiles++
+    if (ext === ".dat") stats.datFiles++
+    if (ext === ".url") stats.urlFiles++
+    if (ext === ".json") stats.jsonFiles++
+
+    const item = {
+      name: relative,
+      extension: ext,
+      kind: getKind(relative),
+      bytes: stat.size,
+      modifiedAt: stat.mtime.toISOString(),
+      entries: 0
+    }
+
+    if (ext === ".lng") {
+      try {
+        const raw = fs.readFileSync(full, "utf8")
+        const parsed = parseLngFile(raw)
+
+        files[relative] = parsed
+        item.entries = parsed.length
+        stats.totalEntries += parsed.length
+      } catch (err) {
+        item.error = err.message
+      }
+    }
+
+    inventory.push(item)
+  }
+
+  return { stats, inventory, files }
+}
+
+export function searchBimcomKnowledge(query = "") {
+  const q = String(query || "").trim().toLowerCase()
+  const knowledge = loadBimcomKnowledge()
+
+  if (!q) {
+    return {
+      query: q,
+      count: 0,
+      results: []
+    }
+  }
+
+  const results = []
+
+  for (const [file, entries] of Object.entries(knowledge.files)) {
+    for (const entry of entries) {
+      const haystack = `${entry.key} ${entry.value}`.toLowerCase()
+
+      if (haystack.includes(q)) {
+        results.push({
+          file,
+          key: entry.key,
+          value: entry.value
+        })
+      }
+
+      if (results.length >= 250) break
+    }
+
+    if (results.length >= 250) break
+  }
+
+  return {
+    query: q,
+    count: results.length,
+    results
+  }
+}

@@ -1,0 +1,63 @@
+﻿import { dbQuery } from "./db.js"
+
+export async function searchKnowledgeDb(q = "", limit = 50) {
+  const rows = await dbQuery(`
+    SELECT
+      source_file,
+      domain,
+      capability_types,
+      entry_key,
+      entry_value
+    FROM knowledge_entries
+    WHERE
+      to_tsvector(
+        'simple',
+        coalesce(entry_key,'') || ' ' || coalesce(entry_value,'')
+      ) @@ plainto_tsquery('simple', $1)
+    ORDER BY domain ASC
+    LIMIT $2
+  `, [q, limit])
+
+  return {
+    query: q,
+    count: rows.length,
+    results: rows
+  }
+}
+
+export async function listCapabilities(limit = 200) {
+  return dbQuery(`
+    SELECT
+      capability_type,
+      capability_key,
+      label,
+      safety_level
+    FROM ecu_capabilities
+    ORDER BY capability_type ASC
+    LIMIT $1
+  `, [limit])
+}
+
+export async function listEcuModules(limit = 200) {
+  return dbQuery(`
+    SELECT
+      code,
+      name,
+      description
+    FROM ecu_modules
+    ORDER BY code ASC
+    LIMIT $1
+  `, [limit])
+}
+
+export async function listMeasurements(limit = 200) {
+  return dbQuery(`
+    SELECT
+      measurement_key,
+      label,
+      category
+    FROM measurement_definitions
+    ORDER BY measurement_key ASC
+    LIMIT $1
+  `, [limit])
+}

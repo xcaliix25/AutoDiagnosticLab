@@ -1,0 +1,2225 @@
+[
+  {
+    "ecu_code": "ABS",
+    "variant_key": "ABS",
+    "display_name": "ABS/ASC/DSC",
+    "description": "Anti-lock braking system",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ACC",
+    "variant_key": "ACC",
+    "display_name": "ACC",
+    "description": "Active cruise control",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ACP",
+    "variant_key": "ACP",
+    "display_name": "ACP",
+    "description": "Audio control panel",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ACPH",
+    "variant_key": "ACPH",
+    "display_name": "ACPH",
+    "description": "Audio control panel rear",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "AFP",
+    "variant_key": "AFP",
+    "display_name": "AFP",
+    "description": "Active accelerator pedal",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "AHK",
+    "variant_key": "AHK",
+    "display_name": "AHK",
+    "description": "Rear axle kinematics",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "AHM",
+    "variant_key": "AHM",
+    "display_name": "AHM",
+    "description": "Trailer control module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "AL",
+    "variant_key": "AL",
+    "display_name": "AL/AFS",
+    "description": "Active front steering",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ALBVB",
+    "variant_key": "ALBVB",
+    "display_name": "ALBVB",
+    "description": "Active backrest width adjustment - passenger",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ALBVF",
+    "variant_key": "ALBVF",
+    "display_name": "ALBVF",
+    "description": "Active backrest width adjustment - driver",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ALC",
+    "variant_key": "ALC",
+    "display_name": "ALC",
+    "description": "Adaptive light control",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "AMP",
+    "variant_key": "AMP",
+    "display_name": "AMP",
+    "description": "Audio amplifier",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "APM",
+    "variant_key": "APM",
+    "display_name": "APM",
+    "description": "Auxiliary power module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ARS",
+    "variant_key": "ARS",
+    "display_name": "ARS",
+    "description": "Active roll stabilization",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ARS_H",
+    "variant_key": "ARS_H",
+    "display_name": "ARSH",
+    "description": "Active roll stabilization rear",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ASA",
+    "variant_key": "ASA",
+    "display_name": "ASA",
+    "description": "Active steering actuator control unit",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ASD",
+    "variant_key": "ASD",
+    "display_name": "ASD",
+    "description": "Active sound design",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ASDA",
+    "variant_key": "ASDA",
+    "display_name": "ASDA",
+    "description": "Active sound design exterior",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "BAT12HAD",
+    "variant_key": "BAT12HAD",
+    "display_name": "BAT12HAD",
+    "description": "Battery unit 12V Highly automated driving",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "BATT48",
+    "variant_key": "BATT48",
+    "display_name": "BATT",
+    "description": "Battery control unit 48V",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "BEHO",
+    "variant_key": "BEHO",
+    "display_name": "BEHO",
+    "description": "Police / emergency module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "BPCM",
+    "variant_key": "BPCM",
+    "display_name": "BPCM",
+    "description": "Battery pack control module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "BSK",
+    "variant_key": "BSK",
+    "display_name": "BSK",
+    "description": "Battery memory control slave",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CAS",
+    "variant_key": "CAS",
+    "display_name": "CAS",
+    "description": "Car access system (immobilizer)",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CCCA",
+    "variant_key": "CCCA",
+    "display_name": "CCC-A",
+    "description": "Car communication computer applications",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CCCANT",
+    "variant_key": "CCCANT",
+    "display_name": "CCC-ANT",
+    "description": "Car communication computer - antenna/tuner",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CCCASK",
+    "variant_key": "CCCASK",
+    "display_name": "CCC-ASK",
+    "description": "Car communication computer - audio system controller",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CCCBO",
+    "variant_key": "CCCBO",
+    "display_name": "CCC-BO",
+    "description": "Car communication computer",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CCU",
+    "variant_key": "CCU",
+    "display_name": "CCU",
+    "description": "Combined charger unit",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CDC",
+    "variant_key": "CDC",
+    "display_name": "CDC",
+    "description": "CD-Changer / iPod interface",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CDCDSP",
+    "variant_key": "CDCDSP",
+    "display_name": "CDC/DSP",
+    "description": "Audio CD-changer DSP",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CDM",
+    "variant_key": "CDM",
+    "display_name": "CDM",
+    "description": "Coach door module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CEM",
+    "variant_key": "CEM",
+    "display_name": "CEM",
+    "description": "Clean energy module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CGW",
+    "variant_key": "CGW",
+    "display_name": "CGW",
+    "description": "CAN gateway",
+    "vendor": "unknown",
+    "protocol": "CAN",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CID",
+    "variant_key": "CID",
+    "display_name": "CID",
+    "description": "Central information display",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CIDF2",
+    "variant_key": "CIDF2",
+    "display_name": "CIDF2",
+    "description": "Central information display - rear right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CIDF",
+    "variant_key": "CIDF",
+    "display_name": "CIDF",
+    "description": "Central information display - rear",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CIM",
+    "variant_key": "CIM",
+    "display_name": "CIM",
+    "description": "Chassis integration module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CON",
+    "variant_key": "CON",
+    "display_name": "CON/ZBE",
+    "description": "Controller (iDrive)",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CPM",
+    "variant_key": "CPM",
+    "display_name": "CPM",
+    "description": "Car pad module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CSM",
+    "variant_key": "CSM",
+    "display_name": "CSM",
+    "description": "Car sharing module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CVM",
+    "variant_key": "CVM",
+    "display_name": "CVM/CTM",
+    "description": "Convertible top module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "CVMS",
+    "variant_key": "CVMS",
+    "display_name": "CVMS",
+    "description": "Convertible top module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "DAB",
+    "variant_key": "DAB",
+    "display_name": "DAB",
+    "description": "Digital audio broadcast (DAB) tuner",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "DMEDDE",
+    "variant_key": "DMEDDE",
+    "display_name": "DME/DDE",
+    "description": "Digital motor/diesel electronics",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "DCS",
+    "variant_key": "DCS",
+    "display_name": "DCS",
+    "description": "Driver camera system",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "DMEDDESLAVE",
+    "variant_key": "DMEDDESLAVE",
+    "display_name": "DME/DDE SLAVE",
+    "description": "Digital motor/diesel electronics (slave)",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "DSM",
+    "variant_key": "DSM",
+    "display_name": "DSM",
+    "description": "Parking brake / direct shifter module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "DWA",
+    "variant_key": "DWA",
+    "display_name": "DWA/SINE",
+    "description": "Anti-theft alarm system / siren",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ECALL",
+    "variant_key": "ECALL",
+    "display_name": "ECALL",
+    "description": "E-Call",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EDC",
+    "variant_key": "EDC",
+    "display_name": "EDC",
+    "description": "Electronic damping control",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EDCSHL",
+    "variant_key": "EDCSHL",
+    "display_name": "EDCSHL",
+    "description": "Electronic damping satellite - rear left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EDCSHR",
+    "variant_key": "EDCSHR",
+    "display_name": "EDCSHR",
+    "description": "Electronic damping satellite - rear right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EDCSVL",
+    "variant_key": "EDCSVL",
+    "display_name": "EDCSVL",
+    "description": "Electronic damping satellite - front left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EDCSVR",
+    "variant_key": "EDCSVR",
+    "display_name": "EDCSVR",
+    "description": "Electronic damping satellite - front right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EGS2",
+    "variant_key": "EGS2",
+    "display_name": "EGS2",
+    "description": "Electronic gearbox control unit II",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EGS",
+    "variant_key": "EGS",
+    "display_name": "EGS",
+    "description": "Electronic gearbox control unit",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EHC",
+    "variant_key": "EHC",
+    "display_name": "EHC",
+    "description": "Electronic height control",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EKK",
+    "variant_key": "EKK",
+    "display_name": "EKK",
+    "description": "Electronic air contitioning compressor",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EKM",
+    "variant_key": "EKM",
+    "display_name": "EKM",
+    "description": "Elektronick� modul vozidla",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EKPS",
+    "variant_key": "EKPS",
+    "display_name": "EKPS",
+    "description": "Electronic fuel pump",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ELV",
+    "variant_key": "ELV",
+    "display_name": "ELV",
+    "description": "Electric steering column lock",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ARSH",
+    "variant_key": "ARSH",
+    "display_name": "ARSH",
+    "description": "Active roll stabilization rear",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EME",
+    "variant_key": "EME",
+    "display_name": "EME",
+    "description": "Electric motor electronics",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EME2",
+    "variant_key": "EME2",
+    "display_name": "EME2",
+    "description": "Electric motor electronics II",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EME_RE",
+    "variant_key": "EME_RE",
+    "display_name": "EMERE",
+    "description": "Electric motor electronics range extender",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EMF",
+    "variant_key": "EMF",
+    "display_name": "EMF",
+    "description": "Electronic parking brake",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EMPI",
+    "variant_key": "EMPI",
+    "display_name": "EMPI",
+    "description": "Electrical motor pump inverter",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ENS",
+    "variant_key": "ENS",
+    "display_name": "ENS",
+    "description": "Ethernet-switch",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EPS",
+    "variant_key": "EPS",
+    "display_name": "EPS",
+    "description": "Electronic power steering",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "EWS",
+    "variant_key": "EWS",
+    "display_name": "EWS",
+    "description": "Electronic immobilizer",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "FBI",
+    "variant_key": "FBI",
+    "display_name": "FBI",
+    "description": "Flexible BUS Interface",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "FKA",
+    "variant_key": "FKA",
+    "display_name": "FKA",
+    "description": "Rear air conditioning",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "FLA",
+    "variant_key": "FLA",
+    "display_name": "FLA",
+    "description": "High-beam assistant",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "FRM",
+    "variant_key": "FRM",
+    "display_name": "FRM",
+    "description": "Footwell module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "FRR_HL",
+    "variant_key": "FRR_HL",
+    "display_name": "FRR_HL",
+    "description": "Full range radar version - rear left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "FRR_HR",
+    "variant_key": "FRR_HR",
+    "display_name": "FRR_HR",
+    "description": "Full range radar version - rear right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "FZD",
+    "variant_key": "FZD",
+    "display_name": "FZD",
+    "description": "Function centre roof module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "GHAS",
+    "variant_key": "GHAS",
+    "display_name": "GHAS/QSG",
+    "description": "Rear axle control module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "GWS",
+    "variant_key": "GWS",
+    "display_name": "GWS",
+    "description": "Gear selector",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "GZAL",
+    "variant_key": "GZAL",
+    "display_name": "GZAL",
+    "description": "Targeted lighting - left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "GZAR",
+    "variant_key": "GZAR",
+    "display_name": "GZAR",
+    "description": "Targeted lighting - right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "HC",
+    "variant_key": "HC",
+    "display_name": "HC",
+    "description": "Heading control lane change warning",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "HCP",
+    "variant_key": "HCP",
+    "display_name": "HCP",
+    "description": "Hybrid control processor",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "HKA",
+    "variant_key": "HKA",
+    "display_name": "HKA",
+    "description": "Rear climate control",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "HKFM",
+    "variant_key": "HKFM",
+    "display_name": "HKFM",
+    "description": "Rear functions module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "HKL",
+    "variant_key": "HKL",
+    "display_name": "HKL",
+    "description": "Automatic rear-lid lift",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "HPAD1A",
+    "variant_key": "HPAD1A",
+    "display_name": "HPAD",
+    "description": "High platform automated driving processor 1A",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "HPAD1B",
+    "variant_key": "HPAD1B",
+    "display_name": "HPAD",
+    "description": "High platform automated driving processor 1B",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "HPAD2A",
+    "variant_key": "HPAD2A",
+    "display_name": "HPAD",
+    "description": "High platform automated driving processor 2A",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "HPAD2B",
+    "variant_key": "HPAD2B",
+    "display_name": "HPAD",
+    "description": "High platform automated driving processor 2B",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "HPAD",
+    "variant_key": "HPAD",
+    "display_name": "HPAD",
+    "description": "High platform automated driving",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "HPADSC",
+    "variant_key": "HPADSC",
+    "display_name": "HPADSC",
+    "description": "High platform automated driving safety controller",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "HPADSPP",
+    "variant_key": "HPADSPP",
+    "display_name": "HPADSPP",
+    "description": "High platform automated driving processor 2",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "HSR",
+    "variant_key": "HSR",
+    "display_name": "HSR",
+    "description": "Rear-wheel slip control",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "HUD",
+    "variant_key": "HUD",
+    "display_name": "HUD",
+    "description": "Head-Up-Display",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "IBOC",
+    "variant_key": "IBOC",
+    "display_name": "IBOC",
+    "description": "In band-on channel radio",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "IHKA",
+    "variant_key": "IHKA",
+    "display_name": "IHKA",
+    "description": "Automatic air conditioning",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "IHKAR",
+    "variant_key": "IHKAR",
+    "display_name": "IHKAR",
+    "description": "Rear automatic air conditioning",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "IRK",
+    "variant_key": "IRK",
+    "display_name": "IRK",
+    "description": "Interior camera",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "JBE",
+    "variant_key": "JBE",
+    "display_name": "JBE",
+    "description": "Junction box",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "KAFAS",
+    "variant_key": "KAFAS",
+    "display_name": "KAFAS",
+    "description": "Camera-based driver assistance system",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "KBM",
+    "variant_key": "KBM",
+    "display_name": "KBM",
+    "description": "Body basic module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "KHI",
+    "variant_key": "KHI",
+    "display_name": "KHI",
+    "description": "Headphone-Interface",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "KLE",
+    "variant_key": "KLE",
+    "display_name": "KLE",
+    "description": "Universal charging extension",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "KOMBI",
+    "variant_key": "KOMBI",
+    "display_name": "KOMBI",
+    "description": "Instrument cluster",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "LDARDH",
+    "variant_key": "LDARDH",
+    "display_name": "LDARDH",
+    "description": "Light detection and ranging  - roof back",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "LDARDL",
+    "variant_key": "LDARDL",
+    "display_name": "LDARDL",
+    "description": "Light detection and ranging  - roof left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "LDARDR",
+    "variant_key": "LDARDR",
+    "display_name": "LDARDR",
+    "description": "Light detection and ranging  - roof right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "LDARDV",
+    "variant_key": "LDARDV",
+    "display_name": "LDARDV",
+    "description": "Light detection and ranging  - roof front",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "LDARHL",
+    "variant_key": "LDARHL",
+    "display_name": "LDARHL",
+    "description": "Light detection and ranging  - rear left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "LDARHR",
+    "variant_key": "LDARHR",
+    "display_name": "LDARHR",
+    "description": "Light detection and ranging  - rear right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "LDARVL",
+    "variant_key": "LDARVL",
+    "display_name": "LDARVL",
+    "description": "Light detection and ranging  - front left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "LDARVM",
+    "variant_key": "LDARVM",
+    "display_name": "LDARVM",
+    "description": "Light detection and ranging  - front centre",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "LDARVR",
+    "variant_key": "LDARVR",
+    "display_name": "LDARVR",
+    "description": "Light detection and ranging  - front right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "LDMICM",
+    "variant_key": "LDMICM",
+    "display_name": "LDM/ICM",
+    "description": "Longitudal dynamic management",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "LEM",
+    "variant_key": "LEM",
+    "display_name": "LEM",
+    "description": "Light effect manager",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "LHML",
+    "variant_key": "LHML",
+    "display_name": "LHML",
+    "description": "LED headlight module - left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "LHMR",
+    "variant_key": "LHMR",
+    "display_name": "LHMR",
+    "description": "LED headlight module - right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "LIM",
+    "variant_key": "LIM",
+    "display_name": "LIM",
+    "description": "Charging module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "LM",
+    "variant_key": "LM",
+    "display_name": "LM",
+    "description": "Light module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "LSM",
+    "variant_key": "LSM",
+    "display_name": "LSM",
+    "description": "Steering column memory",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "LWS",
+    "variant_key": "LWS",
+    "display_name": "LWS",
+    "description": "Steering angle sensor",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "MCPA",
+    "variant_key": "MCPA",
+    "display_name": "MCPA",
+    "description": "Motor control processor A",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "MCPB",
+    "variant_key": "MCPB",
+    "display_name": "MCPB",
+    "description": "Motor control processor B",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "MFL",
+    "variant_key": "MFL",
+    "display_name": "MFL",
+    "description": "Multifunction steering wheel",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "MMC",
+    "variant_key": "MMC",
+    "display_name": "MMC",
+    "description": "Multimedia changer",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "MMCD",
+    "variant_key": "MMCD",
+    "display_name": "MMCD",
+    "description": "Multimedia changer DSP",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "MMIF",
+    "variant_key": "MMIF",
+    "display_name": "MMIF",
+    "description": "Car comunication computer - rear",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "MMIFC",
+    "variant_key": "MMIFC",
+    "display_name": "MMIFC",
+    "description": "MOST/CAN-Gateway - rear",
+    "vendor": "unknown",
+    "protocol": "CAN",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "MOSTGW",
+    "variant_key": "MOSTGW",
+    "display_name": "MOSTGW",
+    "description": "MOST/CAN-Gateway (radio)",
+    "vendor": "unknown",
+    "protocol": "CAN",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "MPAD",
+    "variant_key": "MPAD",
+    "display_name": "MPAD",
+    "description": "MID platform automated driving performance processor",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "MPADH",
+    "variant_key": "MPADH",
+    "display_name": "MPADH",
+    "description": "MID platform automated driving 4 core plus",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "MPADHSC",
+    "variant_key": "MPADHSC",
+    "display_name": "MPADHSC",
+    "description": "MID platform automated driving 4 core plus safety controller",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "MPADSSC",
+    "variant_key": "MPADSSC",
+    "display_name": "MPADSSC",
+    "description": "MID platform automated driving smart safety controller",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "NAV",
+    "variant_key": "NAV",
+    "display_name": "NAV",
+    "description": "Navigation",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "NIV",
+    "variant_key": "NIV",
+    "display_name": "NIV",
+    "description": "Night vision",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "NVC",
+    "variant_key": "NVC",
+    "display_name": "NVC",
+    "description": "Night vision camera",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "OBC",
+    "variant_key": "OBC",
+    "display_name": "OBC",
+    "description": "OnBoard charger",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "OC",
+    "variant_key": "OC",
+    "display_name": "OC",
+    "description": "Occupant classification",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "PCU48",
+    "variant_key": "PCU48",
+    "display_name": "PCU48",
+    "description": "Power control unit 48V",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "PCU",
+    "variant_key": "PCU",
+    "display_name": "PCU",
+    "description": "Power control unit",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "PDC",
+    "variant_key": "PDC",
+    "display_name": "PDC",
+    "description": "Park distance control",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "PGS",
+    "variant_key": "PGS",
+    "display_name": "PGS",
+    "description": "Passive Go system",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "PM",
+    "variant_key": "PM",
+    "display_name": "PM",
+    "description": "Power module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "PMA",
+    "variant_key": "PMA",
+    "display_name": "PMA",
+    "description": "Parking maneuver assistant",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "RADIO",
+    "variant_key": "RADIO",
+    "display_name": "RADIO",
+    "description": "Radio / audio system module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "RAD_SAT",
+    "variant_key": "RAD_SAT",
+    "display_name": "RAD/SAT",
+    "description": "Satellite radio / tuner module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "RDC",
+    "variant_key": "RDC",
+    "display_name": "RDC",
+    "description": "Tire pressure monitoring",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "RDME",
+    "variant_key": "RDME",
+    "display_name": "RDME",
+    "description": "Range-extender motor electronics / hybrid interface module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "REM",
+    "variant_key": "REM",
+    "display_name": "REM",
+    "description": "Rear electronic module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "REMA_L",
+    "variant_key": "REMA_L",
+    "display_name": "REMA_L",
+    "description": "Seat belt retractor - left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "REMA_R",
+    "variant_key": "REMA_R",
+    "display_name": "REMA_R",
+    "description": "Seat belt retractor - right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "RFK",
+    "variant_key": "RFK",
+    "display_name": "RFK",
+    "description": "Rear-view camera system",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "RLM_1L",
+    "variant_key": "RLM_1L",
+    "display_name": "RLM_1L",
+    "description": "Rear light module 1 - left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "RLM_1R",
+    "variant_key": "RLM_1R",
+    "display_name": "RLM_1R",
+    "description": "Rear light module 1 -  right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "RLM_2L",
+    "variant_key": "RLM_2L",
+    "display_name": "RLM_2L",
+    "description": "Rear light module 2 - left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "RLM_2R",
+    "variant_key": "RLM_2R",
+    "display_name": "RLM_2R",
+    "description": "Rear light module 2 - right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "RLS",
+    "variant_key": "RLS",
+    "display_name": "RLS",
+    "description": "Rain, light, and solar sensor",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "RSE",
+    "variant_key": "RSE",
+    "display_name": "RSE",
+    "description": "Rear seat entertainment",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "RSE_HL",
+    "variant_key": "RSE_HL",
+    "display_name": "RSE_HL",
+    "description": "Smart monitor - rear left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "RSE_HM",
+    "variant_key": "RSE_HM",
+    "display_name": "RSE_HM",
+    "description": "Smart monitor - rear centre",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "RSE_HR",
+    "variant_key": "RSE_HR",
+    "display_name": "RSE_HR",
+    "description": "Smart monitor - rear right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SAF",
+    "variant_key": "SAF",
+    "display_name": "SAF",
+    "description": "Semi-active suspension",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SAS",
+    "variant_key": "SAS",
+    "display_name": "SAS",
+    "description": "Special equipment controller",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SASL",
+    "variant_key": "SASL",
+    "display_name": "SASL",
+    "description": "Satellite A-pillar - left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SAS2",
+    "variant_key": "SAS2",
+    "display_name": "SAS2",
+    "description": "Special equipment driver assistance",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SASR",
+    "variant_key": "SASR",
+    "display_name": "SASR",
+    "description": "Satellite A-pillar - right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SBA",
+    "variant_key": "SBA",
+    "display_name": "SBA",
+    "description": "Sensotronic brake actuation",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SBSL",
+    "variant_key": "SBSL",
+    "display_name": "SBSL",
+    "description": "Satellite B-pillar - left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SBSR",
+    "variant_key": "SBSR",
+    "display_name": "SBSR",
+    "description": "Satellite B-pillar - right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SCR",
+    "variant_key": "SCR",
+    "display_name": "SCR",
+    "description": "Selective catalytic reduction",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SEC",
+    "variant_key": "SEC",
+    "display_name": "SEC",
+    "description": "Security vehicle module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SECUR",
+    "variant_key": "SECUR",
+    "display_name": "SECUR",
+    "description": "Security module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SFZ",
+    "variant_key": "SFZ",
+    "display_name": "SFZ",
+    "description": "Satellite vehicle centre",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SGE48",
+    "variant_key": "SGE48",
+    "display_name": "SGE48",
+    "description": "Starter generator",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SGE",
+    "variant_key": "SGE",
+    "display_name": "SGE",
+    "description": "Starter generator",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SHD",
+    "variant_key": "SHD",
+    "display_name": "SHD",
+    "description": "Roof unit, slide/tilt sunroof",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SHZH",
+    "variant_key": "SHZH",
+    "display_name": "SHZH",
+    "description": "Fuel powered external heater",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SINE",
+    "variant_key": "SINE",
+    "display_name": "SINE",
+    "description": "Siren and tilt alarm sensor",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SM",
+    "variant_key": "SM",
+    "display_name": "SM",
+    "description": "Seat memory",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SMBF",
+    "variant_key": "SMBF",
+    "display_name": "SMBF",
+    "description": "Seat memory passenger",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SMBFH",
+    "variant_key": "SMBFH",
+    "display_name": "SMBFH",
+    "description": "Seat memory rear passenger",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SME",
+    "variant_key": "SME",
+    "display_name": "SME",
+    "description": "Memory management electronics",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SMES1",
+    "variant_key": "SMES1",
+    "display_name": "SMES1",
+    "description": "Memory management electronics 1",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SMES2",
+    "variant_key": "SMES2",
+    "display_name": "SMES2",
+    "description": "Memory management electronics 2",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SMFA",
+    "variant_key": "SMFA",
+    "display_name": "SMFA",
+    "description": "Seat memory driver",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SMFAH",
+    "variant_key": "SMFAH",
+    "display_name": "SMFAH",
+    "description": "Seat memory rear driver",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SPM",
+    "variant_key": "SPM",
+    "display_name": "SPM",
+    "description": "Mirror passenger door",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SPNMHL",
+    "variant_key": "SPNMHL",
+    "display_name": "SPNMHL",
+    "description": "Seat pneumatic module - rear left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SPNMHR",
+    "variant_key": "SPNMHR",
+    "display_name": "SPNMHR",
+    "description": "Seat pneumatic module - rear right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SPNMVL",
+    "variant_key": "SPNMVL",
+    "display_name": "SPNMVL",
+    "description": "Seat pneumatic module - front left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SPNMVR",
+    "variant_key": "SPNMVR",
+    "display_name": "SPNMVR",
+    "description": "Seat pneumatic module - front right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SRS",
+    "variant_key": "SRS",
+    "display_name": "SRS",
+    "description": "Airbag supplementary restraint system",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SRRECU",
+    "variant_key": "SRRECU",
+    "display_name": "SRRECU",
+    "description": "Short range radar",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SRR_HL",
+    "variant_key": "SRR_HL",
+    "display_name": "SRR_HL",
+    "description": "Short range radar - rear left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SRR_HR",
+    "variant_key": "SRR_HR",
+    "display_name": "SRR_HR",
+    "description": "Short range radar - rear right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SRR_L",
+    "variant_key": "SRR_L",
+    "display_name": "SRR_L",
+    "description": "Short range radar - left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SRR_R",
+    "variant_key": "SRR_R",
+    "display_name": "SRR_R",
+    "description": "Short range radar - right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SRR_VL",
+    "variant_key": "SRR_VL",
+    "display_name": "SRR_VL",
+    "description": "Short range radar - front left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SRR_VR",
+    "variant_key": "SRR_VR",
+    "display_name": "SRR_VR",
+    "description": "Short range radar - front right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SSFA",
+    "variant_key": "SSFA",
+    "display_name": "SSFA",
+    "description": "Airbag satellite driver seat",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SSH",
+    "variant_key": "SSH",
+    "display_name": "SSH",
+    "description": "Airbag satellite rear seat",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "STVL",
+    "variant_key": "STVL",
+    "display_name": "STVL",
+    "description": "Airbag satellite - front left door",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "STVR",
+    "variant_key": "STVR",
+    "display_name": "STVR",
+    "description": "Airbag satellite - front right door",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SVS",
+    "variant_key": "SVS",
+    "display_name": "SVS",
+    "description": "Speech processing system",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SVT",
+    "variant_key": "SVT",
+    "display_name": "SVT",
+    "description": "Servotronic (electronic power steering)",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SZL",
+    "variant_key": "SZL",
+    "display_name": "SZL",
+    "description": "Switch module steering column",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SZM",
+    "variant_key": "SZM",
+    "display_name": "SZM",
+    "description": "Switch module central",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "SZMF",
+    "variant_key": "SZMF",
+    "display_name": "SZMF",
+    "description": "Switch module central - rear",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "TBX",
+    "variant_key": "TBX",
+    "display_name": "TBX",
+    "description": "Touchbox",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "TCUULF",
+    "variant_key": "TCUULF",
+    "display_name": "TCU/ULF",
+    "description": "Telematic control unit",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "TEE1",
+    "variant_key": "TEE1",
+    "display_name": "TEE",
+    "description": "Traction e-machine electronics",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "TEE2",
+    "variant_key": "TEE2",
+    "display_name": "TEE2",
+    "description": "Traction e-machine electronics 2",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "TFE",
+    "variant_key": "TFE",
+    "display_name": "TFE",
+    "description": "Tank electronics",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "TMBF",
+    "variant_key": "TMBF",
+    "display_name": "TMBF",
+    "description": "Door control module - passenger",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "TMBFH",
+    "variant_key": "TMBFH",
+    "display_name": "TMBFH",
+    "description": "Door control module - passenger rear",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "TMFA",
+    "variant_key": "TMFA",
+    "display_name": "TMFA",
+    "description": "Door control module - driver",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "TMFAH",
+    "variant_key": "TMFAH",
+    "display_name": "TMFAH",
+    "description": "Door control module - driver rear",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "TMSL",
+    "variant_key": "TMSL",
+    "display_name": "TMSL",
+    "description": "Driver module headlight - left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "TMSR",
+    "variant_key": "TMSR",
+    "display_name": "TMSR",
+    "description": "Driver module headlight - right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "TRSVC",
+    "variant_key": "TRSVC",
+    "display_name": "TRSVC",
+    "description": "Top, rear, sideview camera",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "UEB",
+    "variant_key": "UEB",
+    "display_name": "UEB",
+    "description": "Roll-over sensor",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "UP_FPP",
+    "variant_key": "UP_FPP",
+    "display_name": "UP_FPP",
+    "description": "Urban Pilot Computing Processor",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "UP_SC",
+    "variant_key": "UP_SC",
+    "display_name": "UP_SC",
+    "description": "Urban Pilot Safety Controller",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "UP_SPP",
+    "variant_key": "UP_SPP",
+    "display_name": "UP_SPP",
+    "description": "Urban Pilot Computing Processor 2",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "USS",
+    "variant_key": "USS",
+    "display_name": "USS",
+    "description": "Ultrasonic side sensors",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "VGS",
+    "variant_key": "VGS",
+    "display_name": "VGS",
+    "description": "Transfer case control unit",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "VANOS",
+    "variant_key": "VANOS",
+    "display_name": "VANOS",
+    "description": "",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "VGSH",
+    "variant_key": "VGSH",
+    "display_name": "VGSH",
+    "description": "Vehicle sound generator rear",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "VID",
+    "variant_key": "VID",
+    "display_name": "VID/TVM",
+    "description": "Video module / TV module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "VIP",
+    "variant_key": "VIP",
+    "display_name": "VIP",
+    "description": "Virtual integration platform",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "VSW",
+    "variant_key": "VSW",
+    "display_name": "VSW",
+    "description": "Video switch",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "VVT_B1",
+    "variant_key": "VVT_B1",
+    "display_name": "VVT_B1",
+    "description": "Variable valve timing bank 1",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "VVT_B2",
+    "variant_key": "VVT_B2",
+    "display_name": "VVT_B2",
+    "description": "Variable valve timing bank 2",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "WCA_H",
+    "variant_key": "WCA_H",
+    "display_name": "WCA_H",
+    "description": "Wireless charging - rear",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "WCA_V",
+    "variant_key": "WCA_V",
+    "display_name": "WCA_V",
+    "description": "Wireless charging - front",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "WIM",
+    "variant_key": "WIM",
+    "display_name": "WIM",
+    "description": "Wiper motor module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "XENONL",
+    "variant_key": "XENONL",
+    "display_name": "XENONL",
+    "description": "Xenon light - left",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "XENONR",
+    "variant_key": "XENONR",
+    "display_name": "XENONR",
+    "description": "Xenon light - right",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ZBEF",
+    "variant_key": "ZBEF",
+    "display_name": "ZBEF",
+    "description": "Controller (iDrive) - rear",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ZFE",
+    "variant_key": "ZFE",
+    "display_name": "ZFE",
+    "description": "Central chassis electronics basic",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ZGM",
+    "variant_key": "ZGM",
+    "display_name": "ZGW/ZGM/KGM",
+    "description": "Central gateway module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ZHZ",
+    "variant_key": "ZHZ",
+    "display_name": "ZHZ",
+    "description": "Additional heater",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ZINS",
+    "variant_key": "ZINS",
+    "display_name": "ZINS",
+    "description": "Additional instruments chronometer",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ZKE",
+    "variant_key": "ZKE",
+    "display_name": "ZKE",
+    "description": "Central chassis module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  },
+  {
+    "ecu_code": "ZV",
+    "variant_key": "ZV",
+    "display_name": "ZV",
+    "description": "Central module",
+    "vendor": "unknown",
+    "protocol": "unknown",
+    "source": "bimcom:ecutypesEN"
+  }
+]

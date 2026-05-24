@@ -1,0 +1,202 @@
+[
+  {
+    "key": "115Kw",
+    "value": "115 kW"
+  },
+  {
+    "key": "5thGear",
+    "value": "5th gear"
+  },
+  {
+    "key": "66Kw",
+    "value": "66 kW"
+  },
+  {
+    "key": "6thGear",
+    "value": "6th gear"
+  },
+  {
+    "key": "85Kw",
+    "value": "85 kW"
+  },
+  {
+    "key": "arvinMeritor",
+    "value": "Arvin meritor"
+  },
+  {
+    "key": "brose",
+    "value": "Brose"
+  },
+  {
+    "key": "cdPlayerChanger",
+    "value": "CD player/changer"
+  },
+  {
+    "key": "cvtBasis",
+    "value": "CVT Basis"
+  },
+  {
+    "key": "cvtSteptronic",
+    "value": "CVT Steptronic"
+  },
+  {
+    "key": "eEC",
+    "value": "E.E.C."
+  },
+  {
+    "key": "fitted",
+    "value": "Fitted"
+  },
+  {
+    "key": "inalfa",
+    "value": "Inalfa"
+  },
+  {
+    "key": "invalid",
+    "value": "Invalid"
+  },
+  {
+    "key": "japan",
+    "value": "Japan"
+  },
+  {
+    "key": "japanVersion",
+    "value": "Japan version"
+  },
+  {
+    "key": "k1200Lt",
+    "value": "K 1200 LT"
+  },
+  {
+    "key": "k41",
+    "value": "K 41"
+  },
+  {
+    "key": "kuester",
+    "value": "Kuester"
+  },
+  {
+    "key": "kuster",
+    "value": "Kuster"
+  },
+  {
+    "key": "lames",
+    "value": "Lames"
+  },
+  {
+    "key": "leaded",
+    "value": "Leaded"
+  },
+  {
+    "key": "magna",
+    "value": "Magna"
+  },
+  {
+    "key": "mdPlayer",
+    "value": "MD player"
+  },
+  {
+    "key": "nas",
+    "value": "NAS"
+  },
+  {
+    "key": "notDefined",
+    "value": "Not defined"
+  },
+  {
+    "key": "notFitted",
+    "value": "Not fitted"
+  },
+  {
+    "key": "notYetCoded",
+    "value": "Not yet coded"
+  },
+  {
+    "key": "r1100S",
+    "value": "R 1100 S"
+  },
+  {
+    "key": "r1150Gs",
+    "value": "R 1150 GS"
+  },
+  {
+    "key": "r1150Rs",
+    "value": "R 1150 RS"
+  },
+  {
+    "key": "r1200CM",
+    "value": "R 1200 C M_"
+  },
+  {
+    "key": "r1200Cl",
+    "value": "R 1200 CL"
+  },
+  {
+    "key": "r1200cMontauk",
+    "value": "R1200C Montauk"
+  },
+  {
+    "key": "r850rR1150r",
+    "value": "R850R / R1150R"
+  },
+  {
+    "key": "r850rtR1150rt",
+    "value": "R850RT / R1150RT"
+  },
+  {
+    "key": "singleZoneIhka",
+    "value": "Single zone IHKA"
+  },
+  {
+    "key": "singleZoneIhkr",
+    "value": "Single zone IHKR"
+  },
+  {
+    "key": "stage1",
+    "value": "Stage 1"
+  },
+  {
+    "key": "stages12",
+    "value": "Stages 1/2"
+  },
+  {
+    "key": "stages123",
+    "value": "Stages 1/2/3"
+  },
+  {
+    "key": "standardVersion",
+    "value": "Standard Version"
+  },
+  {
+    "key": "unknown",
+    "value": "Unknown"
+  },
+  {
+    "key": "unknownValue",
+    "value": "Unknown value"
+  },
+  {
+    "key": "unleaded",
+    "value": "Unleaded"
+  },
+  {
+    "key": "webasto",
+    "value": "Webasto"
+  },
+  {
+    "key": "with25Zones",
+    "value": "With 2/5 zones"
+  },
+  {
+    "key": "with25Zones1",
+    "value": "With 2,5 zones"
+  },
+  {
+    "key": "with2Zones",
+    "value": "With 2 zones"
+  },
+  {
+    "key": "with4Zones",
+    "value": "With 4 zones"
+  }
+]

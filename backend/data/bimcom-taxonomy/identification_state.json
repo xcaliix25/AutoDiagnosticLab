@@ -1,0 +1,452 @@
+[
+  {
+    "raw_key": "115Kw",
+    "canonical_key": "115_kw",
+    "label": "115 kW",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "5thGear",
+    "canonical_key": "5th_gear",
+    "label": "5th gear",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "66Kw",
+    "canonical_key": "66_kw",
+    "label": "66 kW",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "6thGear",
+    "canonical_key": "6th_gear",
+    "label": "6th gear",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "85Kw",
+    "canonical_key": "85_kw",
+    "label": "85 kW",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "arvinMeritor",
+    "canonical_key": "arvin_meritor",
+    "label": "Arvin meritor",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "brose",
+    "canonical_key": "brose",
+    "label": "Brose",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "cdPlayerChanger",
+    "canonical_key": "cd_player_changer",
+    "label": "CD player/changer",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "cvtBasis",
+    "canonical_key": "cvt_basis",
+    "label": "CVT Basis",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "cvtSteptronic",
+    "canonical_key": "cvt_steptronic",
+    "label": "CVT Steptronic",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "eEC",
+    "canonical_key": "e_ec",
+    "label": "E.E.C.",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "fitted",
+    "canonical_key": "fitted",
+    "label": "Fitted",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "inalfa",
+    "canonical_key": "inalfa",
+    "label": "Inalfa",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "invalid",
+    "canonical_key": "invalid",
+    "label": "Invalid",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "japan",
+    "canonical_key": "japan",
+    "label": "Japan",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "japanVersion",
+    "canonical_key": "japan_version",
+    "label": "Japan version",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "k1200Lt",
+    "canonical_key": "k1200_lt",
+    "label": "K 1200 LT",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "k41",
+    "canonical_key": "k41",
+    "label": "K 41",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "kuester",
+    "canonical_key": "kuester",
+    "label": "Kuester",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "kuster",
+    "canonical_key": "kuster",
+    "label": "Kuster",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "lames",
+    "canonical_key": "lames",
+    "label": "Lames",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "leaded",
+    "canonical_key": "leaded",
+    "label": "Leaded",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "magna",
+    "canonical_key": "magna",
+    "label": "Magna",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "mdPlayer",
+    "canonical_key": "md_player",
+    "label": "MD player",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "nas",
+    "canonical_key": "nas",
+    "label": "NAS",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "notDefined",
+    "canonical_key": "not_defined",
+    "label": "Not defined",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "notFitted",
+    "canonical_key": "not_fitted",
+    "label": "Not fitted",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "notYetCoded",
+    "canonical_key": "not_yet_coded",
+    "label": "Not yet coded",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "r1100S",
+    "canonical_key": "r1100_s",
+    "label": "R 1100 S",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "r1150Gs",
+    "canonical_key": "r1150_gs",
+    "label": "R 1150 GS",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "r1150Rs",
+    "canonical_key": "r1150_rs",
+    "label": "R 1150 RS",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "r1200CM",
+    "canonical_key": "r1200_cm",
+    "label": "R 1200 C M_",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "r1200Cl",
+    "canonical_key": "r1200_cl",
+    "label": "R 1200 CL",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "r1200cMontauk",
+    "canonical_key": "r1200c_montauk",
+    "label": "R1200C Montauk",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "r850rR1150r",
+    "canonical_key": "r850r_r1150r",
+    "label": "R850R / R1150R",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "r850rtR1150rt",
+    "canonical_key": "r850rt_r1150rt",
+    "label": "R850RT / R1150RT",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "singleZoneIhka",
+    "canonical_key": "single_zone_ihka",
+    "label": "Single zone IHKA",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "singleZoneIhkr",
+    "canonical_key": "single_zone_ihkr",
+    "label": "Single zone IHKR",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "stage1",
+    "canonical_key": "stage1",
+    "label": "Stage 1",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "stages12",
+    "canonical_key": "stages12",
+    "label": "Stages 1/2",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "stages123",
+    "canonical_key": "stages123",
+    "label": "Stages 1/2/3",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "standardVersion",
+    "canonical_key": "standard_version",
+    "label": "Standard Version",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "unknown",
+    "canonical_key": "unknown",
+    "label": "Unknown",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "unknownValue",
+    "canonical_key": "unknown_value",
+    "label": "Unknown value",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "unleaded",
+    "canonical_key": "unleaded",
+    "label": "Unleaded",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "webasto",
+    "canonical_key": "webasto",
+    "label": "Webasto",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "with25Zones",
+    "canonical_key": "with25_zones",
+    "label": "With 2/5 zones",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "with25Zones1",
+    "canonical_key": "with25_zones1",
+    "label": "With 2,5 zones",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "with2Zones",
+    "canonical_key": "with2_zones",
+    "label": "With 2 zones",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  },
+  {
+    "raw_key": "with4Zones",
+    "canonical_key": "with4_zones",
+    "label": "With 4 zones",
+    "domain": "identification_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "IdentificationStates_EN.lng"
+  }
+]

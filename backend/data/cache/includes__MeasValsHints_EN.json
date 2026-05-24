@@ -1,0 +1,526 @@
+[
+  {
+    "key": "0500",
+    "value": "0-500"
+  },
+  {
+    "key": "0700",
+    "value": "0-700"
+  },
+  {
+    "key": "0Off255Max",
+    "value": "0=off, 255=Max"
+  },
+  {
+    "key": "0Ok1023NotOk",
+    "value": "[0=OK,1023=Not OK]"
+  },
+  {
+    "key": "16oc028oc100",
+    "value": "16oC=0%, 28oC=100%"
+  },
+  {
+    "key": "2007",
+    "value": "2007+"
+  },
+  {
+    "key": "E46E85",
+    "value": "(E46, E85)"
+  },
+  {
+    "key": "E46From0999Only",
+    "value": "(E46 from 09/99 only)"
+  },
+  {
+    "key": "E60Only",
+    "value": "(E60 ONLY)"
+  },
+  {
+    "key": "ForAccOnly",
+    "value": "(for ACC only)"
+  },
+  {
+    "key": "OnlyFrom0609",
+    "value": "(Only from 06/09)"
+  },
+  {
+    "key": "OnlyUntil0609",
+    "value": "(Only until 06/09)"
+  },
+  {
+    "key": "TirePressureMonitoring",
+    "value": "[tire pressure monitoring]"
+  },
+  {
+    "key": "accOnly",
+    "value": "ACC only"
+  },
+  {
+    "key": "alarmSystem",
+    "value": "Alarm system"
+  },
+  {
+    "key": "automaticEngineStartStop",
+    "value": "automatic engine start-stop"
+  },
+  {
+    "key": "automaticEngineStartStopSetpoint505",
+    "value": "automatic engine start-stop, setpoint 50+/-5%"
+  },
+  {
+    "key": "batteryStatistics",
+    "value": "Battery statistics"
+  },
+  {
+    "key": "busSignal",
+    "value": "bus signal"
+  },
+  {
+    "key": "calculated",
+    "value": "calculated"
+  },
+  {
+    "key": "cas",
+    "value": "CAS"
+  },
+  {
+    "key": "casInputs",
+    "value": "CAS inputs"
+  },
+  {
+    "key": "clubmanOnly",
+    "value": "Clubman only"
+  },
+  {
+    "key": "cooperS",
+    "value": "Cooper S"
+  },
+  {
+    "key": "correctAfter25Min",
+    "value": "Correct after 25 min"
+  },
+  {
+    "key": "coupeOnly",
+    "value": "Coupe only"
+  },
+  {
+    "key": "determining10MinDrive",
+    "value": "determining>10 min drive)"
+  },
+  {
+    "key": "determining10MinDrive1",
+    "value": "determining>10 min drive"
+  },
+  {
+    "key": "dryWindow1200Digit",
+    "value": "dry window: 1200 digit"
+  },
+  {
+    "key": "dscOnly",
+    "value": "DSC only"
+  },
+  {
+    "key": "e46ConvertibleOnly",
+    "value": "E46 convertible only"
+  },
+  {
+    "key": "e52Z8Only",
+    "value": "E52 Z8 only"
+  },
+  {
+    "key": "engineAtIdleSpeed",
+    "value": "Engine at idle speed"
+  },
+  {
+    "key": "engineMustBeRunning15MinBeforeMeaningful",
+    "value": "Engine must be running 15 min before meaningful"
+  },
+  {
+    "key": "engineOff",
+    "value": "engine off"
+  },
+  {
+    "key": "engineOffSetPointValue60Mm",
+    "value": "Engine off, set point value > 60 mm"
+  },
+  {
+    "key": "engineRunning",
+    "value": "engine running"
+  },
+  {
+    "key": "forAutomaticRearLidOpening",
+    "value": "for automatic rear lid opening"
+  },
+  {
+    "key": "fromCarAccessSystem",
+    "value": "From Car access system"
+  },
+  {
+    "key": "fromCas",
+    "value": "From CAS"
+  },
+  {
+    "key": "fromInstrumentCluster",
+    "value": "From instrument cluster"
+  },
+  {
+    "key": "fromSzmEcu",
+    "value": "From SZM ECU"
+  },
+  {
+    "key": "heatFilmType",
+    "value": "heat-film type"
+  },
+  {
+    "key": "heatingAndAirConditioning",
+    "value": "Heating and air conditioning"
+  },
+  {
+    "key": "heatingAndAirConditioningAirQuality",
+    "value": "Heating and air conditioning air quality"
+  },
+  {
+    "key": "highVersionOnly",
+    "value": "High version only"
+  },
+  {
+    "key": "holdTheRemoteAgainstTheAntennaRing",
+    "value": "hold the remote against the antenna ring"
+  },
+  {
+    "key": "ifFitted",
+    "value": "If fitted"
+  },
+  {
+    "key": "in100Kms",
+    "value": "in 100 kms"
+  },
+  {
+    "key": "inInstrumentCluster",
+    "value": "in instrument cluster"
+  },
+  {
+    "key": "internalHallSensor",
+    "value": "internal hall sensor"
+  },
+  {
+    "key": "left098Right227",
+    "value": "Left: 0,98 - Right: 2,27"
+  },
+  {
+    "key": "m3OnlyEngineRunning",
+    "value": "M3 only, engine running"
+  },
+  {
+    "key": "manualOnly",
+    "value": "Manual only"
+  },
+  {
+    "key": "memoryOnly",
+    "value": "Memory only"
+  },
+  {
+    "key": "miniClubdoorBottom",
+    "value": "Mini: Clubdoor bottom"
+  },
+  {
+    "key": "miniMiddleFogLight",
+    "value": "Mini: middle fog light"
+  },
+  {
+    "key": "miniOnly",
+    "value": "Mini only"
+  },
+  {
+    "key": "multiFunctionSeat",
+    "value": "Multi-function seat"
+  },
+  {
+    "key": "multiFunctionSteeringWheel",
+    "value": "Multi-function steering wheel"
+  },
+  {
+    "key": "notClubman",
+    "value": "Not clubman"
+  },
+  {
+    "key": "notInAutoMode",
+    "value": "not in AUTO mode"
+  },
+  {
+    "key": "notOnM3",
+    "value": "not on M3"
+  },
+  {
+    "key": "notValidOnE89",
+    "value": "not valid on E89"
+  },
+  {
+    "key": "notZ3And323iUs",
+    "value": "not Z3 and 323i US"
+  },
+  {
+    "key": "onlyAutomatic",
+    "value": "only automatic"
+  },
+  {
+    "key": "onlyBaseVersion",
+    "value": "Only base version"
+  },
+  {
+    "key": "onlyCooperS",
+    "value": "Only Cooper S"
+  },
+  {
+    "key": "onlyDiesel",
+    "value": "only diesel"
+  },
+  {
+    "key": "onlyE46E83",
+    "value": "only E46/E83"
+  },
+  {
+    "key": "onlyE46E83WithHighSideMirrors",
+    "value": "Only E46/E83 with High-side mirrors"
+  },
+  {
+    "key": "onlyE70",
+    "value": "Only E70"
+  },
+  {
+    "key": "onlyE70AndE93",
+    "value": "only E70 and E93"
+  },
+  {
+    "key": "onlyE84",
+    "value": "only E84"
+  },
+  {
+    "key": "onlyF0xAndF1x",
+    "value": "only F0X and F1X"
+  },
+  {
+    "key": "onlyF0xF1x",
+    "value": "only F0X/F1X"
+  },
+  {
+    "key": "onlyFourWheelDriveVehicle",
+    "value": "only four wheel drive vehicle"
+  },
+  {
+    "key": "onlyHigh",
+    "value": "only high"
+  },
+  {
+    "key": "onlyHighLineVersion",
+    "value": "Only high-line version"
+  },
+  {
+    "key": "onlyIfNoSeatModuleIsInstalled",
+    "value": "only if no seat module is installed"
+  },
+  {
+    "key": "onlyIhkaBasis",
+    "value": "Only IHKA basis"
+  },
+  {
+    "key": "onlyIhkaHigh",
+    "value": "Only IHKA high"
+  },
+  {
+    "key": "onlyIhkaLow",
+    "value": "Only IHKA low"
+  },
+  {
+    "key": "onlyInNeutral",
+    "value": "only in neutral"
+  },
+  {
+    "key": "onlyManualGearbox",
+    "value": "Only manual gearbox"
+  },
+  {
+    "key": "onlyN53",
+    "value": "only N53"
+  },
+  {
+    "key": "onlyN53AndWithEngineRunning",
+    "value": "only N53 and with engine running"
+  },
+  {
+    "key": "onlyN54",
+    "value": "only N54"
+  },
+  {
+    "key": "onlyN54N55",
+    "value": "only N54/N55"
+  },
+  {
+    "key": "onlySmg",
+    "value": "only SMG"
+  },
+  {
+    "key": "onlyValidUntilNextIgnitionChange",
+    "value": "Only valid until next ignition change"
+  },
+  {
+    "key": "onlyValidUntilTheNextIgnitionSwitch",
+    "value": "only valid until the next ignition switch"
+  },
+  {
+    "key": "onlyWithActiveSteering",
+    "value": "only with active steering"
+  },
+  {
+    "key": "onlyWithAfs",
+    "value": "only with AFS"
+  },
+  {
+    "key": "onlyWithDsc",
+    "value": "Only with DSC"
+  },
+  {
+    "key": "onlyWithEngineRunning",
+    "value": "Only with engine running"
+  },
+  {
+    "key": "onlyWithTheEngineRunningAfterOneMinute",
+    "value": "Only with the engine running, after one minute"
+  },
+  {
+    "key": "onlyWithTheEngineRunningControlAfter25Min",
+    "value": "only with the engine running, control after 25 min"
+  },
+  {
+    "key": "onlyX5",
+    "value": "only X5"
+  },
+  {
+    "key": "pdcOnlyIfNoPmaIsInstalled",
+    "value": "PDC, only if no PMA is installed"
+  },
+  {
+    "key": "personalProfile",
+    "value": "Personal profile"
+  },
+  {
+    "key": "plugged1219MaUnplugged196Ma",
+    "value": "plugged: 12-19 mA, unplugged: 1.9-6 mA"
+  },
+  {
+    "key": "positionMemoryNumberAffected",
+    "value": "Position memory number affected"
+  },
+  {
+    "key": "pressAnyRemoteControlButtonFirst",
+    "value": "press any remote control button first"
+  },
+  {
+    "key": "pressTheRemoteControl",
+    "value": "press the remote control"
+  },
+  {
+    "key": "rawValue",
+    "value": "raw value"
+  },
+  {
+    "key": "setpoint505",
+    "value": "setpoint 50 +/- 5%"
+  },
+  {
+    "key": "standardSeat",
+    "value": "Standard seat"
+  },
+  {
+    "key": "temporary339Permanent173",
+    "value": "temporary: 3,39, permanent 1,73"
+  },
+  {
+    "key": "threeStepIdentification",
+    "value": "Three step identification"
+  },
+  {
+    "key": "trunkLidClosed",
+    "value": "trunk lid closed"
+  },
+  {
+    "key": "turnFirstPdcRangeAbout120cm",
+    "value": "Turn first PDC, range about 120cm"
+  },
+  {
+    "key": "turnFirstPdcRangeF01F02About120cm",
+    "value": "Turn first PDC, range F01/F02 about 120cm"
+  },
+  {
+    "key": "twoDoorsOnly",
+    "value": "Two doors only"
+  },
+  {
+    "key": "usModelsOnly",
+    "value": "US models only"
+  },
+  {
+    "key": "validOnlyIfFitted",
+    "value": "Valid only if fitted"
+  },
+  {
+    "key": "valueIsResetByReProgramming",
+    "value": "Value is reset by re-programming"
+  },
+  {
+    "key": "viaKBus",
+    "value": "Via K-bus"
+  },
+  {
+    "key": "visibleOnlyForAShortTime",
+    "value": "visible only for a short time"
+  },
+  {
+    "key": "withAccOnly",
+    "value": "with ACC only"
+  },
+  {
+    "key": "withAutomaticTransmissionStartTheEngine",
+    "value": "With automatic transmission, start the engine"
+  },
+  {
+    "key": "withEngineRunning",
+    "value": "with engine running"
+  },
+  {
+    "key": "withIdrive",
+    "value": "With iDrive"
+  },
+  {
+    "key": "withIdriveOnly",
+    "value": "With iDrive only"
+  },
+  {
+    "key": "withVariantHigh",
+    "value": "With variant high"
+  },
+  {
+    "key": "withXenonOnly",
+    "value": "With xenon only"
+  },
+  {
+    "key": "withoutFzd",
+    "value": "without FZD"
+  },
+  {
+    "key": "withoutIdrive",
+    "value": "Without iDrive"
+  },
+  {
+    "key": "withoutIdriveOnly",
+    "value": "Without iDrive only"
+  },
+  {
+    "key": "withoutSeatModule",
+    "value": "without seat module"
+  },
+  {
+    "key": "withoutXenon",
+    "value": "Without xenon"
+  }
+]
