@@ -1,0 +1,2225 @@
+[
+  {
+    "raw_key": "ABS",
+    "canonical_key": "abs",
+    "label": "ABS/ASC/DSC|Anti-lock braking system",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ACC",
+    "canonical_key": "acc",
+    "label": "ACC|Active cruise control",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ACP",
+    "canonical_key": "acp",
+    "label": "ACP|Audio control panel",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ACPH",
+    "canonical_key": "acph",
+    "label": "ACPH|Audio control panel rear",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "AFP",
+    "canonical_key": "afp",
+    "label": "AFP|Active accelerator pedal",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "AHK",
+    "canonical_key": "ahk",
+    "label": "AHK|Rear axle kinematics",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "AHM",
+    "canonical_key": "ahm",
+    "label": "AHM|Trailer control module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "AL",
+    "canonical_key": "al",
+    "label": "AL/AFS|Active front steering",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ALBVB",
+    "canonical_key": "albvb",
+    "label": "ALBVB|Active backrest width adjustment - passenger",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ALBVF",
+    "canonical_key": "albvf",
+    "label": "ALBVF|Active backrest width adjustment - driver",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ALC",
+    "canonical_key": "alc",
+    "label": "ALC|Adaptive light control",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "AMP",
+    "canonical_key": "amp",
+    "label": "AMP|Audio amplifier",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "APM",
+    "canonical_key": "apm",
+    "label": "APM|Auxiliary power module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ARS",
+    "canonical_key": "ars",
+    "label": "ARS|Active roll stabilization",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ARS_H",
+    "canonical_key": "ars_h",
+    "label": "ARSH|Active roll stabilization rear",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ASA",
+    "canonical_key": "asa",
+    "label": "ASA|Active steering actuator control unit",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ASD",
+    "canonical_key": "asd",
+    "label": "ASD|Active sound design",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ASDA",
+    "canonical_key": "asda",
+    "label": "ASDA|Active sound design exterior",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "BAT12HAD",
+    "canonical_key": "bat12_had",
+    "label": "BAT12HAD|Battery unit 12V Highly automated driving",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "BATT48",
+    "canonical_key": "batt48",
+    "label": "BATT|Battery control unit 48V",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "BEHO",
+    "canonical_key": "beho",
+    "label": "BEHO|Police / emergency module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "BPCM",
+    "canonical_key": "bpcm",
+    "label": "BPCM|Battery pack control module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "BSK",
+    "canonical_key": "bsk",
+    "label": "BSK|Battery memory control slave",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CAS",
+    "canonical_key": "cas",
+    "label": "CAS|Car access system (immobilizer)",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CCCA",
+    "canonical_key": "ccca",
+    "label": "CCC-A|Car communication computer applications",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CCCANT",
+    "canonical_key": "cccant",
+    "label": "CCC-ANT|Car communication computer - antenna/tuner",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CCCASK",
+    "canonical_key": "cccask",
+    "label": "CCC-ASK|Car communication computer - audio system controller",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CCCBO",
+    "canonical_key": "cccbo",
+    "label": "CCC-BO|Car communication computer",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CCU",
+    "canonical_key": "ccu",
+    "label": "CCU|Combined charger unit",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CDC",
+    "canonical_key": "cdc",
+    "label": "CDC|CD-Changer / iPod interface",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CDCDSP",
+    "canonical_key": "cdcdsp",
+    "label": "CDC/DSP|Audio CD-changer DSP",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CDM",
+    "canonical_key": "cdm",
+    "label": "CDM|Coach door module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CEM",
+    "canonical_key": "cem",
+    "label": "CEM|Clean energy module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CGW",
+    "canonical_key": "cgw",
+    "label": "CGW|CAN gateway",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CID",
+    "canonical_key": "cid",
+    "label": "CID|Central information display",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CIDF2",
+    "canonical_key": "cidf2",
+    "label": "CIDF2|Central information display - rear right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CIDF",
+    "canonical_key": "cidf",
+    "label": "CIDF|Central information display - rear",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CIM",
+    "canonical_key": "cim",
+    "label": "CIM|Chassis integration module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CON",
+    "canonical_key": "con",
+    "label": "CON/ZBE|Controller (iDrive)",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CPM",
+    "canonical_key": "cpm",
+    "label": "CPM|Car pad module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CSM",
+    "canonical_key": "csm",
+    "label": "CSM|Car sharing module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CVM",
+    "canonical_key": "cvm",
+    "label": "CVM/CTM|Convertible top module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "CVMS",
+    "canonical_key": "cvms",
+    "label": "CVMS|Convertible top module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "DAB",
+    "canonical_key": "dab",
+    "label": "DAB|Digital audio broadcast (DAB) tuner",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "DMEDDE",
+    "canonical_key": "dmedde",
+    "label": "DME/DDE|Digital motor/diesel electronics",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "DCS",
+    "canonical_key": "dcs",
+    "label": "DCS|Driver camera system",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "DMEDDESLAVE",
+    "canonical_key": "dmeddeslave",
+    "label": "DME/DDE SLAVE|Digital motor/diesel electronics (slave)",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "DSM",
+    "canonical_key": "dsm",
+    "label": "DSM|Parking brake / direct shifter module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "DWA",
+    "canonical_key": "dwa",
+    "label": "DWA/SINE|Anti-theft alarm system / siren",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ECALL",
+    "canonical_key": "ecall",
+    "label": "ECALL|E-Call",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EDC",
+    "canonical_key": "edc",
+    "label": "EDC|Electronic damping control",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EDCSHL",
+    "canonical_key": "edcshl",
+    "label": "EDCSHL|Electronic damping satellite - rear left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EDCSHR",
+    "canonical_key": "edcshr",
+    "label": "EDCSHR|Electronic damping satellite - rear right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EDCSVL",
+    "canonical_key": "edcsvl",
+    "label": "EDCSVL|Electronic damping satellite - front left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EDCSVR",
+    "canonical_key": "edcsvr",
+    "label": "EDCSVR|Electronic damping satellite - front right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EGS2",
+    "canonical_key": "egs2",
+    "label": "EGS2|Electronic gearbox control unit II",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EGS",
+    "canonical_key": "egs",
+    "label": "EGS|Electronic gearbox control unit",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EHC",
+    "canonical_key": "ehc",
+    "label": "EHC|Electronic height control",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EKK",
+    "canonical_key": "ekk",
+    "label": "EKK|Electronic air contitioning compressor",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EKM",
+    "canonical_key": "ekm",
+    "label": "EKM|Elektronick� modul vozidla",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EKPS",
+    "canonical_key": "ekps",
+    "label": "EKPS|Electronic fuel pump",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ELV",
+    "canonical_key": "elv",
+    "label": "ELV|Electric steering column lock",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ARSH",
+    "canonical_key": "arsh",
+    "label": "ARSH|Active roll stabilization rear",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EME",
+    "canonical_key": "eme",
+    "label": "EME|Electric motor electronics",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EME2",
+    "canonical_key": "eme2",
+    "label": "EME2|Electric motor electronics II",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EME_RE",
+    "canonical_key": "eme_re",
+    "label": "EMERE|Electric motor electronics range extender",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EMF",
+    "canonical_key": "emf",
+    "label": "EMF|Electronic parking brake",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EMPI",
+    "canonical_key": "empi",
+    "label": "EMPI|Electrical motor pump inverter",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ENS",
+    "canonical_key": "ens",
+    "label": "ENS|Ethernet-switch",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EPS",
+    "canonical_key": "eps",
+    "label": "EPS|Electronic power steering",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "EWS",
+    "canonical_key": "ews",
+    "label": "EWS|Electronic immobilizer",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "FBI",
+    "canonical_key": "fbi",
+    "label": "FBI|Flexible BUS Interface",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "FKA",
+    "canonical_key": "fka",
+    "label": "FKA|Rear air conditioning",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "FLA",
+    "canonical_key": "fla",
+    "label": "FLA|High-beam assistant",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "FRM",
+    "canonical_key": "frm",
+    "label": "FRM|Footwell module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "FRR_HL",
+    "canonical_key": "frr_hl",
+    "label": "FRR_HL|Full range radar version - rear left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "FRR_HR",
+    "canonical_key": "frr_hr",
+    "label": "FRR_HR|Full range radar version - rear right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "FZD",
+    "canonical_key": "fzd",
+    "label": "FZD|Function centre roof module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "GHAS",
+    "canonical_key": "ghas",
+    "label": "GHAS/QSG|Rear axle control module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "GWS",
+    "canonical_key": "gws",
+    "label": "GWS|Gear selector",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "GZAL",
+    "canonical_key": "gzal",
+    "label": "GZAL|Targeted lighting - left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "GZAR",
+    "canonical_key": "gzar",
+    "label": "GZAR|Targeted lighting - right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "HC",
+    "canonical_key": "hc",
+    "label": "HC|Heading control lane change warning",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "HCP",
+    "canonical_key": "hcp",
+    "label": "HCP|Hybrid control processor",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "HKA",
+    "canonical_key": "hka",
+    "label": "HKA|Rear climate control",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "HKFM",
+    "canonical_key": "hkfm",
+    "label": "HKFM|Rear functions module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "HKL",
+    "canonical_key": "hkl",
+    "label": "HKL|Automatic rear-lid lift",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "HPAD1A",
+    "canonical_key": "hpad1_a",
+    "label": "HPAD|High platform automated driving processor 1A",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "HPAD1B",
+    "canonical_key": "hpad1_b",
+    "label": "HPAD|High platform automated driving processor 1B",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "HPAD2A",
+    "canonical_key": "hpad2_a",
+    "label": "HPAD|High platform automated driving processor 2A",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "HPAD2B",
+    "canonical_key": "hpad2_b",
+    "label": "HPAD|High platform automated driving processor 2B",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "HPAD",
+    "canonical_key": "hpad",
+    "label": "HPAD|High platform automated driving",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "HPADSC",
+    "canonical_key": "hpadsc",
+    "label": "HPADSC|High platform automated driving safety controller",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "HPADSPP",
+    "canonical_key": "hpadspp",
+    "label": "HPADSPP|High platform automated driving processor 2",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "HSR",
+    "canonical_key": "hsr",
+    "label": "HSR|Rear-wheel slip control",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "HUD",
+    "canonical_key": "hud",
+    "label": "HUD|Head-Up-Display",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "IBOC",
+    "canonical_key": "iboc",
+    "label": "IBOC|In band-on channel radio",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "IHKA",
+    "canonical_key": "ihka",
+    "label": "IHKA|Automatic air conditioning",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "IHKAR",
+    "canonical_key": "ihkar",
+    "label": "IHKAR|Rear automatic air conditioning",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "IRK",
+    "canonical_key": "irk",
+    "label": "IRK|Interior camera",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "JBE",
+    "canonical_key": "jbe",
+    "label": "JBE|Junction box",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "KAFAS",
+    "canonical_key": "kafas",
+    "label": "KAFAS|Camera-based driver assistance system",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "KBM",
+    "canonical_key": "kbm",
+    "label": "KBM|Body basic module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "KHI",
+    "canonical_key": "khi",
+    "label": "KHI|Headphone-Interface",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "KLE",
+    "canonical_key": "kle",
+    "label": "KLE|Universal charging extension",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "KOMBI",
+    "canonical_key": "kombi",
+    "label": "KOMBI|Instrument cluster",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "LDARDH",
+    "canonical_key": "ldardh",
+    "label": "LDARDH|Light detection and ranging  - roof back",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "LDARDL",
+    "canonical_key": "ldardl",
+    "label": "LDARDL|Light detection and ranging  - roof left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "LDARDR",
+    "canonical_key": "ldardr",
+    "label": "LDARDR|Light detection and ranging  - roof right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "LDARDV",
+    "canonical_key": "ldardv",
+    "label": "LDARDV|Light detection and ranging  - roof front",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "LDARHL",
+    "canonical_key": "ldarhl",
+    "label": "LDARHL|Light detection and ranging  - rear left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "LDARHR",
+    "canonical_key": "ldarhr",
+    "label": "LDARHR|Light detection and ranging  - rear right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "LDARVL",
+    "canonical_key": "ldarvl",
+    "label": "LDARVL|Light detection and ranging  - front left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "LDARVM",
+    "canonical_key": "ldarvm",
+    "label": "LDARVM|Light detection and ranging  - front centre",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "LDARVR",
+    "canonical_key": "ldarvr",
+    "label": "LDARVR|Light detection and ranging  - front right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "LDMICM",
+    "canonical_key": "ldmicm",
+    "label": "LDM/ICM|Longitudal dynamic management",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "LEM",
+    "canonical_key": "lem",
+    "label": "LEM|Light effect manager",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "LHML",
+    "canonical_key": "lhml",
+    "label": "LHML|LED headlight module - left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "LHMR",
+    "canonical_key": "lhmr",
+    "label": "LHMR|LED headlight module - right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "LIM",
+    "canonical_key": "lim",
+    "label": "LIM|Charging module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "LM",
+    "canonical_key": "lm",
+    "label": "LM|Light module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "LSM",
+    "canonical_key": "lsm",
+    "label": "LSM|Steering column memory",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "LWS",
+    "canonical_key": "lws",
+    "label": "LWS|Steering angle sensor",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "MCPA",
+    "canonical_key": "mcpa",
+    "label": "MCPA|Motor control processor A",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "MCPB",
+    "canonical_key": "mcpb",
+    "label": "MCPB|Motor control processor B",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "MFL",
+    "canonical_key": "mfl",
+    "label": "MFL|Multifunction steering wheel",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "MMC",
+    "canonical_key": "mmc",
+    "label": "MMC|Multimedia changer",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "MMCD",
+    "canonical_key": "mmcd",
+    "label": "MMCD|Multimedia changer DSP",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "MMIF",
+    "canonical_key": "mmif",
+    "label": "MMIF|Car comunication computer - rear",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "MMIFC",
+    "canonical_key": "mmifc",
+    "label": "MMIFC|MOST/CAN-Gateway - rear",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "MOSTGW",
+    "canonical_key": "mostgw",
+    "label": "MOSTGW|MOST/CAN-Gateway (radio)",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "MPAD",
+    "canonical_key": "mpad",
+    "label": "MPAD|MID platform automated driving performance processor",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "MPADH",
+    "canonical_key": "mpadh",
+    "label": "MPADH|MID platform automated driving 4 core plus",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "MPADHSC",
+    "canonical_key": "mpadhsc",
+    "label": "MPADHSC|MID platform automated driving 4 core plus safety controller",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "MPADSSC",
+    "canonical_key": "mpadssc",
+    "label": "MPADSSC|MID platform automated driving smart safety controller",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "NAV",
+    "canonical_key": "nav",
+    "label": "NAV|Navigation",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "NIV",
+    "canonical_key": "niv",
+    "label": "NIV|Night vision",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "NVC",
+    "canonical_key": "nvc",
+    "label": "NVC|Night vision camera",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "OBC",
+    "canonical_key": "obc",
+    "label": "OBC|OnBoard charger",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "OC",
+    "canonical_key": "oc",
+    "label": "OC|Occupant classification",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "PCU48",
+    "canonical_key": "pcu48",
+    "label": "PCU48|Power control unit 48V",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "PCU",
+    "canonical_key": "pcu",
+    "label": "PCU|Power control unit",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "PDC",
+    "canonical_key": "pdc",
+    "label": "PDC|Park distance control",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "PGS",
+    "canonical_key": "pgs",
+    "label": "PGS|Passive Go system",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "PM",
+    "canonical_key": "pm",
+    "label": "PM|Power module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "PMA",
+    "canonical_key": "pma",
+    "label": "PMA|Parking maneuver assistant",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "RADIO",
+    "canonical_key": "radio",
+    "label": "RADIO|Radio / audio system module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "RAD_SAT",
+    "canonical_key": "rad_sat",
+    "label": "RAD/SAT|Satellite radio / tuner module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "RDC",
+    "canonical_key": "rdc",
+    "label": "RDC|Tire pressure monitoring",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "RDME",
+    "canonical_key": "rdme",
+    "label": "RDME|Range-extender motor electronics / hybrid interface module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "REM",
+    "canonical_key": "rem",
+    "label": "REM|Rear electronic module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "REMA_L",
+    "canonical_key": "rema_l",
+    "label": "REMA_L|Seat belt retractor - left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "REMA_R",
+    "canonical_key": "rema_r",
+    "label": "REMA_R|Seat belt retractor - right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "RFK",
+    "canonical_key": "rfk",
+    "label": "RFK|Rear-view camera system",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "RLM_1L",
+    "canonical_key": "rlm_1_l",
+    "label": "RLM_1L|Rear light module 1 - left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "RLM_1R",
+    "canonical_key": "rlm_1_r",
+    "label": "RLM_1R|Rear light module 1 -  right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "RLM_2L",
+    "canonical_key": "rlm_2_l",
+    "label": "RLM_2L|Rear light module 2 - left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "RLM_2R",
+    "canonical_key": "rlm_2_r",
+    "label": "RLM_2R|Rear light module 2 - right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "RLS",
+    "canonical_key": "rls",
+    "label": "RLS|Rain, light, and solar sensor",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "RSE",
+    "canonical_key": "rse",
+    "label": "RSE|Rear seat entertainment",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "RSE_HL",
+    "canonical_key": "rse_hl",
+    "label": "RSE_HL|Smart monitor - rear left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "RSE_HM",
+    "canonical_key": "rse_hm",
+    "label": "RSE_HM|Smart monitor - rear centre",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "RSE_HR",
+    "canonical_key": "rse_hr",
+    "label": "RSE_HR|Smart monitor - rear right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SAF",
+    "canonical_key": "saf",
+    "label": "SAF|Semi-active suspension",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SAS",
+    "canonical_key": "sas",
+    "label": "SAS|Special equipment controller",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SASL",
+    "canonical_key": "sasl",
+    "label": "SASL|Satellite A-pillar - left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SAS2",
+    "canonical_key": "sas2",
+    "label": "SAS2|Special equipment driver assistance",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SASR",
+    "canonical_key": "sasr",
+    "label": "SASR|Satellite A-pillar - right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SBA",
+    "canonical_key": "sba",
+    "label": "SBA|Sensotronic brake actuation",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SBSL",
+    "canonical_key": "sbsl",
+    "label": "SBSL|Satellite B-pillar - left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SBSR",
+    "canonical_key": "sbsr",
+    "label": "SBSR|Satellite B-pillar - right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SCR",
+    "canonical_key": "scr",
+    "label": "SCR|Selective catalytic reduction",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SEC",
+    "canonical_key": "sec",
+    "label": "SEC|Security vehicle module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SECUR",
+    "canonical_key": "secur",
+    "label": "SECUR|Security module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SFZ",
+    "canonical_key": "sfz",
+    "label": "SFZ|Satellite vehicle centre",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SGE48",
+    "canonical_key": "sge48",
+    "label": "SGE48|Starter generator",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SGE",
+    "canonical_key": "sge",
+    "label": "SGE|Starter generator",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SHD",
+    "canonical_key": "shd",
+    "label": "SHD|Roof unit, slide/tilt sunroof",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SHZH",
+    "canonical_key": "shzh",
+    "label": "SHZH|Fuel powered external heater",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SINE",
+    "canonical_key": "sine",
+    "label": "SINE|Siren and tilt alarm sensor",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SM",
+    "canonical_key": "sm",
+    "label": "SM|Seat memory",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SMBF",
+    "canonical_key": "smbf",
+    "label": "SMBF|Seat memory passenger",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SMBFH",
+    "canonical_key": "smbfh",
+    "label": "SMBFH|Seat memory rear passenger",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SME",
+    "canonical_key": "sme",
+    "label": "SME|Memory management electronics",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SMES1",
+    "canonical_key": "smes1",
+    "label": "SMES1|Memory management electronics 1",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SMES2",
+    "canonical_key": "smes2",
+    "label": "SMES2|Memory management electronics 2",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SMFA",
+    "canonical_key": "smfa",
+    "label": "SMFA|Seat memory driver",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SMFAH",
+    "canonical_key": "smfah",
+    "label": "SMFAH|Seat memory rear driver",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SPM",
+    "canonical_key": "spm",
+    "label": "SPM|Mirror passenger door",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SPNMHL",
+    "canonical_key": "spnmhl",
+    "label": "SPNMHL|Seat pneumatic module - rear left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SPNMHR",
+    "canonical_key": "spnmhr",
+    "label": "SPNMHR|Seat pneumatic module - rear right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SPNMVL",
+    "canonical_key": "spnmvl",
+    "label": "SPNMVL|Seat pneumatic module - front left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SPNMVR",
+    "canonical_key": "spnmvr",
+    "label": "SPNMVR|Seat pneumatic module - front right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SRS",
+    "canonical_key": "srs",
+    "label": "SRS|Airbag supplementary restraint system",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SRRECU",
+    "canonical_key": "srrecu",
+    "label": "SRRECU|Short range radar",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SRR_HL",
+    "canonical_key": "srr_hl",
+    "label": "SRR_HL|Short range radar - rear left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SRR_HR",
+    "canonical_key": "srr_hr",
+    "label": "SRR_HR|Short range radar - rear right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SRR_L",
+    "canonical_key": "srr_l",
+    "label": "SRR_L|Short range radar - left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SRR_R",
+    "canonical_key": "srr_r",
+    "label": "SRR_R|Short range radar - right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SRR_VL",
+    "canonical_key": "srr_vl",
+    "label": "SRR_VL|Short range radar - front left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SRR_VR",
+    "canonical_key": "srr_vr",
+    "label": "SRR_VR|Short range radar - front right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SSFA",
+    "canonical_key": "ssfa",
+    "label": "SSFA|Airbag satellite driver seat",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SSH",
+    "canonical_key": "ssh",
+    "label": "SSH|Airbag satellite rear seat",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "STVL",
+    "canonical_key": "stvl",
+    "label": "STVL|Airbag satellite - front left door",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "STVR",
+    "canonical_key": "stvr",
+    "label": "STVR|Airbag satellite - front right door",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SVS",
+    "canonical_key": "svs",
+    "label": "SVS|Speech processing system",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SVT",
+    "canonical_key": "svt",
+    "label": "SVT|Servotronic (electronic power steering)",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SZL",
+    "canonical_key": "szl",
+    "label": "SZL|Switch module steering column",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SZM",
+    "canonical_key": "szm",
+    "label": "SZM|Switch module central",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "SZMF",
+    "canonical_key": "szmf",
+    "label": "SZMF|Switch module central - rear",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "TBX",
+    "canonical_key": "tbx",
+    "label": "TBX|Touchbox",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "TCUULF",
+    "canonical_key": "tcuulf",
+    "label": "TCU/ULF|Telematic control unit",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "TEE1",
+    "canonical_key": "tee1",
+    "label": "TEE|Traction e-machine electronics",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "TEE2",
+    "canonical_key": "tee2",
+    "label": "TEE2|Traction e-machine electronics 2",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "TFE",
+    "canonical_key": "tfe",
+    "label": "TFE|Tank electronics",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "TMBF",
+    "canonical_key": "tmbf",
+    "label": "TMBF|Door control module - passenger",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "TMBFH",
+    "canonical_key": "tmbfh",
+    "label": "TMBFH|Door control module - passenger rear",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "TMFA",
+    "canonical_key": "tmfa",
+    "label": "TMFA|Door control module - driver",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "TMFAH",
+    "canonical_key": "tmfah",
+    "label": "TMFAH|Door control module - driver rear",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "TMSL",
+    "canonical_key": "tmsl",
+    "label": "TMSL|Driver module headlight - left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "TMSR",
+    "canonical_key": "tmsr",
+    "label": "TMSR|Driver module headlight - right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "TRSVC",
+    "canonical_key": "trsvc",
+    "label": "TRSVC|Top, rear, sideview camera",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "UEB",
+    "canonical_key": "ueb",
+    "label": "UEB|Roll-over sensor",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "UP_FPP",
+    "canonical_key": "up_fpp",
+    "label": "UP_FPP|Urban Pilot Computing Processor",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "UP_SC",
+    "canonical_key": "up_sc",
+    "label": "UP_SC|Urban Pilot Safety Controller",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "UP_SPP",
+    "canonical_key": "up_spp",
+    "label": "UP_SPP|Urban Pilot Computing Processor 2",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "USS",
+    "canonical_key": "uss",
+    "label": "USS|Ultrasonic side sensors",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "VGS",
+    "canonical_key": "vgs",
+    "label": "VGS|Transfer case control unit",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "VANOS",
+    "canonical_key": "vanos",
+    "label": "VANOS",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "VGSH",
+    "canonical_key": "vgsh",
+    "label": "VGSH|Vehicle sound generator rear",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "VID",
+    "canonical_key": "vid",
+    "label": "VID/TVM|Video module / TV module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "VIP",
+    "canonical_key": "vip",
+    "label": "VIP|Virtual integration platform",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "VSW",
+    "canonical_key": "vsw",
+    "label": "VSW|Video switch",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "VVT_B1",
+    "canonical_key": "vvt_b1",
+    "label": "VVT_B1|Variable valve timing bank 1",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "VVT_B2",
+    "canonical_key": "vvt_b2",
+    "label": "VVT_B2|Variable valve timing bank 2",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "WCA_H",
+    "canonical_key": "wca_h",
+    "label": "WCA_H|Wireless charging - rear",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "WCA_V",
+    "canonical_key": "wca_v",
+    "label": "WCA_V|Wireless charging - front",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "WIM",
+    "canonical_key": "wim",
+    "label": "WIM|Wiper motor module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "XENONL",
+    "canonical_key": "xenonl",
+    "label": "XENONL|Xenon light - left",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "XENONR",
+    "canonical_key": "xenonr",
+    "label": "XENONR|Xenon light - right",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ZBEF",
+    "canonical_key": "zbef",
+    "label": "ZBEF|Controller (iDrive) - rear",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ZFE",
+    "canonical_key": "zfe",
+    "label": "ZFE|Central chassis electronics basic",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ZGM",
+    "canonical_key": "zgm",
+    "label": "ZGW/ZGM/KGM|Central gateway module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ZHZ",
+    "canonical_key": "zhz",
+    "label": "ZHZ|Additional heater",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ZINS",
+    "canonical_key": "zins",
+    "label": "ZINS|Additional instruments chronometer",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ZKE",
+    "canonical_key": "zke",
+    "label": "ZKE|Central chassis module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  },
+  {
+    "raw_key": "ZV",
+    "canonical_key": "zv",
+    "label": "ZV|Central module",
+    "domain": "ecu_type",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "ecutypesEN.lng"
+  }
+]

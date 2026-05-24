@@ -1,0 +1,3827 @@
+[
+  {
+    "raw_key": "2WireAnalogSteeringColumnStalk",
+    "canonical_key": "2_wire_analog_steering_column_stalk",
+    "label": "2-wire analog steering column stalk",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aCCompressorMagneticClutch",
+    "canonical_key": "a_ccompressor_magnetic_clutch",
+    "label": "A/C compressor magnetic clutch",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "abortPowerWindowOneTouchMovementAfterDoorOpens",
+    "canonical_key": "abort_power_window_one_touch_movement_after_door_opens",
+    "label": "Abort power window one-touch movement after door opens",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "acousticAcknowledge10Milliseconds",
+    "canonical_key": "acoustic_acknowledge10_milliseconds",
+    "label": "Acoustic acknowledge 10 milliseconds",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "acousticAcknowledge20Milliseconds",
+    "canonical_key": "acoustic_acknowledge20_milliseconds",
+    "label": "Acoustic acknowledge 20 milliseconds",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "acousticAcknowledge40Milliseconds",
+    "canonical_key": "acoustic_acknowledge40_milliseconds",
+    "label": "Acoustic acknowledge 40 milliseconds",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "acousticAcknowledge80Milliseconds",
+    "canonical_key": "acoustic_acknowledge80_milliseconds",
+    "label": "Acoustic acknowledge 80 milliseconds",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "acousticAlarm",
+    "canonical_key": "acoustic_alarm",
+    "label": "Acoustic alarm",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "acousticLockingAcknowledgeSingleAlarmBeep",
+    "canonical_key": "acoustic_locking_acknowledge_single_alarm_beep",
+    "label": "Acoustic locking acknowledge (single alarm beep)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "acousticUnlockingAcknowledgeTwoAlarmBeeps",
+    "canonical_key": "acoustic_unlocking_acknowledge_two_alarm_beeps",
+    "label": "Acoustic unlocking acknowledge (two alarm beeps)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "activeCruiseControlAccIndicator",
+    "canonical_key": "active_cruise_control_acc_indicator",
+    "label": "Active cruise control (ACC) indicator",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "adaptiveHeadlightsAhlCorneringLights",
+    "canonical_key": "adaptive_headlights_ahl_cornering_lights",
+    "label": "Adaptive headlights (AHL) cornering lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "adaptiveHeadlightsAhlCorneringLightsEnabled",
+    "canonical_key": "adaptive_headlights_ahl_cornering_lights_enabled",
+    "label": "Adaptive headlights (AHL) cornering lights enabled",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "airConditioningCompressor",
+    "canonical_key": "air_conditioning_compressor",
+    "label": "Air conditioning compressor",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "alarmUltrasonicInteriorMonitoring",
+    "canonical_key": "alarm_ultrasonic_interior_monitoring",
+    "label": "Alarm ultrasonic interior monitoring",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveCounterForActiveCruiseControlAcc",
+    "canonical_key": "alive_counter_for_active_cruise_control_acc",
+    "label": "Alive counter for active cruise control (ACC)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveCounterForActiveFrontSteeringAfs",
+    "canonical_key": "alive_counter_for_active_front_steering_afs",
+    "label": "Alive counter for active front steering (AFS)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveCounterForActiveRollStabilizationArs",
+    "canonical_key": "alive_counter_for_active_roll_stabilization_ars",
+    "label": "Alive counter for active roll stabilization (ARS)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveCounterForAirbag",
+    "canonical_key": "alive_counter_for_airbag",
+    "label": "Alive counter for airbag",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveCounterForCentralGatewayModuleZgm",
+    "canonical_key": "alive_counter_for_central_gateway_module_zgm",
+    "label": "Alive counter for central gateway module (ZGM)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveCounterForDigitalMotorElectronicsDme",
+    "canonical_key": "alive_counter_for_digital_motor_electronics_dme",
+    "label": "Alive counter for digital motor electronics (DME)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveCounterForDriverFlipForwardSeatBackrestLock",
+    "canonical_key": "alive_counter_for_driver_flip_forward_seat_backrest_lock",
+    "label": "Alive counter for driver flip-forward seat backrest lock",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveCounterForDynamicStabilityControlDsc",
+    "canonical_key": "alive_counter_for_dynamic_stability_control_dsc",
+    "label": "Alive counter for dynamic stability control (DSC)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveCounterForElectronicDamperControlEdck",
+    "canonical_key": "alive_counter_for_electronic_damper_control_edck",
+    "label": "Alive counter for electronic damper control (EDCK)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveCounterForElectronicTransmissionControlEgs",
+    "canonical_key": "alive_counter_for_electronic_transmission_control_egs",
+    "label": "Alive counter for electronic transmission control (EGS)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveCounterForElectronicallyControlledFuelPumpEkp",
+    "canonical_key": "alive_counter_for_electronically_controlled_fuel_pump_ekp",
+    "label": "Alive counter for electronically controlled fuel pump (EKP)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveCounterForLongitudinalDynamicsManagementLdm",
+    "canonical_key": "alive_counter_for_longitudinal_dynamics_management_ldm",
+    "label": "Alive counter for longitudinal dynamics management (LDM)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveCounterForPassengerFlipForwardSeatBackrestLock",
+    "canonical_key": "alive_counter_for_passenger_flip_forward_seat_backrest_lock",
+    "label": "Alive counter for passenger flip-forward seat backrest lock",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveCounterForTcm",
+    "canonical_key": "alive_counter_for_tcm",
+    "label": "Alive counter for TCM",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveMonitoringForCarAccessSystemCas",
+    "canonical_key": "alive_monitoring_for_car_access_system_cas",
+    "label": "Alive monitoring for car access system (CAS)",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveMonitoringForElectronicHeightControlEhc",
+    "canonical_key": "alive_monitoring_for_electronic_height_control_ehc",
+    "label": "Alive monitoring for electronic height control (EHC)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveMonitoringForLightModuleLm",
+    "canonical_key": "alive_monitoring_for_light_module_lm",
+    "label": "Alive monitoring for light module (LM)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveMonitoringForTirePressureControlRdc",
+    "canonical_key": "alive_monitoring_for_tire_pressure_control_rdc",
+    "label": "Alive monitoring for tire pressure control (RDC)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "aliveMonitoringForTrailerModule",
+    "canonical_key": "alive_monitoring_for_trailer_module",
+    "label": "Alive monitoring for trailer module",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "antilockBrakingSystemAbs",
+    "canonical_key": "antilock_braking_system_abs",
+    "label": "Antilock braking system (ABS)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "antitheftAlarmSystemDwa",
+    "canonical_key": "antitheft_alarm_system_dwa",
+    "label": "Antitheft alarm system (DWA)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "antitheftAlarmSystemDwaArmingDisarming",
+    "canonical_key": "antitheft_alarm_system_dwa_arming_disarming",
+    "label": "Antitheft alarm system (DWA) arming/disarming",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "antitheftAlarmSystemDwaEmergencyDisarming",
+    "canonical_key": "antitheft_alarm_system_dwa_emergency_disarming",
+    "label": "Antitheft alarm system (DWA) emergency disarming",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "autoLockingBySpeed",
+    "canonical_key": "auto_locking_by_speed",
+    "label": "Auto-locking by speed",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "autoLockingBySpeedForKey1",
+    "canonical_key": "auto_locking_by_speed_for_key1",
+    "label": "Auto-locking by speed for key 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "autoLockingBySpeedForKey2",
+    "canonical_key": "auto_locking_by_speed_for_key2",
+    "label": "Auto-locking by speed for key 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "autoLockingBySpeedForKey3",
+    "canonical_key": "auto_locking_by_speed_for_key3",
+    "label": "Auto-locking by speed for key 3",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "autoLockingBySpeedForKey4",
+    "canonical_key": "auto_locking_by_speed_for_key4",
+    "label": "Auto-locking by speed for key 4",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "autoLockingThresholdE53Only",
+    "canonical_key": "auto_locking_threshold_e53_only",
+    "label": "Auto-locking threshold (E53 only)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "automaticImmobilizer",
+    "canonical_key": "automatic_immobilizer",
+    "label": "Automatic immobilizer",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "automaticStabilityControlAsc",
+    "canonical_key": "automatic_stability_control_asc",
+    "label": "Automatic stability control (ASC)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "automaticStartStopMsa",
+    "canonical_key": "automatic_start_stop_msa",
+    "label": "Automatic start/stop (MSA)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "automaticVerticalHeadlightAimControlLwr",
+    "canonical_key": "automatic_vertical_headlight_aim_control_lwr",
+    "label": "Automatic vertical headlight aim control (LWR)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "auxiliaryAirbagLight",
+    "canonical_key": "auxiliary_airbag_light",
+    "label": "Auxiliary airbag light",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "auxiliaryAirbagLight2",
+    "canonical_key": "auxiliary_airbag_light2",
+    "label": "Auxiliary airbag light 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "auxiliaryInput",
+    "canonical_key": "auxiliary_input",
+    "label": "Auxiliary input",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "auxiliaryLamp",
+    "canonical_key": "auxiliary_lamp",
+    "label": "Auxiliary lamp",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "averageSpeedUnit",
+    "canonical_key": "average_speed_unit",
+    "label": "Average speed unit",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "batteryCutOff11",
+    "canonical_key": "battery_cut_off11",
+    "label": "Battery cut-off 1 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "batteryCutOff12",
+    "canonical_key": "battery_cut_off12",
+    "label": "Battery cut-off 1 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "batteryType",
+    "canonical_key": "battery_type",
+    "label": "Battery type",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "bbva",
+    "canonical_key": "bbva",
+    "label": "BBVA",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "biXenonLights",
+    "canonical_key": "bi_xenon_lights",
+    "label": "Bi-xenon lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "bluetoothPortableIntegration",
+    "canonical_key": "bluetooth_portable_integration",
+    "label": "Bluetooth portable integration",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "brakePadWearWarning",
+    "canonical_key": "brake_pad_wear_warning",
+    "label": "Brake pad wear warning",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "busIndex",
+    "canonical_key": "bus_index",
+    "label": "Bus Index",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "canBusAutomaticStabilityControlAsc",
+    "canonical_key": "can_bus_automatic_stability_control_asc",
+    "label": "CAN-BUS automatic stability control (ASC)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "canBusElectronicBrakeForce",
+    "canonical_key": "can_bus_electronic_brake_force",
+    "label": "CAN-BUS electronic brake force",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "canBusFlag",
+    "canonical_key": "can_bus_flag",
+    "label": "CAN-BUS flag",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "canBusTachometerRpm",
+    "canonical_key": "can_bus_tachometer_rpm",
+    "label": "CAN-bus tachometer (RPM)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "canBusTerminal61Alternator",
+    "canonical_key": "can_bus_terminal61_alternator",
+    "label": "CAN-bus terminal 61 (alternator)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "carKeyMemoryEnabled",
+    "canonical_key": "car_key_memory_enabled",
+    "label": "Car/key memory enabled",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "carKeyMemoryForClimateControlOff",
+    "canonical_key": "car_key_memory_for_climate_control_off",
+    "label": "Car/key memory for climate control off",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "centerLockButtonCanLockVehicleAfterCrash",
+    "canonical_key": "center_lock_button_can_lock_vehicle_after_crash",
+    "label": "Center lock button can lock vehicle after crash",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "chassis",
+    "canonical_key": "chassis",
+    "label": "Chassis",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "chassisSpeedDependentPowerSteeringServotronic",
+    "canonical_key": "chassis_speed_dependent_power_steering_servotronic",
+    "label": "Chassis speed-dependent power steering (Servotronic)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "chassisType",
+    "canonical_key": "chassis_type",
+    "label": "Chassis type",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "checkControlTimeForCoolantLevel",
+    "canonical_key": "check_control_time_for_coolant_level",
+    "label": "Check control time for coolant level",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "checksumMonitoringForActiveCruiseControlAcc",
+    "canonical_key": "checksum_monitoring_for_active_cruise_control_acc",
+    "label": "Checksum monitoring for active cruise control (ACC)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "checksumMonitoringForElectronicTransmissionControlEgs",
+    "canonical_key": "checksum_monitoring_for_electronic_transmission_control_egs",
+    "label": "Checksum monitoring for electronic transmission control (EGS)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "codingCompleted",
+    "canonical_key": "coding_completed",
+    "label": "Coding completed",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "codingCompletedFlag",
+    "canonical_key": "coding_completed_flag",
+    "label": "Coding completed flag",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "codingCompletedFlag1",
+    "canonical_key": "coding_completed_flag1",
+    "label": "Coding completed flag 1",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "codingCompletedFlag3",
+    "canonical_key": "coding_completed_flag3",
+    "label": "Coding completed flag 3",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "codingIndex",
+    "canonical_key": "coding_index",
+    "label": "Coding index",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "coldMonitoringOfBrakeLights",
+    "canonical_key": "cold_monitoring_of_brake_lights",
+    "label": "Cold monitoring of brake lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "coldMonitoringOfFrontFogLights",
+    "canonical_key": "cold_monitoring_of_front_fog_lights",
+    "label": "Cold monitoring of front fog lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "coldMonitoringOfFrontStandingLightsOrAngelEyes",
+    "canonical_key": "cold_monitoring_of_front_standing_lights_or_angel_eyes",
+    "label": "Cold monitoring of front standing lights or angel eyes",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "coldMonitoringOfFrontTurnSignals",
+    "canonical_key": "cold_monitoring_of_front_turn_signals",
+    "label": "Cold monitoring of front turn signals",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "coldMonitoringOfHighBeams",
+    "canonical_key": "cold_monitoring_of_high_beams",
+    "label": "Cold monitoring of high beams",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "coldMonitoringOfInteriorLights2",
+    "canonical_key": "cold_monitoring_of_interior_lights2",
+    "label": "Cold monitoring of interior lights 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "coldMonitoringOfLicensePlateLights",
+    "canonical_key": "cold_monitoring_of_license_plate_lights",
+    "label": "Cold monitoring of license plate lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "coldMonitoringOfLowBeams",
+    "canonical_key": "cold_monitoring_of_low_beams",
+    "label": "Cold monitoring of low beams",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "coldMonitoringOfRearFogLights",
+    "canonical_key": "cold_monitoring_of_rear_fog_lights",
+    "label": "Cold monitoring of rear fog lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "coldMonitoringOfRearStandingLights",
+    "canonical_key": "cold_monitoring_of_rear_standing_lights",
+    "label": "Cold monitoring of rear standing lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "coldMonitoringOfRearTurnSignals",
+    "canonical_key": "cold_monitoring_of_rear_turn_signals",
+    "label": "Cold monitoring of rear turn signals",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "coldMonitoringOfThirdBrakeLight",
+    "canonical_key": "cold_monitoring_of_third_brake_light",
+    "label": "Cold monitoring of third brake light",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "coldMonitoringOfThirdBrakeLight2",
+    "canonical_key": "cold_monitoring_of_third_brake_light2",
+    "label": "Cold monitoring of third brake light 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "coldMonitoringOffWhenStartingEngine",
+    "canonical_key": "cold_monitoring_off_when_starting_engine",
+    "label": "Cold monitoring off when starting engine",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsDisplayTimeForYellowWarning",
+    "canonical_key": "condition_based_service_cbs_display_time_for_yellow_warning",
+    "label": "Condition based service (CBS) display time for yellow warning",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsIntervalDistanceForSparkPlugs",
+    "canonical_key": "condition_based_service_cbs_interval_distance_for_spark_plugs",
+    "label": "Condition based service (CBS) interval distance for spark plugs",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsIntervalDistanceForVehicleCheck",
+    "canonical_key": "condition_based_service_cbs_interval_distance_for_vehicle_check",
+    "label": "Condition based service (CBS) interval distance for vehicle check",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsIntervalTimeForBrakeFluid",
+    "canonical_key": "condition_based_service_cbs_interval_time_for_brake_fluid",
+    "label": "Condition based service (CBS) interval time for brake fluid",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsIntervalTimeForPreDeliveryInspection",
+    "canonical_key": "condition_based_service_cbs_interval_time_for_pre_delivery_inspection",
+    "label": "Condition based service (CBS) interval time for pre-delivery inspection",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsSourceForDaysCounter",
+    "canonical_key": "condition_based_service_cbs_source_for_days_counter",
+    "label": "Condition based service (CBS) source for days counter",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsStartingValueForAverageNumberOfKilometersPerWeek",
+    "canonical_key": "condition_based_service_cbs_starting_value_for_average_number_of_kilometers_per_week",
+    "label": "Condition based service (CBS) starting value for average number of kilometers per week",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsStatusForBrakeFluid",
+    "canonical_key": "condition_based_service_cbs_status_for_brake_fluid",
+    "label": "Condition based service (CBS) status for brake fluid",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsStatusForDieselParticleFilter",
+    "canonical_key": "condition_based_service_cbs_status_for_diesel_particle_filter",
+    "label": "Condition based service (CBS) status for diesel particle filter",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsStatusForEmissionInspectionSmogTest",
+    "canonical_key": "condition_based_service_cbs_status_for_emission_inspection_smog_test",
+    "label": "Condition based service (CBS) status for emission inspection (smog test)",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsStatusForEngineOil",
+    "canonical_key": "condition_based_service_cbs_status_for_engine_oil",
+    "label": "Condition based service (CBS) status for engine oil",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsStatusForFrontBrakePadWear",
+    "canonical_key": "condition_based_service_cbs_status_for_front_brake_pad_wear",
+    "label": "Condition based service (CBS) status for front brake pad wear",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsStatusForMicrofilter",
+    "canonical_key": "condition_based_service_cbs_status_for_microfilter",
+    "label": "Condition based service (CBS) status for microfilter",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsStatusForPreDeliveryInspection",
+    "canonical_key": "condition_based_service_cbs_status_for_pre_delivery_inspection",
+    "label": "Condition based service (CBS) status for pre-delivery inspection",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsStatusForRearBrakePadWear",
+    "canonical_key": "condition_based_service_cbs_status_for_rear_brake_pad_wear",
+    "label": "Condition based service (CBS) status for rear brake pad wear",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsStatusForSparkPlugs",
+    "canonical_key": "condition_based_service_cbs_status_for_spark_plugs",
+    "label": "Condition based service (CBS) status for spark plugs",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsStatusForStatutoryVehicleInspectionMot",
+    "canonical_key": "condition_based_service_cbs_status_for_statutory_vehicle_inspection_mot",
+    "label": "Condition based service (CBS) status for statutory vehicle inspection (MOT)",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsStatusForVehicleCheck",
+    "canonical_key": "condition_based_service_cbs_status_for_vehicle_check",
+    "label": "Condition based service (CBS) status for vehicle check",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsTelematicsServiceCallForBrakeFluid",
+    "canonical_key": "condition_based_service_cbs_telematics_service_call_for_brake_fluid",
+    "label": "Condition based service (CBS) telematics service call for brake fluid",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsTelematicsServiceCallForDieselParticleFilter",
+    "canonical_key": "condition_based_service_cbs_telematics_service_call_for_diesel_particle_filter",
+    "label": "Condition based service (CBS) telematics service call for diesel particle filter",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsTelematicsServiceCallForEmissionInspectionSmogTest",
+    "canonical_key": "condition_based_service_cbs_telematics_service_call_for_emission_inspection_smog_test",
+    "label": "Condition based service (CBS) telematics service call for emission inspection (smog test)",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsTelematicsServiceCallForEngineOil",
+    "canonical_key": "condition_based_service_cbs_telematics_service_call_for_engine_oil",
+    "label": "Condition based service (CBS) telematics service call for engine oil",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsTelematicsServiceCallForFrontBrakePadWear",
+    "canonical_key": "condition_based_service_cbs_telematics_service_call_for_front_brake_pad_wear",
+    "label": "Condition based service (CBS) telematics service call for front brake pad wear",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsTelematicsServiceCallForMicrofilter",
+    "canonical_key": "condition_based_service_cbs_telematics_service_call_for_microfilter",
+    "label": "Condition based service (CBS) telematics service call for microfilter",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsTelematicsServiceCallForPreDeliveryInspection",
+    "canonical_key": "condition_based_service_cbs_telematics_service_call_for_pre_delivery_inspection",
+    "label": "Condition based service (CBS) telematics service call for pre-delivery inspection",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsTelematicsServiceCallForRearBrakePadWear",
+    "canonical_key": "condition_based_service_cbs_telematics_service_call_for_rear_brake_pad_wear",
+    "label": "Condition based service (CBS) telematics service call for rear brake pad wear",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsTelematicsServiceCallForSparkPlugs",
+    "canonical_key": "condition_based_service_cbs_telematics_service_call_for_spark_plugs",
+    "label": "Condition based service (CBS) telematics service call for spark plugs",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsTelematicsServiceCallForStatutoryVehicleInspectionMot",
+    "canonical_key": "condition_based_service_cbs_telematics_service_call_for_statutory_vehicle_inspection_mot",
+    "label": "Condition based service (CBS) telematics service call for statutory vehicle inspection (MOT)",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsTelematicsServiceCallForVehicleCheck",
+    "canonical_key": "condition_based_service_cbs_telematics_service_call_for_vehicle_check",
+    "label": "Condition based service (CBS) telematics service call for vehicle check",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsUnitForBrakeFluid",
+    "canonical_key": "condition_based_service_cbs_unit_for_brake_fluid",
+    "label": "Condition based service (CBS) unit for brake fluid",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsUnitForDieselParticleFilter",
+    "canonical_key": "condition_based_service_cbs_unit_for_diesel_particle_filter",
+    "label": "Condition based service (CBS) unit for diesel particle filter",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsUnitForEmissionInspectionSmogTest",
+    "canonical_key": "condition_based_service_cbs_unit_for_emission_inspection_smog_test",
+    "label": "Condition based service (CBS) unit for emission inspection (smog test)",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsUnitForEngineOil",
+    "canonical_key": "condition_based_service_cbs_unit_for_engine_oil",
+    "label": "Condition based service (CBS) unit for engine oil",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsUnitForFrontBrakePadWear",
+    "canonical_key": "condition_based_service_cbs_unit_for_front_brake_pad_wear",
+    "label": "Condition based service (CBS) unit for front brake pad wear",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsUnitForMicrofilter",
+    "canonical_key": "condition_based_service_cbs_unit_for_microfilter",
+    "label": "Condition based service (CBS) unit for microfilter",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsUnitForPreDeliveryInspection",
+    "canonical_key": "condition_based_service_cbs_unit_for_pre_delivery_inspection",
+    "label": "Condition based service (CBS) unit for pre-delivery inspection",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsUnitForRearBrakePadWear",
+    "canonical_key": "condition_based_service_cbs_unit_for_rear_brake_pad_wear",
+    "label": "Condition based service (CBS) unit for rear brake pad wear",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsUnitForSparkPlugs",
+    "canonical_key": "condition_based_service_cbs_unit_for_spark_plugs",
+    "label": "Condition based service (CBS) unit for spark plugs",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsUnitForStatutoryVehicleInspectionMot",
+    "canonical_key": "condition_based_service_cbs_unit_for_statutory_vehicle_inspection_mot",
+    "label": "Condition based service (CBS) unit for statutory vehicle inspection (MOT)",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "conditionBasedServiceCbsUnitForVehicleInspection",
+    "canonical_key": "condition_based_service_cbs_unit_for_vehicle_inspection",
+    "label": "Condition based service (CBS) unit for vehicle inspection",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "controlUnitPassengerSideDoor",
+    "canonical_key": "control_unit_passenger_side_door",
+    "label": "Control unit passenger side door",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "convertibleFunction",
+    "canonical_key": "convertible_function",
+    "label": "Convertible function",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "corneringLightsActivateWithOneTouchTurnSignal",
+    "canonical_key": "cornering_lights_activate_with_one_touch_turn_signal",
+    "label": "Cornering lights activate with one-touch turn signal",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "corneringLightsCustomSwitchOffConditions",
+    "canonical_key": "cornering_lights_custom_switch_off_conditions",
+    "label": "Cornering lights custom switch-off conditions",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "corneringLightsEnabledUntilAdaptiveHeadlightsAhlSwitchedOff",
+    "canonical_key": "cornering_lights_enabled_until_adaptive_headlights_ahl_switched_off",
+    "label": "Cornering lights enabled until adaptive headlights (AHL) switched off",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "corneringLightsEnabledUntilAhlSwitchedOff",
+    "canonical_key": "cornering_lights_enabled_until_ahl_switched_off",
+    "label": "Cornering lights enabled until AHL switched off",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "corneringLightsEnabledWhenLightSwitchSetToLowBeams",
+    "canonical_key": "cornering_lights_enabled_when_light_switch_set_to_low_beams",
+    "label": "Cornering lights enabled when light switch set to low beams",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "corneringLightsInBothDirectionsWhenReversingAndTurning",
+    "canonical_key": "cornering_lights_in_both_directions_when_reversing_and_turning",
+    "label": "Cornering lights in both directions when reversing and turning",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "corneringLightsInReverseOnlyWhenTurning",
+    "canonical_key": "cornering_lights_in_reverse_only_when_turning",
+    "label": "Cornering lights in reverse only when turning",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "countryVariant",
+    "canonical_key": "country_variant",
+    "label": "Country variant",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "cruiseControl",
+    "canonical_key": "cruise_control",
+    "label": "Cruise control",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "cutOffSpeedStarterMotor",
+    "canonical_key": "cut_off_speed_starter_motor",
+    "label": "Cut-off speed starter motor",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "cutOffTimeStarterMotor",
+    "canonical_key": "cut_off_time_starter_motor",
+    "label": "Cut-off time starter motor",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "cylinderCount",
+    "canonical_key": "cylinder_count",
+    "label": "Cylinder count",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "daytimeRunningLightsDimmedHighBeams",
+    "canonical_key": "daytime_running_lights_dimmed_high_beams",
+    "label": "Daytime running lights - dimmed high beams",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "daytimeRunningLightsEurope",
+    "canonical_key": "daytime_running_lights_europe",
+    "label": "Daytime running lights - Europe",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "delaySeatOccupancyDetectionSbe1Status1",
+    "canonical_key": "delay_seat_occupancy_detection_sbe1_status1",
+    "label": "Delay seat occupancy detection (SBE1) status 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "delaySeatOccupancyDetectionSbe1Status2",
+    "canonical_key": "delay_seat_occupancy_detection_sbe1_status2",
+    "label": "Delay seat occupancy detection (SBE1) status 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "deploymentCondition",
+    "canonical_key": "deployment_condition",
+    "label": "Deployment condition",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "deploymentCondition2",
+    "canonical_key": "deployment_condition2",
+    "label": "Deployment condition 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "diagnosticIndex",
+    "canonical_key": "diagnostic_index",
+    "label": "Diagnostic index",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "dimmedBrakeLightsAsStandingLights",
+    "canonical_key": "dimmed_brake_lights_as_standing_lights",
+    "label": "Dimmed brake lights as standing lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "dimmedHighBeamsAsDaytimeRunningLights",
+    "canonical_key": "dimmed_high_beams_as_daytime_running_lights",
+    "label": "Dimmed high beams as daytime running lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "disableCentralLockingByKeyInPassengerDoorLockE53Only",
+    "canonical_key": "disable_central_locking_by_key_in_passenger_door_lock_e53_only",
+    "label": "Disable central locking by key in passenger door lock (E53 only)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "disableInteriorLightsOnFault",
+    "canonical_key": "disable_interior_lights_on_fault",
+    "label": "Disable interior lights on fault",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "displayFlipForwardSeatBackrestLockWarning",
+    "canonical_key": "display_flip_forward_seat_backrest_lock_warning",
+    "label": "Display flip-forward seat backrest lock warning",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "distanceUnit",
+    "canonical_key": "distance_unit",
+    "label": "Distance unit",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "doorContactFront",
+    "canonical_key": "door_contact_front",
+    "label": "Door contact front",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "doorLockTime",
+    "canonical_key": "door_lock_time",
+    "label": "Door lock time",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "driverAirbag1",
+    "canonical_key": "driver_airbag1",
+    "label": "Driver airbag 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "driverAirbag2",
+    "canonical_key": "driver_airbag2",
+    "label": "Driver airbag 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "driverAirbagStage2",
+    "canonical_key": "driver_airbag_stage2",
+    "label": "Driver airbag stage 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "driverAirbagStage21",
+    "canonical_key": "driver_airbag_stage21",
+    "label": "Driver airbag stage 2 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "driverFlipForwardSeatBackrestLock1",
+    "canonical_key": "driver_flip_forward_seat_backrest_lock1",
+    "label": "Driver flip-forward seat backrest lock 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "driverFlipForwardSeatBackrestLock2",
+    "canonical_key": "driver_flip_forward_seat_backrest_lock2",
+    "label": "Driver flip-forward seat backrest lock 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "driverSeatBeltBuckle1",
+    "canonical_key": "driver_seat_belt_buckle1",
+    "label": "Driver seat belt buckle 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "driverSeatBeltBuckle2",
+    "canonical_key": "driver_seat_belt_buckle2",
+    "label": "Driver seat belt buckle 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "driverSeatBeltTensioner1",
+    "canonical_key": "driver_seat_belt_tensioner1",
+    "label": "Driver seat belt tensioner 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "driverSeatBeltTensioner2",
+    "canonical_key": "driver_seat_belt_tensioner2",
+    "label": "Driver seat belt tensioner 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "driverSeatBeltWarning",
+    "canonical_key": "driver_seat_belt_warning",
+    "label": "Driver seat belt warning",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "driverSeatBeltWarning1",
+    "canonical_key": "driver_seat_belt_warning1",
+    "label": "Driver seat belt warning 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "drivingDistanceBeforeSeatBeltWarning",
+    "canonical_key": "driving_distance_before_seat_belt_warning",
+    "label": "Driving distance before seat belt warning",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "dynamicDriveControlFdcInstalled",
+    "canonical_key": "dynamic_drive_control_fdc_installed",
+    "label": "Dynamic drive control (FDC) installed",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "dynamicPerformanceControlDpc",
+    "canonical_key": "dynamic_performance_control_dpc",
+    "label": "Dynamic performance control (DPC)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "dynamicVerticalHeadlightAimControlLwr",
+    "canonical_key": "dynamic_vertical_headlight_aim_control_lwr",
+    "label": "Dynamic vertical headlight aim control (LWR)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "e52Z8Functionality",
+    "canonical_key": "e52_z8_functionality",
+    "label": "E52 (Z8) functionality",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "electronicBrakeForceLight",
+    "canonical_key": "electronic_brake_force_light",
+    "label": "Electronic brake force light",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "emergencyPowerSiren",
+    "canonical_key": "emergency_power_siren",
+    "label": "Emergency power siren",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "engineCylinderCount",
+    "canonical_key": "engine_cylinder_count",
+    "label": "Engine cylinder count",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "engineFactor",
+    "canonical_key": "engine_factor",
+    "label": "Engine factor",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "engineOilLevelIndication",
+    "canonical_key": "engine_oil_level_indication",
+    "label": "Engine oil level indication",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "engineStartOnlyInParkOrNeutralGear",
+    "canonical_key": "engine_start_only_in_park_or_neutral_gear",
+    "label": "Engine start only in park or neutral gear",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "engineType",
+    "canonical_key": "engine_type",
+    "label": "Engine type",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "esa",
+    "canonical_key": "esa",
+    "label": "ESA",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "ewsInterface",
+    "canonical_key": "ews_interface",
+    "label": "EWS interface",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "extendFollowMeHomeLightsWithFlashToPass",
+    "canonical_key": "extend_follow_me_home_lights_with_flash_to_pass",
+    "label": "Extend follow-me-home lights with flash-to-pass",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "foldingOutsideMirrors",
+    "canonical_key": "folding_outside_mirrors",
+    "label": "Folding outside mirrors",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "followMeHomeLights",
+    "canonical_key": "follow_me_home_lights",
+    "label": "Follow-me-home lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "followMeHomeLightsActivatedByLockingWithRemoteControl",
+    "canonical_key": "follow_me_home_lights_activated_by_locking_with_remote_control",
+    "label": "Follow-me-home lights activated by locking with remote control",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "followMeHomeLightsWithInstrumentLights",
+    "canonical_key": "follow_me_home_lights_with_instrument_lights",
+    "label": "Follow-me-home lights with instrument lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "frontAndRearFogPushButtonsOnLightSwitch",
+    "canonical_key": "front_and_rear_fog_push_buttons_on_light_switch",
+    "label": "Front and rear fog push buttons on light switch",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "frontFogLightsOffWhenStartingEngine",
+    "canonical_key": "front_fog_lights_off_when_starting_engine",
+    "label": "Front fog lights off when starting engine",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "frontPowerWindows",
+    "canonical_key": "front_power_windows",
+    "label": "Front power windows",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "frontPowerWindowsJammingProtection",
+    "canonical_key": "front_power_windows_jamming_protection",
+    "label": "Front power windows jamming protection",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "frontStandingLights",
+    "canonical_key": "front_standing_lights",
+    "label": "Front standing lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "fuelConsumptionDisplay1",
+    "canonical_key": "fuel_consumption_display1",
+    "label": "Fuel consumption display 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "fuelConsumptionDisplay2",
+    "canonical_key": "fuel_consumption_display2",
+    "label": "Fuel consumption display 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "fuelConsumptionGaugeDampingFactor",
+    "canonical_key": "fuel_consumption_gauge_damping_factor",
+    "label": "Fuel consumption gauge damping factor",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "fuelConsumptionUnit",
+    "canonical_key": "fuel_consumption_unit",
+    "label": "Fuel consumption unit",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "fuelInjectionCharacteristicCurveSlope",
+    "canonical_key": "fuel_injection_characteristic_curve_slope",
+    "label": "Fuel injection characteristic curve slope",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "fuelQuantityUnit",
+    "canonical_key": "fuel_quantity_unit",
+    "label": "Fuel quantity unit",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "fuelTankReserveThreshold",
+    "canonical_key": "fuel_tank_reserve_threshold",
+    "label": "Fuel tank reserve threshold",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "fuelTankUpDownThreshold",
+    "canonical_key": "fuel_tank_up_down_threshold",
+    "label": "Fuel tank up/down threshold",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "gallonValue",
+    "canonical_key": "gallon_value",
+    "label": "Gallon value",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "glassBreakDetectorFrontDriverWindow",
+    "canonical_key": "glass_break_detector_front_driver_window",
+    "label": "Glass break detector front driver window",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "glassBreakDetectorFrontPassengerWindow",
+    "canonical_key": "glass_break_detector_front_passenger_window",
+    "label": "Glass break detector front passenger window",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "glassBreakDetectorRearDriverWindow",
+    "canonical_key": "glass_break_detector_rear_driver_window",
+    "label": "Glass break detector rear driver window",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "glassBreakDetectorRearPassengerWindow",
+    "canonical_key": "glass_break_detector_rear_passenger_window",
+    "label": "Glass break detector rear passenger window",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "glassBreakDetectorRearWindow",
+    "canonical_key": "glass_break_detector_rear_window",
+    "label": "Glass break detector rear window",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "glassSunroof",
+    "canonical_key": "glass_sunroof",
+    "label": "Glass sunroof",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hazardLights",
+    "canonical_key": "hazard_lights",
+    "label": "Hazard lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hazardLightsEnergySavingMode",
+    "canonical_key": "hazard_lights_energy_saving_mode",
+    "label": "Hazard lights energy saving mode",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "headlightCleaning",
+    "canonical_key": "headlight_cleaning",
+    "label": "Headlight cleaning",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "highBeamsOffWhenStartingEngine",
+    "canonical_key": "high_beams_off_when_starting_engine",
+    "label": "High beams off when starting engine",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hillDescentControlHdcInstalled",
+    "canonical_key": "hill_descent_control_hdc_installed",
+    "label": "Hill descent control (HDC) installed",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hotMonitoringOfBrakeLights",
+    "canonical_key": "hot_monitoring_of_brake_lights",
+    "label": "Hot monitoring of brake lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hotMonitoringOfFrontFogLights",
+    "canonical_key": "hot_monitoring_of_front_fog_lights",
+    "label": "Hot monitoring of front fog lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hotMonitoringOfFrontStandingLightsOrAngelEyes",
+    "canonical_key": "hot_monitoring_of_front_standing_lights_or_angel_eyes",
+    "label": "Hot monitoring of front standing lights or angel eyes",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hotMonitoringOfFrontTurnSignals",
+    "canonical_key": "hot_monitoring_of_front_turn_signals",
+    "label": "Hot monitoring of front turn signals",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hotMonitoringOfHighBeams",
+    "canonical_key": "hot_monitoring_of_high_beams",
+    "label": "Hot monitoring of high beams",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hotMonitoringOfInteriorLights2",
+    "canonical_key": "hot_monitoring_of_interior_lights2",
+    "label": "Hot monitoring of interior lights 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hotMonitoringOfLicensePlateLights",
+    "canonical_key": "hot_monitoring_of_license_plate_lights",
+    "label": "Hot monitoring of license plate lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hotMonitoringOfLowBeams",
+    "canonical_key": "hot_monitoring_of_low_beams",
+    "label": "Hot monitoring of low beams",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hotMonitoringOfRearFogLights",
+    "canonical_key": "hot_monitoring_of_rear_fog_lights",
+    "label": "Hot monitoring of rear fog lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hotMonitoringOfRearStandingLights",
+    "canonical_key": "hot_monitoring_of_rear_standing_lights",
+    "label": "Hot monitoring of rear standing lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hotMonitoringOfRearTurnSignals",
+    "canonical_key": "hot_monitoring_of_rear_turn_signals",
+    "label": "Hot monitoring of rear turn signals",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hotMonitoringOfThirdBrakeLight",
+    "canonical_key": "hot_monitoring_of_third_brake_light",
+    "label": "Hot monitoring of third brake light",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hourlyBeepFlag",
+    "canonical_key": "hourly_beep_flag",
+    "label": "Hourly beep flag",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hoursClock",
+    "canonical_key": "hours_clock",
+    "label": "Hours (clock)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hydraulicActuatedTrunkLid",
+    "canonical_key": "hydraulic_actuated_trunk_lid",
+    "label": "Hydraulic actuated trunk lid",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "hydraulicBrakeAssistHba",
+    "canonical_key": "hydraulic_brake_assist_hba",
+    "label": "Hydraulic brake assist (HBA)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "identificationTimeoutForActiveCruiseControlAcc",
+    "canonical_key": "identification_timeout_for_active_cruise_control_acc",
+    "label": "Identification timeout for active cruise control (ACC)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "identificationTimeoutForActiveFrontSteeringAfs",
+    "canonical_key": "identification_timeout_for_active_front_steering_afs",
+    "label": "Identification timeout for active front steering (AFS)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "identificationTimeoutForActiveRollStabilizationArs",
+    "canonical_key": "identification_timeout_for_active_roll_stabilization_ars",
+    "label": "Identification timeout for active roll stabilization (ARS)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "identificationTimeoutForAirbag",
+    "canonical_key": "identification_timeout_for_airbag",
+    "label": "Identification timeout for airbag",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "identificationTimeoutForCentralGatewayModuleZgm",
+    "canonical_key": "identification_timeout_for_central_gateway_module_zgm",
+    "label": "Identification timeout for central gateway module (ZGM)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "identificationTimeoutForDigitalMotorElectronicsDme",
+    "canonical_key": "identification_timeout_for_digital_motor_electronics_dme",
+    "label": "Identification timeout for digital motor electronics (DME)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "identificationTimeoutForDriverFlipForwardSeatBackrestLock",
+    "canonical_key": "identification_timeout_for_driver_flip_forward_seat_backrest_lock",
+    "label": "Identification timeout for driver flip-forward seat backrest lock",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "identificationTimeoutForDynamicDrivingControlFdc",
+    "canonical_key": "identification_timeout_for_dynamic_driving_control_fdc",
+    "label": "Identification timeout for dynamic driving control (FDC)",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "identificationTimeoutForDynamicStabilityControlDsc",
+    "canonical_key": "identification_timeout_for_dynamic_stability_control_dsc",
+    "label": "Identification timeout for dynamic stability control (DSC)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "identificationTimeoutForElectronicTransmissionControlEgs",
+    "canonical_key": "identification_timeout_for_electronic_transmission_control_egs",
+    "label": "Identification timeout for electronic transmission control (EGS)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "identificationTimeoutForElectronicallyControlledFuelPumpEkp",
+    "canonical_key": "identification_timeout_for_electronically_controlled_fuel_pump_ekp",
+    "label": "Identification timeout for electronically controlled fuel pump (EKP)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "identificationTimeoutForHillDescentControlHdc",
+    "canonical_key": "identification_timeout_for_hill_descent_control_hdc",
+    "label": "Identification timeout for hill descent control (HDC)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "identificationTimeoutForLongitudinalDynamicsManagementLdm",
+    "canonical_key": "identification_timeout_for_longitudinal_dynamics_management_ldm",
+    "label": "Identification timeout for longitudinal dynamics management (LDM)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "identificationTimeoutForPassengerFlipForwardSeatBackrestLock",
+    "canonical_key": "identification_timeout_for_passenger_flip_forward_seat_backrest_lock",
+    "label": "Identification timeout for passenger flip-forward seat backrest lock",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "ignoreLeftCorneringLightFault",
+    "canonical_key": "ignore_left_cornering_light_fault",
+    "label": "Ignore left cornering light fault",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "ignoreLeftVerticalHeadlightAimControlLwr",
+    "canonical_key": "ignore_left_vertical_headlight_aim_control_lwr",
+    "label": "Ignore left vertical headlight aim control (LWR)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "ignoreRightCorneringLightFault",
+    "canonical_key": "ignore_right_cornering_light_fault",
+    "label": "Ignore right cornering light fault",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "increaseIdleEngineSpeedWhenLowVoltage",
+    "canonical_key": "increase_idle_engine_speed_when_low_voltage",
+    "label": "Increase idle engine speed when low voltage",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "independentParkHeating",
+    "canonical_key": "independent_park_heating",
+    "label": "Independent park heating",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "independentParkHeatingAuxiliaryHeatingDisabled",
+    "canonical_key": "independent_park_heating_auxiliary_heating_disabled",
+    "label": "Independent park heating / auxiliary heating disabled",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "independentParkHeatingControl",
+    "canonical_key": "independent_park_heating_control",
+    "label": "Independent park heating control",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "independentParkVentilation",
+    "canonical_key": "independent_park_ventilation",
+    "label": "Independent park ventilation",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "independentParkingHeating",
+    "canonical_key": "independent_parking_heating",
+    "label": "Independent parking heating",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "infraredRemoteControlOnPassengerDoor",
+    "canonical_key": "infrared_remote_control_on_passenger_door",
+    "label": "Infrared remote control on passenger door",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "installationLocation",
+    "canonical_key": "installation_location",
+    "label": "Installation location",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "instrumentClusterType",
+    "canonical_key": "instrument_cluster_type",
+    "label": "Instrument cluster type",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "instrumentLightsOnWithDaytimeRunningLights",
+    "canonical_key": "instrument_lights_on_with_daytime_running_lights",
+    "label": "Instrument lights on with daytime running lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "intelligentAlternatorControlIgr",
+    "canonical_key": "intelligent_alternator_control_igr",
+    "label": "Intelligent alternator control (IGR)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "intensiveWindscreenWashing",
+    "canonical_key": "intensive_windscreen_washing",
+    "label": "Intensive windscreen washing",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "interiorLightsSwitchOnWhenTrunkLidOpened",
+    "canonical_key": "interior_lights_switch_on_when_trunk_lid_opened",
+    "label": "Interior lights switch on when trunk lid opened",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "jammingProtectionMoveBack",
+    "canonical_key": "jamming_protection_move_back",
+    "label": "Jamming protection move back",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "kBusReleaseWithoutKey",
+    "canonical_key": "k_bus_release_without_key",
+    "label": "K-bus release without key",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "keyLeftInIgnitionWarningWhenOpeningDoor",
+    "canonical_key": "key_left_in_ignition_warning_when_opening_door",
+    "label": "Key left in ignition warning when opening door",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "language",
+    "canonical_key": "language",
+    "label": "Language",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "languageCode",
+    "canonical_key": "language_code",
+    "label": "Language code",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "leftHandTraffic",
+    "canonical_key": "left_hand_traffic",
+    "label": "Left-hand traffic",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "leftHeadAirbag1",
+    "canonical_key": "left_head_airbag1",
+    "label": "Left head airbag 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "leftHeadAirbag2",
+    "canonical_key": "left_head_airbag2",
+    "label": "Left head airbag 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "leftSideAirbag1",
+    "canonical_key": "left_side_airbag1",
+    "label": "Left side airbag 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "leftSideAirbag2",
+    "canonical_key": "left_side_airbag2",
+    "label": "Left side airbag 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "logicLimitedSlipDifferential",
+    "canonical_key": "logic_limited_slip_differential",
+    "label": "Logic limited-slip differential",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "lowBeamsOffWhenStartingEngine",
+    "canonical_key": "low_beams_off_when_starting_engine",
+    "label": "Low beams off when starting engine",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "lowOrFreezingOutsideTemperatureWarningGong",
+    "canonical_key": "low_or_freezing_outside_temperature_warning_gong",
+    "label": "Low or freezing outside temperature warning gong",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "maximumBrakeAssistance",
+    "canonical_key": "maximum_brake_assistance",
+    "label": "Maximum brake assistance",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "maximumSpeedForHeadlightsStraightAhead",
+    "canonical_key": "maximum_speed_for_headlights_straight_ahead",
+    "label": "Maximum speed for headlights straight-ahead",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "minimumSpeedForHeadlightsStraightAhead",
+    "canonical_key": "minimum_speed_for_headlights_straight_ahead",
+    "label": "Minimum speed for headlights straight-ahead",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "modelVariant",
+    "canonical_key": "model_variant",
+    "label": "Model variant",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "offsetLeftRear",
+    "canonical_key": "offset_left_rear",
+    "label": "Offset left rear",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "offsetRightRear",
+    "canonical_key": "offset_right_rear",
+    "label": "Offset right rear",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "oilServiceInterval",
+    "canonical_key": "oil_service_interval",
+    "label": "Oil service interval",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "oilTemperature",
+    "canonical_key": "oil_temperature",
+    "label": "Oil temperature",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "onBoardComputerObc",
+    "canonical_key": "on_board_computer_obc",
+    "label": "On-board computer (OBC)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "onBoardComputerObc2",
+    "canonical_key": "on_board_computer_obc2",
+    "label": "On-board computer (OBC) 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "onBoardComputerObcDigitalSpeedDisplay",
+    "canonical_key": "on_board_computer_obc_digital_speed_display",
+    "label": "On-board computer (OBC) digital speed display",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "onBoardComputerObcImmobilizer",
+    "canonical_key": "on_board_computer_obc_immobilizer",
+    "label": "On-board computer (OBC) immobilizer",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "onBoardComputerObcSpeedLimitEnabled",
+    "canonical_key": "on_board_computer_obc_speed_limit_enabled",
+    "label": "On-board computer (OBC) speed limit enabled",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "onBoardComputerObcYear",
+    "canonical_key": "on_board_computer_obc_year",
+    "label": "On-board computer (OBC) year",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "oneTouchClosingAllPowerWindowsWithAllWindowsButtonConvertible",
+    "canonical_key": "one_touch_closing_all_power_windows_with_all_windows_button_convertible",
+    "label": "One-touch closing all power windows with all-windows button (convertible)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "oneTouchClosingDriverPowerWindow",
+    "canonical_key": "one_touch_closing_driver_power_window",
+    "label": "One-touch closing driver power window",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "oneTouchClosingPassengerPowerWindow",
+    "canonical_key": "one_touch_closing_passenger_power_window",
+    "label": "One-touch closing passenger power window",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "oneTouchClosingRearPowerWindows",
+    "canonical_key": "one_touch_closing_rear_power_windows",
+    "label": "One-touch closing rear power windows",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "oneTouchClosingSunroof",
+    "canonical_key": "one_touch_closing_sunroof",
+    "label": "One-touch closing sunroof",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "oneTouchOpeningAllPowerWindowsWithAllWindowsButtonConvertible",
+    "canonical_key": "one_touch_opening_all_power_windows_with_all_windows_button_convertible",
+    "label": "One-touch opening all power windows with all-windows button (convertible)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "oneTouchOpeningDriverPowerWindow",
+    "canonical_key": "one_touch_opening_driver_power_window",
+    "label": "One-touch opening driver power window",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "oneTouchOpeningPassengerPowerWindow",
+    "canonical_key": "one_touch_opening_passenger_power_window",
+    "label": "One-touch opening passenger power window",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "oneTouchOpeningRearPowerWindows",
+    "canonical_key": "one_touch_opening_rear_power_windows",
+    "label": "One-touch opening rear power windows",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "oneTouchOpeningSunroof",
+    "canonical_key": "one_touch_opening_sunroof",
+    "label": "One-touch opening sunroof",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "openPowerWindowsWhenOpeningConvertibleTop",
+    "canonical_key": "open_power_windows_when_opening_convertible_top",
+    "label": "Open power windows when opening convertible top",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "outsideMirrorsHeating",
+    "canonical_key": "outside_mirrors_heating",
+    "label": "Outside mirrors heating",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "outsideMirrorsMemory",
+    "canonical_key": "outside_mirrors_memory",
+    "label": "Outside mirrors memory",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "parkingLights",
+    "canonical_key": "parking_lights",
+    "label": "Parking lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "passengerAirbag1",
+    "canonical_key": "passenger_airbag1",
+    "label": "Passenger airbag 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "passengerAirbag2",
+    "canonical_key": "passenger_airbag2",
+    "label": "Passenger airbag 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "passengerAirbagStage21",
+    "canonical_key": "passenger_airbag_stage21",
+    "label": "Passenger airbag stage 2 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "passengerAirbagStage22",
+    "canonical_key": "passenger_airbag_stage22",
+    "label": "Passenger airbag stage 2 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "passengerFlipForwardSeatBackrestLock1",
+    "canonical_key": "passenger_flip_forward_seat_backrest_lock1",
+    "label": "Passenger flip-forward seat backrest lock 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "passengerFlipForwardSeatBackrestLock2",
+    "canonical_key": "passenger_flip_forward_seat_backrest_lock2",
+    "label": "Passenger flip-forward seat backrest lock 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "passengerSeatBeltBuckle1",
+    "canonical_key": "passenger_seat_belt_buckle1",
+    "label": "Passenger seat belt buckle 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "passengerSeatBeltBuckle2",
+    "canonical_key": "passenger_seat_belt_buckle2",
+    "label": "Passenger seat belt buckle 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "passengerSeatBeltReminder",
+    "canonical_key": "passenger_seat_belt_reminder",
+    "label": "Passenger seat belt reminder",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "passengerSeatBeltTensioner1",
+    "canonical_key": "passenger_seat_belt_tensioner1",
+    "label": "Passenger seat belt tensioner 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "passengerSeatBeltTensioner2",
+    "canonical_key": "passenger_seat_belt_tensioner2",
+    "label": "Passenger seat belt tensioner 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "passengerSeatBeltWarning1",
+    "canonical_key": "passenger_seat_belt_warning1",
+    "label": "Passenger seat belt warning 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "passengerSeatBeltWarning2",
+    "canonical_key": "passenger_seat_belt_warning2",
+    "label": "Passenger seat belt warning 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "periodicInspection",
+    "canonical_key": "periodic_inspection",
+    "label": "Periodic inspection",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "peripheryModulePmRearSwitchBlock",
+    "canonical_key": "periphery_module_pm_rear_switch_block",
+    "label": "Periphery module (PM) rear switch block",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "peripheryModulePmSeatMemory",
+    "canonical_key": "periphery_module_pm_seat_memory",
+    "label": "Periphery module (PM) seat memory",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "peripheryModulePmSeatMemoryPassenger",
+    "canonical_key": "periphery_module_pm_seat_memory_passenger",
+    "label": "Periphery module (PM) seat memory passenger",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "peripheryModulePmSlidingTiltingSunroof",
+    "canonical_key": "periphery_module_pm_sliding_tilting_sunroof",
+    "label": "Periphery module (PM) sliding/tilting sunroof",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "powerWindowsCanBeUsedWithOpenDoor",
+    "canonical_key": "power_windows_can_be_used_with_open_door",
+    "label": "Power windows can be used with open door",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "powerWindowsOpeningTime",
+    "canonical_key": "power_windows_opening_time",
+    "label": "Power windows opening time",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "preDriveChecksCancelledWhenStartingEngine",
+    "canonical_key": "pre_drive_checks_cancelled_when_starting_engine",
+    "label": "Pre-drive checks cancelled when starting engine",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "pressureUnit",
+    "canonical_key": "pressure_unit",
+    "label": "Pressure unit",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "pseudoHeaterForIndependentParkHeating",
+    "canonical_key": "pseudo_heater_for_independent_park_heating",
+    "label": "Pseudo-heater for independent park heating",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "radio",
+    "canonical_key": "radio",
+    "label": "Radio",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "radioDataSystemRdsTrafficProgramTp",
+    "canonical_key": "radio_data_system_rds_traffic_program_tp",
+    "label": "Radio data system (RDS) traffic program (TP)",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "rainSensor",
+    "canonical_key": "rain_sensor",
+    "label": "Rain sensor",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "rangeOnRemainingFuelUnit",
+    "canonical_key": "range_on_remaining_fuel_unit",
+    "label": "Range on remaining fuel unit",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "rearPowerVentWindows",
+    "canonical_key": "rear_power_vent_windows",
+    "label": "Rear power vent windows",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "rearPowerWindows",
+    "canonical_key": "rear_power_windows",
+    "label": "Rear power windows",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "rearPowerWindowsJammingProtection",
+    "canonical_key": "rear_power_windows_jamming_protection",
+    "label": "Rear power windows jamming protection",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "recallLastStateOfRecirculatingAirAfterIgnitionOn",
+    "canonical_key": "recall_last_state_of_recirculating_air_after_ignition_on",
+    "label": "Recall last state of recirculating air after ignition on",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "remoteControlCarKey4",
+    "canonical_key": "remote_control_car_key4",
+    "label": "Remote control car/key 4",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "remoteControlDoorUnlockingFunctionality",
+    "canonical_key": "remote_control_door_unlocking_functionality",
+    "label": "Remote control door unlocking functionality",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "remoteStartWithWebastoAccessories",
+    "canonical_key": "remote_start_with_webasto_accessories",
+    "label": "Remote-start with Webasto accessories",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "returnFreshAndRecirculatedAirFlapToFreshAirPositionAfterEngineOff",
+    "canonical_key": "return_fresh_and_recirculated_air_flap_to_fresh_air_position_after_engine_off",
+    "label": "Return fresh and recirculated air flap to fresh air position after engine off",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "reverseGearWarning",
+    "canonical_key": "reverse_gear_warning",
+    "label": "Reverse gear warning",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "rightHandTraffic",
+    "canonical_key": "right_hand_traffic",
+    "label": "Right-hand traffic",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "rightHeadAirbag1",
+    "canonical_key": "right_head_airbag1",
+    "label": "Right head airbag 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "rightHeadAirbag2",
+    "canonical_key": "right_head_airbag2",
+    "label": "Right head airbag 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "rightSideAirbag1",
+    "canonical_key": "right_side_airbag1",
+    "label": "Right side airbag 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "rightSideAirbag2",
+    "canonical_key": "right_side_airbag2",
+    "label": "Right side airbag 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "satellite1",
+    "canonical_key": "satellite1",
+    "label": "Satellite 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "satellite2",
+    "canonical_key": "satellite2",
+    "label": "Satellite 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "seatBeltWarningPassenger",
+    "canonical_key": "seat_belt_warning_passenger",
+    "label": "seat belt warning passenger",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "seatHeating",
+    "canonical_key": "seat_heating",
+    "label": "Seat heating",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "seatOccupancyDetection1",
+    "canonical_key": "seat_occupancy_detection1",
+    "label": "Seat occupancy detection 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "seatOccupancyDetection2",
+    "canonical_key": "seat_occupancy_detection2",
+    "label": "Seat occupancy detection 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "seatOccupancyDetectionOc31",
+    "canonical_key": "seat_occupancy_detection_oc31",
+    "label": "Seat occupancy detection (OC3) 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "seatOccupancyDetectionSbe11",
+    "canonical_key": "seat_occupancy_detection_sbe11",
+    "label": "Seat occupancy detection (SBE1) 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "seatOccupancyDetectionSbe1Delay",
+    "canonical_key": "seat_occupancy_detection_sbe1_delay",
+    "label": "Seat occupancy detection (SBE1) delay",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "seatOccupancyDetectionSbe21",
+    "canonical_key": "seat_occupancy_detection_sbe21",
+    "label": "Seat occupancy detection (SBE2) 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "seatOccupancyDetectionSbe22",
+    "canonical_key": "seat_occupancy_detection_sbe22",
+    "label": "Seat occupancy detection (SBE2) 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "seatbeltBuckle2WireSwitch1",
+    "canonical_key": "seatbelt_buckle2_wire_switch1",
+    "label": "Seatbelt buckle 2-wire switch 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "seatbeltBuckle2WireSwitch2",
+    "canonical_key": "seatbelt_buckle2_wire_switch2",
+    "label": "Seatbelt buckle 2-wire switch 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "seatbeltBuckle4WireSwitch1",
+    "canonical_key": "seatbelt_buckle4_wire_switch1",
+    "label": "Seatbelt buckle 4-wire switch 1",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "seatbeltBuckle4WireSwitch2",
+    "canonical_key": "seatbelt_buckle4_wire_switch2",
+    "label": "Seatbelt buckle 4-wire switch 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "seatbeltWarning",
+    "canonical_key": "seatbelt_warning",
+    "label": "Seatbelt warning",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "sedanTouringTrunkLidFunctionality",
+    "canonical_key": "sedan_touring_trunk_lid_functionality",
+    "label": "Sedan / touring trunk lid functionality",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "serviceIntervalIndicatorSiaDaysCounter",
+    "canonical_key": "service_interval_indicator_sia_days_counter",
+    "label": "Service interval indicator (SIA) days counter",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "serviceIntervalIndicatorSiaDaysToNextService",
+    "canonical_key": "service_interval_indicator_sia_days_to_next_service",
+    "label": "Service interval indicator (SIA) days to next service",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "serviceIntervalIndicatorSiaInspectionLimit",
+    "canonical_key": "service_interval_indicator_sia_inspection_limit",
+    "label": "Service interval indicator (SIA) inspection limit",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "serviceIntervalIndicatorSiaOilConsumptionCounter",
+    "canonical_key": "service_interval_indicator_sia_oil_consumption_counter",
+    "label": "Service interval indicator (SIA) oil consumption counter",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "serviceIntervalIndicatorSiaOilConsumptionLimit",
+    "canonical_key": "service_interval_indicator_sia_oil_consumption_limit",
+    "label": "Service interval indicator (SIA) oil consumption limit",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "serviceIntervalIndicatorSiaOilConsumptionToNextService",
+    "canonical_key": "service_interval_indicator_sia_oil_consumption_to_next_service",
+    "label": "Service interval indicator (SIA) oil consumption to next service",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "serviceIntervalIndicatorSiaParameters",
+    "canonical_key": "service_interval_indicator_sia_parameters",
+    "label": "Service interval indicator (SIA) parameters",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "serviceIntervalIndicatorSiaTimeLimit",
+    "canonical_key": "service_interval_indicator_sia_time_limit",
+    "label": "Service interval indicator (SIA) time limit",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "softOnOffForInteriorLights",
+    "canonical_key": "soft_on_off_for_interior_lights",
+    "label": "Soft-on/off for interior lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "specialVehicleWithIntercomSystemLawEnforcement",
+    "canonical_key": "special_vehicle_with_intercom_system_law_enforcement",
+    "label": "Special vehicle with intercom system (law enforcement)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "speedCorrection",
+    "canonical_key": "speed_correction",
+    "label": "Speed correction",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "speedDependentPowerSteeringCharacteristicCurve",
+    "canonical_key": "speed_dependent_power_steering_characteristic_curve",
+    "label": "Speed-dependent power steering characteristic curve",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "speedDependentPowerSteeringCharacteristicCurveSource",
+    "canonical_key": "speed_dependent_power_steering_characteristic_curve_source",
+    "label": "Speed-dependent power steering characteristic curve source",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "speedDependentPowerSteeringCurrentCharacteristicCurve",
+    "canonical_key": "speed_dependent_power_steering_current_characteristic_curve",
+    "label": "Speed-dependent power steering current characteristic curve",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "speedDependentPowerSteeringServotronic",
+    "canonical_key": "speed_dependent_power_steering_servotronic",
+    "label": "Speed-dependent power steering (Servotronic)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "speedDependentPowerSteeringSpeedCharacteristicCurve",
+    "canonical_key": "speed_dependent_power_steering_speed_characteristic_curve",
+    "label": "Speed-dependent power steering speed characteristic curve",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "speedLimiterUnit",
+    "canonical_key": "speed_limiter_unit",
+    "label": "Speed limiter unit",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "steeringColumnWithMemoryLsm",
+    "canonical_key": "steering_column_with_memory_lsm",
+    "label": "Steering column with memory (LSM)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "steeringSide",
+    "canonical_key": "steering_side",
+    "label": "Steering side",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "steeringSide2",
+    "canonical_key": "steering_side2",
+    "label": "Steering side 2",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "stepperMotorFailSafeModeToPreventBlindingLights",
+    "canonical_key": "stepper_motor_fail_safe_mode_to_prevent_blinding_lights",
+    "label": "Stepper motor fail-safe mode to prevent blinding lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "switchOffConsumerLoad",
+    "canonical_key": "switch_off_consumer_load",
+    "label": "Switch-off consumer load",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "switchOffCorneringLightsWhenSteeringWheelReturns",
+    "canonical_key": "switch_off_cornering_lights_when_steering_wheel_returns",
+    "label": "Switch-off cornering lights when steering wheel returns",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "switchOffCorneringLightsWhenSteeringWheelReturnsLikeTurnSignals",
+    "canonical_key": "switch_off_cornering_lights_when_steering_wheel_returns_like_turn_signals",
+    "label": "Switch-off cornering lights when steering wheel returns (like turn signals)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "tachometerRpmOffset",
+    "canonical_key": "tachometer_rpm_offset",
+    "label": "Tachometer (RPM) offset",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "tankCapacity",
+    "canonical_key": "tank_capacity",
+    "label": "Tank capacity",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "temperatureUnit",
+    "canonical_key": "temperature_unit",
+    "label": "Temperature unit",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "temperatureUnits",
+    "canonical_key": "temperature_units",
+    "label": "Temperature units",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "tiltSensor",
+    "canonical_key": "tilt_sensor",
+    "label": "Tilt sensor",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "timeFormat",
+    "canonical_key": "time_format",
+    "label": "Time format",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "timeOfArrivalFormat",
+    "canonical_key": "time_of_arrival_format",
+    "label": "Time of arrival format",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "timeUntilImmobilizerActivation",
+    "canonical_key": "time_until_immobilizer_activation",
+    "label": "Time until immobilizer activation",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "timer1Format",
+    "canonical_key": "timer1_format",
+    "label": "Timer 1 format",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "timer2Format",
+    "canonical_key": "timer2_format",
+    "label": "Timer 2 format",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "tirePressureControlRdc",
+    "canonical_key": "tire_pressure_control_rdc",
+    "label": "Tire pressure control (RDC)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "tirePressureControlRdcInstalled",
+    "canonical_key": "tire_pressure_control_rdc_installed",
+    "label": "Tire pressure control (RDC) installed",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "tirePressureControlSystemRdks",
+    "canonical_key": "tire_pressure_control_system_rdks",
+    "label": "Tire pressure control system (RDKS)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "tirePunctureWarningRpaInstalled",
+    "canonical_key": "tire_puncture_warning_rpa_installed",
+    "label": "Tire puncture warning (RPA) installed",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "touringFunctions",
+    "canonical_key": "touring_functions",
+    "label": "Touring functions",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "transmission",
+    "canonical_key": "transmission",
+    "label": "Transmission",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "transmissionType",
+    "canonical_key": "transmission_type",
+    "label": "Transmission type",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "trunkLidWithSoftCloseAutomaticSca",
+    "canonical_key": "trunk_lid_with_soft_close_automatic_sca",
+    "label": "Trunk lid with soft-close automatic (SCA)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "twiceUnlocksAllDoors",
+    "canonical_key": "twice_unlocks_all_doors",
+    "label": "Twice unlocks all doors",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "ultrasonicInteriorMonitoring",
+    "canonical_key": "ultrasonic_interior_monitoring",
+    "label": "Ultrasonic interior monitoring",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "ultrasonicInteriorMonitoringRear",
+    "canonical_key": "ultrasonic_interior_monitoring_rear",
+    "label": "Ultrasonic interior monitoring rear",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "understeerAlgorithm",
+    "canonical_key": "understeer_algorithm",
+    "label": "Understeer algorithm",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "unlockAllDoorsOnTwicePress",
+    "canonical_key": "unlock_all_doors_on_twice_press",
+    "label": "Unlock all doors on twice press",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "unlockTrunkLidWithRemoteControl",
+    "canonical_key": "unlock_trunk_lid_with_remote_control",
+    "label": "Unlock trunk lid with remote control",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "usaSideMarkerLights",
+    "canonical_key": "usa_side_marker_lights",
+    "label": "USA side marker lights",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "useTimeFromGps",
+    "canonical_key": "use_time_from_gps",
+    "label": "Use time from GPS",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "usedPartIndicationMileageTamperDot",
+    "canonical_key": "used_part_indication_mileage_tamper_dot",
+    "label": "Used part indication (mileage tamper dot)",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "vehicleType",
+    "canonical_key": "vehicle_type",
+    "label": "Vehicle type",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "vehicleType1",
+    "canonical_key": "vehicle_type1",
+    "label": "Vehicle type",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "visualAlarmHazardLightsFlash",
+    "canonical_key": "visual_alarm_hazard_lights_flash",
+    "label": "Visual alarm (hazard lights flash)",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "visualAlarmHighBeamsFlash",
+    "canonical_key": "visual_alarm_high_beams_flash",
+    "label": "Visual alarm (high beams flash)",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "visualAlarmLowBeamsFlash",
+    "canonical_key": "visual_alarm_low_beams_flash",
+    "label": "Visual alarm (low beams flash)",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "visualLockingAcknowledgeSingleTurnSignalFlash",
+    "canonical_key": "visual_locking_acknowledge_single_turn_signal_flash",
+    "label": "Visual locking acknowledge (single turn signal flash)",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "visualUnlockingAcknowledgeTwoTurnSignalFlashes",
+    "canonical_key": "visual_unlocking_acknowledge_two_turn_signal_flashes",
+    "label": "Visual unlocking acknowledge (two turn signal flashes)",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "windscreenWipersIntervalAtStandstillWithoutRainSensor",
+    "canonical_key": "windscreen_wipers_interval_at_standstill_without_rain_sensor",
+    "label": "Windscreen wipers interval at standstill (without rain sensor)",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "windscreenWipersIntervalTimingWithPotentiometerWithoutRainSensor",
+    "canonical_key": "windscreen_wipers_interval_timing_with_potentiometer_without_rain_sensor",
+    "label": "Windscreen wipers interval timing with potentiometer (without rain sensor)",
+    "domain": "configuration",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  },
+  {
+    "raw_key": "withStartStopButton",
+    "canonical_key": "with_start_stop_button",
+    "label": "With start/stop button",
+    "domain": "configuration",
+    "risk_level": "dangerous_write",
+    "safe_mode_allowed": false,
+    "source_file": "Configuration_EN.lng"
+  }
+]

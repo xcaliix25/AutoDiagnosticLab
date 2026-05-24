@@ -1,0 +1,695 @@
+[
+  {
+    "raw_key": "aC",
+    "canonical_key": "a_c",
+    "label": "A/C",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "automaticClimateControlEquipment",
+    "canonical_key": "automatic_climate_control_equipment",
+    "label": "Automatic climate control, equipment",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "boschBbNumber",
+    "canonical_key": "bosch_bb_number",
+    "label": "Bosch BB number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "busIndex",
+    "canonical_key": "bus_index",
+    "label": "BUS: index",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "cameraSerialNumber",
+    "canonical_key": "camera_serial_number",
+    "label": "Camera serial number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "chassisNumber",
+    "canonical_key": "chassis_number",
+    "label": "Chassis number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "chassisNumberFromController",
+    "canonical_key": "chassis_number_from_controller",
+    "label": "Chassis number from controller",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "codingIndex",
+    "canonical_key": "coding_index",
+    "label": "Coding index",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "controlModuleRecognition",
+    "canonical_key": "control_module_recognition",
+    "label": "Control-module recognition",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "controlModuleSerialNumber",
+    "canonical_key": "control_module_serial_number",
+    "label": "Control module serial number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "controlUnitSerialNumber",
+    "canonical_key": "control_unit_serial_number",
+    "label": "Control unit serial number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "countrySpecificEquipment",
+    "canonical_key": "country_specific_equipment",
+    "label": "Country-specific equipment",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "cruiseControl",
+    "canonical_key": "cruise_control",
+    "label": "Cruise control",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "dataReference",
+    "canonical_key": "data_reference",
+    "label": "Data reference",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "dataStatus",
+    "canonical_key": "data_status",
+    "label": "Data status",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "dataVersionNumber",
+    "canonical_key": "data_version_number",
+    "label": "Data version number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "dataVersionPartNumber",
+    "canonical_key": "data_version_part_number",
+    "label": "Data version part number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "dateOfManufacture",
+    "canonical_key": "date_of_manufacture",
+    "label": "Date of manufacture",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "dateOfManufactureDay",
+    "canonical_key": "date_of_manufacture_day",
+    "label": "Date of manufacture, day",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "dateOfManufactureMonth",
+    "canonical_key": "date_of_manufacture_month",
+    "label": "Date of manufacture, month",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "dateOfProduction",
+    "canonical_key": "date_of_production",
+    "label": "Date of production",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "dayOfProduction",
+    "canonical_key": "day_of_production",
+    "label": "Day of production",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "dayOfProductionRls",
+    "canonical_key": "day_of_production_rls",
+    "label": "Day of production RLS",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "diagnosIndex",
+    "canonical_key": "diagnos_index",
+    "label": "Diagnos index",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "diagnosIndexRls",
+    "canonical_key": "diagnos_index_rls",
+    "label": "Diagnos index RLS",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "driveInstalled",
+    "canonical_key": "drive_installed",
+    "label": "Drive installed",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "ecuManufacturerSPartNumber",
+    "canonical_key": "ecu_manufacturer_spart_number",
+    "label": "ECU manufacturer's part number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "ecuManufacturerSSoftwareVersion",
+    "canonical_key": "ecu_manufacturer_ssoftware_version",
+    "label": "ECU manufacturer's software version",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "electricFanControl",
+    "canonical_key": "electric_fan_control",
+    "label": "Electric fan control",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "enginePower",
+    "canonical_key": "engine_power",
+    "label": "Engine power",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "flashVersionNumber",
+    "canonical_key": "flash_version_number",
+    "label": "Flash version number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "frontSensorNumber",
+    "canonical_key": "front_sensor_number",
+    "label": "Front sensor number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "fuelType",
+    "canonical_key": "fuel_type",
+    "label": "Fuel type",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "hardwareNumber",
+    "canonical_key": "hardware_number",
+    "label": "Hardware number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "hardwarePartNumber",
+    "canonical_key": "hardware_part_number",
+    "label": "Hardware part number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "hardwareVersion",
+    "canonical_key": "hardware_version",
+    "label": "Hardware version",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "hardwareVersionNumber",
+    "canonical_key": "hardware_version_number",
+    "label": "Hardware version number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "hudManufacturerNumberHud",
+    "canonical_key": "hud_manufacturer_number_hud",
+    "label": "HUD Manufacturer number [HUD]",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "hwPartNumber",
+    "canonical_key": "hw_part_number",
+    "label": "HW part number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "identificationControlModuleVariant",
+    "canonical_key": "identification_control_module_variant",
+    "label": "Identification control module variant",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "ledHeadlightLeftHardwareNumber",
+    "canonical_key": "led_headlight_left_hardware_number",
+    "label": "LED-headlight left hardware number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "ledHeadlightLeftManufacturerCode",
+    "canonical_key": "led_headlight_left_manufacturer_code",
+    "label": "LED-headlight left manufacturer code",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "ledHeadlightLeftSerialNumberForTms",
+    "canonical_key": "led_headlight_left_serial_number_for_tms",
+    "label": "LED-headlight left serial number for TMS",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "ledHeadlightRightHardwareNumber",
+    "canonical_key": "led_headlight_right_hardware_number",
+    "label": "LED-headlight right Hardware number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "ledHeadlightRightSerialNumberForTms",
+    "canonical_key": "led_headlight_right_serial_number_for_tms",
+    "label": "LED-headlight right Serial number for TMS",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "logisticNumber",
+    "canonical_key": "logistic_number",
+    "label": "Logistic number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "manufacturerPartNumber",
+    "canonical_key": "manufacturer_part_number",
+    "label": "Manufacturer part number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "mechanicVersionNumber",
+    "canonical_key": "mechanic_version_number",
+    "label": "Mechanic version number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "opticsVersionNumber",
+    "canonical_key": "optics_version_number",
+    "label": "Optics version number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "partNumber",
+    "canonical_key": "part_number",
+    "label": "Part number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "partNumberRls",
+    "canonical_key": "part_number_rls",
+    "label": "Part number RLS",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "powerWindowDriverSideSupplier",
+    "canonical_key": "power_window_driver_side_supplier",
+    "label": "power window driver side supplier",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "powerWindowPassengerSideSupplier",
+    "canonical_key": "power_window_passenger_side_supplier",
+    "label": "power window passenger side Supplier",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "powerWindowRearDriverSideSupplier",
+    "canonical_key": "power_window_rear_driver_side_supplier",
+    "label": "power window rear driver side Supplier",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "powerWindowRearPassengerSideSupplier",
+    "canonical_key": "power_window_rear_passenger_side_supplier",
+    "label": "power window rear passenger side Supplier",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "programReference",
+    "canonical_key": "program_reference",
+    "label": "Program reference",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "rearSensorNumber",
+    "canonical_key": "rear_sensor_number",
+    "label": "Rear sensor number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "rightLedHeadlightManufacturerCode",
+    "canonical_key": "right_led_headlight_manufacturer_code",
+    "label": "right LED-headlight manufacturer Code",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "serialNumber",
+    "canonical_key": "serial_number",
+    "label": "Serial number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "softwareCode",
+    "canonical_key": "software_code",
+    "label": "Software Code",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "softwareVersion",
+    "canonical_key": "software_version",
+    "label": "Software version",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "softwareVersionNumber",
+    "canonical_key": "software_version_number",
+    "label": "Software version number",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "supplier",
+    "canonical_key": "supplier",
+    "label": "Supplier",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "supplierRls",
+    "canonical_key": "supplier_rls",
+    "label": "Supplier RLS",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "systemName",
+    "canonical_key": "system_name",
+    "label": "System name",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "systemVariant",
+    "canonical_key": "system_variant",
+    "label": "System variant",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "temicProductionData",
+    "canonical_key": "temic_production_data",
+    "label": "Temic production data",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "transmission",
+    "canonical_key": "transmission",
+    "label": "Transmission",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "variantIndex",
+    "canonical_key": "variant_index",
+    "label": "Variant index",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "variantIndexRls",
+    "canonical_key": "variant_index_rls",
+    "label": "Variant index RLS",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "vehicleTypeEncoding",
+    "canonical_key": "vehicle_type_encoding",
+    "label": "Vehicle type encoding",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "versionName",
+    "canonical_key": "version_name",
+    "label": "Version name",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "versionOfProgram",
+    "canonical_key": "version_of_program",
+    "label": "Version of program",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "versionTimeStamp",
+    "canonical_key": "version_time_stamp",
+    "label": "Version time stamp",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "vin",
+    "canonical_key": "vin",
+    "label": "VIN",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "vin1112",
+    "canonical_key": "vin1112",
+    "label": "VIN 11-12",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  },
+  {
+    "raw_key": "vin1317",
+    "canonical_key": "vin1317",
+    "label": "VIN 13-17",
+    "domain": "identification",
+    "risk_level": "read_only",
+    "safe_mode_allowed": true,
+    "source_file": "Identification_EN.lng"
+  }
+]

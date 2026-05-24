@@ -1,0 +1,20 @@
+{
+  "total": 15288,
+  "by_domain": {
+    "measurement": 8636,
+    "measurement_state": 3276,
+    "actuator": 2014,
+    "configuration": 425,
+    "configuration_state": 376,
+    "simple_coding": 187,
+    "identification": 77,
+    "identification_state": 50,
+    "ecu_type": 247
+  },
+  "by_risk": {
+    "read_only": 12652,
+    "dangerous_action": 1901,
+    "critical_protected": 163,
+    "dangerous_write": 572
+  }
+}

@@ -1,0 +1,1876 @@
+{
+  "generatedAt": "2026-05-16T18:39:33.969Z",
+  "totals": {
+    "totalFiles": 82,
+    "totalEntries": 60577,
+    "lngFiles": 75,
+    "datFiles": 2,
+    "urlFiles": 4,
+    "jsonFiles": 1
+  },
+  "groups": {
+    "ecuDefinitions": [
+      {
+        "file": "ecutypesEN.lng",
+        "entries": 247,
+        "sample": [
+          {
+            "key": "ABS",
+            "value": "ABS/ASC/DSC|Anti-lock braking system"
+          },
+          {
+            "key": "ACC",
+            "value": "ACC|Active cruise control"
+          },
+          {
+            "key": "ACP",
+            "value": "ACP|Audio control panel"
+          },
+          {
+            "key": "ACPH",
+            "value": "ACPH|Audio control panel rear"
+          },
+          {
+            "key": "AFP",
+            "value": "AFP|Active accelerator pedal"
+          }
+        ]
+      },
+      {
+        "file": "includes/ecutypesCZ.lng",
+        "entries": 191,
+        "sample": [
+          {
+            "key": "��A\u0000B\u0000S\u0000",
+            "value": "\u0000A\u0000B\u0000S\u0000|\u0000S\u0000t\u0000a\u0000b\u0000i\u0000l\u0000i\u0000z\u0000a\u0000\r\u0001n\u0000�\u0000/\u0000b\u0000r\u0000z\u0000d\u0000o\u0000v\u0000�\u0000 \u0000s\u0000y\u0000s\u0000t\u0000�\u0000m\u0000"
+          },
+          {
+            "key": "\u0000A\u0000C\u0000C\u0000",
+            "value": "\u0000A\u0000C\u0000C\u0000|\u0000A\u0000d\u0000a\u0000p\u0000t\u0000i\u0000v\u0000n\u0000�\u0000 \u0000t\u0000e\u0000m\u0000p\u0000o\u0000m\u0000a\u0000t\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000C\u0000P\u0000",
+            "value": "\u0000A\u0000C\u0000P\u0000|\u0000P\u0000a\u0000n\u0000e\u0000l\u0000 \u0000o\u0000v\u0000l\u0000�\u0000d\u0000�\u0000n\u0000�\u0000 \u0000z\u0000v\u0000u\u0000k\u0000u\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000C\u0000P\u0000H\u0000",
+            "value": "\u0000A\u0000C\u0000P\u0000H\u0000|\u0000P\u0000a\u0000n\u0000e\u0000l\u0000 \u0000o\u0000v\u0000l\u0000�\u0000d\u0000�\u0000n\u0000�\u0000 \u0000z\u0000v\u0000u\u0000k\u0000u\u0000 \u0000-\u0000 \u0000z\u0000a\u0000d\u0000n\u0000�\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000F\u0000P\u0000",
+            "value": "\u0000A\u0000F\u0000P\u0000|\u0000A\u0000k\u0000t\u0000i\u0000v\u0000n\u0000�\u0000 \u0000p\u0000e\u0000d\u0000�\u0000l\u0000 \u0000a\u0000k\u0000c\u0000e\u0000l\u0000e\u0000r\u0000a\u0000c\u0000e\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/ecutypesDE.lng",
+        "entries": 153,
+        "sample": [
+          {
+            "key": "��A\u0000B\u0000S\u0000",
+            "value": "\u0000A\u0000B\u0000S\u0000/\u0000A\u0000S\u0000C\u0000/\u0000D\u0000S\u0000C\u0000|\u0000B\u0000l\u0000o\u0000c\u0000k\u0000i\u0000e\u0000r\u0000s\u0000c\u0000h\u0000u\u0000t\u0000z\u0000-\u0000B\u0000r\u0000e\u0000m\u0000s\u0000s\u0000y\u0000s\u0000t\u0000e\u0000m\u0000 \u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000C\u0000C\u0000",
+            "value": "\u0000A\u0000C\u0000C\u0000|\u0000A\u0000k\u0000t\u0000i\u0000v\u0000e\u0000 \u0000G\u0000e\u0000s\u0000c\u0000h\u0000w\u0000i\u0000n\u0000d\u0000i\u0000g\u0000k\u0000e\u0000i\u0000t\u0000s\u0000r\u0000e\u0000g\u0000e\u0000l\u0000u\u0000n\u0000g\u0000 \u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000C\u0000P\u0000",
+            "value": "\u0000A\u0000C\u0000P\u0000|\u0000A\u0000u\u0000d\u0000i\u0000o\u0000-\u0000S\u0000y\u0000s\u0000t\u0000e\u0000m\u0000s\u0000t\u0000e\u0000u\u0000e\u0000r\u0000u\u0000n\u0000g\u0000 \u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000C\u0000P\u0000H\u0000",
+            "value": "\u0000A\u0000C\u0000P\u0000H\u0000|\u0000A\u0000u\u0000d\u0000i\u0000o\u0000-\u0000S\u0000y\u0000s\u0000t\u0000e\u0000m\u0000s\u0000t\u0000e\u0000u\u0000e\u0000r\u0000u\u0000n\u0000g\u0000 \u0000 \u0000h\u0000i\u0000n\u0000t\u0000e\u0000n\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000H\u0000K\u0000",
+            "value": "\u0000A\u0000H\u0000K\u0000|\u0000A\u0000k\u0000t\u0000i\u0000v\u0000e\u0000 \u0000H\u0000i\u0000n\u0000t\u0000e\u0000r\u0000a\u0000c\u0000h\u0000s\u0000k\u0000i\u0000n\u0000e\u0000m\u0000a\u0000t\u0000i\u0000k\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/ecutypesEN.lng",
+        "entries": 247,
+        "sample": [
+          {
+            "key": "ABS",
+            "value": "ABS/ASC/DSC|Anti-lock braking system"
+          },
+          {
+            "key": "ACC",
+            "value": "ACC|Active cruise control"
+          },
+          {
+            "key": "ACP",
+            "value": "ACP|Audio control panel"
+          },
+          {
+            "key": "ACPH",
+            "value": "ACPH|Audio control panel rear"
+          },
+          {
+            "key": "AFP",
+            "value": "AFP|Active accelerator pedal"
+          }
+        ]
+      },
+      {
+        "file": "includes/ecutypesFR.LNG",
+        "entries": 191,
+        "sample": [
+          {
+            "key": "��A\u0000B\u0000S\u0000",
+            "value": "\u0000A\u0000B\u0000S\u0000/\u0000A\u0000S\u0000C\u0000/\u0000D\u0000S\u0000C\u0000|\u0000S\u0000y\u0000s\u0000t\u0000�\u0000m\u0000e\u0000 \u0000d\u0000e\u0000 \u0000f\u0000r\u0000e\u0000i\u0000n\u0000a\u0000g\u0000e\u0000 \u0000a\u0000n\u0000t\u0000i\u0000b\u0000l\u0000o\u0000c\u0000a\u0000g\u0000e\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000C\u0000C\u0000",
+            "value": "\u0000A\u0000C\u0000C\u0000|\u0000R\u0000�\u0000g\u0000u\u0000l\u0000a\u0000t\u0000e\u0000u\u0000r\u0000 \u0000d\u0000e\u0000 \u0000v\u0000i\u0000t\u0000e\u0000s\u0000s\u0000e\u0000 \u0000a\u0000c\u0000t\u0000i\u0000f\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000C\u0000P\u0000",
+            "value": "\u0000A\u0000C\u0000P\u0000|\u0000P\u0000a\u0000n\u0000n\u0000e\u0000a\u0000u\u0000 \u0000d\u0000e\u0000 \u0000c\u0000o\u0000n\u0000f\u0000i\u0000g\u0000u\u0000r\u0000a\u0000t\u0000i\u0000o\u0000n\u0000 \u0000a\u0000u\u0000d\u0000i\u0000o\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000C\u0000P\u0000H\u0000",
+            "value": "\u0000A\u0000C\u0000P\u0000H\u0000|\u0000P\u0000a\u0000n\u0000n\u0000e\u0000a\u0000u\u0000 \u0000d\u0000e\u0000 \u0000c\u0000o\u0000n\u0000t\u0000r\u0000�\u0000l\u0000e\u0000 \u0000a\u0000u\u0000d\u0000i\u0000o\u0000 \u0000a\u0000r\u0000r\u0000i\u0000�\u0000r\u0000e\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000F\u0000P\u0000",
+            "value": "\u0000A\u0000F\u0000P\u0000|\u0000P\u0000�\u0000d\u0000a\u0000l\u0000e\u0000 \u0000d\u0000'\u0000a\u0000c\u0000c\u0000�\u0000l\u0000�\u0000r\u0000a\u0000t\u0000e\u0000u\u0000r\u0000 \u0000a\u0000c\u0000t\u0000i\u0000v\u0000e\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/ecutypesNL.lng",
+        "entries": 153,
+        "sample": [
+          {
+            "key": "��A\u0000B\u0000S\u0000",
+            "value": "\u0000A\u0000B\u0000S\u0000/\u0000A\u0000S\u0000C\u0000/\u0000D\u0000S\u0000C\u0000|\u0000A\u0000n\u0000t\u0000i\u0000 \u0000b\u0000l\u0000o\u0000k\u0000k\u0000e\u0000e\u0000r\u0000 \u0000s\u0000y\u0000s\u0000t\u0000e\u0000e\u0000m\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000C\u0000C\u0000",
+            "value": "\u0000A\u0000C\u0000C\u0000|\u0000A\u0000c\u0000t\u0000i\u0000e\u0000v\u0000e\u0000 \u0000c\u0000r\u0000u\u0000i\u0000s\u0000e\u0000 \u0000c\u0000o\u0000n\u0000t\u0000r\u0000o\u0000l\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000C\u0000P\u0000",
+            "value": "\u0000A\u0000C\u0000P\u0000|\u0000A\u0000u\u0000d\u0000i\u0000o\u0000 \u0000b\u0000e\u0000d\u0000i\u0000e\u0000n\u0000i\u0000n\u0000g\u0000s\u0000a\u0000n\u0000e\u0000e\u0000l\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000C\u0000P\u0000H\u0000",
+            "value": "\u0000A\u0000C\u0000P\u0000H\u0000|\u0000A\u0000u\u0000d\u0000i\u0000o\u0000 \u0000b\u0000e\u0000d\u0000i\u0000e\u0000n\u0000i\u0000n\u0000g\u0000s\u0000p\u0000a\u0000n\u0000e\u0000e\u0000l\u0000 \u0000a\u0000c\u0000h\u0000t\u0000e\u0000r\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000H\u0000K\u0000",
+            "value": "\u0000A\u0000H\u0000K\u0000|\u0000A\u0000c\u0000h\u0000t\u0000e\u0000r\u0000a\u0000s\u0000 \u0000b\u0000e\u0000s\u0000t\u0000u\u0000r\u0000i\u0000n\u0000g\u0000 \u0000 \u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/ecutypes_DA.lng",
+        "entries": 151,
+        "sample": [
+          {
+            "key": "��A\u0000B\u0000S\u0000",
+            "value": "\u0000A\u0000B\u0000S\u0000/\u0000A\u0000S\u0000C\u0000/\u0000D\u0000S\u0000C\u0000/\u0000D\u0000X\u0000C\u0000|\u0000A\u0000B\u0000S\u0000 \u0000s\u0000y\u0000s\u0000t\u0000e\u0000m\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000C\u0000C\u0000",
+            "value": "\u0000A\u0000C\u0000C\u0000|\u0000A\u0000k\u0000t\u0000i\u0000v\u0000 \u0000f\u0000a\u0000r\u0000t\u0000p\u0000i\u0000l\u0000o\u0000t\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000C\u0000P\u0000",
+            "value": "\u0000A\u0000C\u0000P\u0000|\u0000A\u0000u\u0000d\u0000i\u0000o\u0000 \u0000k\u0000o\u0000n\u0000t\u0000r\u0000o\u0000l\u0000 \u0000p\u0000a\u0000n\u0000e\u0000l\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000C\u0000P\u0000H\u0000",
+            "value": "\u0000A\u0000C\u0000P\u0000H\u0000|\u0000A\u0000u\u0000d\u0000i\u0000o\u0000 \u0000k\u0000o\u0000n\u0000t\u0000r\u0000o\u0000l\u0000 \u0000p\u0000a\u0000n\u0000e\u0000l\u0000 \u0000b\u0000a\u0000g\u0000v\u0000e\u0000d\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000H\u0000K\u0000",
+            "value": "\u0000A\u0000H\u0000K\u0000|\u0000B\u0000a\u0000g\u0000a\u0000k\u0000s\u0000e\u0000l\u0000 \u0000s\u0000t\u0000y\u0000r\u0000i\u0000n\u0000g\u0000\r\u0000"
+          }
+        ]
+      }
+    ],
+    "measurements": [
+      {
+        "file": "includes/MeasValsHints_CZ.lng",
+        "entries": 134,
+        "sample": [
+          {
+            "key": "��E\u00004\u00006\u0000E\u00008\u00005\u0000",
+            "value": "\u0000(\u0000E\u00004\u00006\u0000,\u0000 \u0000E\u00008\u00005\u0000)\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000O\u0000n\u0000l\u0000y\u0000U\u0000n\u0000t\u0000i\u0000l\u00000\u00006\u00000\u00009\u0000",
+            "value": "\u0000(\u0000p\u0000o\u0000u\u0000z\u0000e\u0000 \u0000d\u0000o\u0000 \u00000\u00006\u0000/\u00000\u00009\u0000)\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000E\u00004\u00006\u0000F\u0000r\u0000o\u0000m\u00000\u00009\u00009\u00009\u0000O\u0000n\u0000l\u0000y\u0000",
+            "value": "\u0000(\u0000p\u0000o\u0000u\u0000z\u0000e\u0000 \u0000E\u00004\u00006\u0000 \u0000o\u0000d\u0000 \u00000\u00009\u0000/\u00009\u00009\u0000)\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000E\u00006\u00000\u0000O\u0000n\u0000l\u0000y\u0000",
+            "value": "\u0000(\u0000p\u0000o\u0000u\u0000z\u0000e\u0000 \u0000E\u00006\u00000\u0000)\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000O\u0000n\u0000l\u0000y\u0000F\u0000r\u0000o\u0000m\u00000\u00006\u00000\u00009\u0000",
+            "value": "\u0000(\u0000p\u0000o\u0000u\u0000z\u0000e\u0000 \u0000o\u0000d\u0000 \u00000\u00006\u0000/\u00000\u00009\u0000)\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/MeasValsHints_DA.lng",
+        "entries": 141,
+        "sample": [
+          {
+            "key": "��0\u00005\u00000\u00000\u0000",
+            "value": "\u00000\u0000-\u00005\u00000\u00000\u0000\r\u0000"
+          },
+          {
+            "key": "\u00000\u00007\u00000\u00000\u0000",
+            "value": "\u00000\u0000-\u00007\u00000\u00000\u0000\r\u0000"
+          },
+          {
+            "key": "\u00000\u0000O\u0000f\u0000f\u00002\u00005\u00005\u0000M\u0000a\u0000x\u0000",
+            "value": "\u00000\u0000=\u0000F\u0000R\u0000A\u0000,\u0000 \u00002\u00005\u00005\u0000=\u0000M\u0000a\u0000k\u0000s\u0000\r\u0000"
+          },
+          {
+            "key": "\u00000\u0000O\u0000k\u00001\u00000\u00002\u00003\u0000N\u0000o\u0000t\u0000O\u0000k\u0000",
+            "value": "\u0000 \u0000[\u00000\u0000=\u0000O\u0000k\u0000,\u0000 \u00001\u00000\u00002\u00003\u0000=\u0000I\u0000k\u0000k\u0000e\u0000 \u0000O\u0000k\u0000]\u0000\r\u0000"
+          },
+          {
+            "key": "\u00001\u00006\u0000o\u0000c\u00000\u00002\u00008\u0000o\u0000c\u00001\u00000\u00000\u0000",
+            "value": "\u00001\u00006\u0000o\u0000C\u0000=\u00000\u0000%\u0000,\u0000 \u00002\u00008\u0000o\u0000C\u0000=\u00001\u00000\u00000\u0000%\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/MeasValsHints_EN.lng",
+        "entries": 131,
+        "sample": [
+          {
+            "key": "0500",
+            "value": "0-500"
+          },
+          {
+            "key": "0700",
+            "value": "0-700"
+          },
+          {
+            "key": "0Off255Max",
+            "value": "0=off, 255=Max"
+          },
+          {
+            "key": "0Ok1023NotOk",
+            "value": "[0=OK,1023=Not OK]"
+          },
+          {
+            "key": "16oc028oc100",
+            "value": "16oC=0%, 28oC=100%"
+          }
+        ]
+      },
+      {
+        "file": "includes/MeasValsHints_FR.LNG",
+        "entries": 141,
+        "sample": [
+          {
+            "key": "��0\u00005\u00000\u00000\u0000",
+            "value": "\u00000\u0000-\u00005\u00000\u00000\u0000\r\u0000"
+          },
+          {
+            "key": "\u00000\u00007\u00000\u00000\u0000",
+            "value": "\u00000\u0000-\u00007\u00000\u00000\u0000\r\u0000"
+          },
+          {
+            "key": "\u00000\u0000O\u0000f\u0000f\u00002\u00005\u00005\u0000M\u0000a\u0000x\u0000",
+            "value": "\u00000\u0000 \u0000:\u0000 \u0000d\u0000�\u0000s\u0000a\u0000c\u0000t\u0000i\u0000v\u0000�\u0000,\u0000 \u00002\u00005\u00005\u0000:\u0000 \u0000m\u0000a\u0000x\u0000i\u0000m\u0000u\u0000m\u0000\r\u0000"
+          },
+          {
+            "key": "\u00000\u0000O\u0000k\u00001\u00000\u00002\u00003\u0000N\u0000o\u0000t\u0000O\u0000k\u0000",
+            "value": "\u0000�\u0000[\u00000\u0000 \u0000:\u0000 \u0000O\u0000K\u0000,\u0000 \u00001\u00000\u00002\u00003\u0000 \u0000:\u0000 \u0000n\u0000o\u0000n\u0000 \u0000O\u0000K\u0000 \u0000]\u0000\r\u0000"
+          },
+          {
+            "key": "\u00001\u00006\u0000o\u0000c\u00000\u00002\u00008\u0000o\u0000c\u00001\u00000\u00000\u0000",
+            "value": "\u00001\u00006\u0000o\u0000C\u0000 \u0000:\u0000 \u00000\u0000%\u0000,\u0000 \u00002\u00008\u0000o\u0000C\u0000 \u0000:\u0000 \u00001\u00000\u00000\u0000%\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/MeasValsStates_CZ.lng",
+        "entries": 1302,
+        "sample": [
+          {
+            "key": "��a\u0000c\u0000t\u0000i\u0000v\u0000e\u0000",
+            "value": "\u0000A\u0000k\u0000t\u0000i\u0000v\u0000n\u0000�\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000u\u0000c\u0000S\u0000e\u0000n\u0000s\u0000o\u0000r\u00002\u0000I\u0000d\u0000e\u0000n\u0000t\u0000i\u0000f\u0000i\u0000e\u0000d\u0000",
+            "value": "\u0000A\u0000U\u0000C\u0000 \u0000s\u0000e\u0000n\u0000z\u0000o\u0000r\u0000 \u00002\u0000 \u0000i\u0000d\u0000e\u0000n\u0000t\u0000i\u0000f\u0000i\u0000k\u0000o\u0000v\u0000�\u0000n\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000u\u0000d\u0000i\u0000o\u0000",
+            "value": "\u0000A\u0000u\u0000d\u0000i\u0000o\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000u\u0000t\u0000o\u0000",
+            "value": "\u0000A\u0000u\u0000t\u0000o\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000u\u0000t\u0000o\u0000m\u0000a\u0000t\u0000i\u0000c\u0000T\u0000r\u0000a\u0000n\u0000s\u0000m\u0000i\u0000s\u0000s\u0000i\u0000o\u0000n\u0000",
+            "value": "\u0000A\u0000u\u0000t\u0000o\u0000m\u0000a\u0000t\u0000i\u0000c\u0000k\u0000�\u0000 \u0000p\u0000Y\u0001e\u0000v\u0000o\u0000d\u0000o\u0000v\u0000k\u0000a\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/MeasValsStates_DA.lng",
+        "entries": 1565,
+        "sample": [
+          {
+            "key": "��0\u0000",
+            "value": "\u00000\u0000%\u0000\r\u0000"
+          },
+          {
+            "key": "\u00000\u00001\u0000",
+            "value": "\u00000\u0000,\u00001\u0000\r\u0000"
+          },
+          {
+            "key": "\u00000\u00001\u00000\u0000",
+            "value": "\u00000\u0000\r\u0000"
+          },
+          {
+            "key": "\u00000\u00002\u0000",
+            "value": "\u00000\u0000,\u00002\u0000\r\u0000"
+          },
+          {
+            "key": "\u00000\u00003\u0000",
+            "value": "\u00000\u0000,\u00003\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/MeasValsStates_EN.lng",
+        "entries": 3276,
+        "sample": [
+          {
+            "key": "0",
+            "value": "0%"
+          },
+          {
+            "key": "01",
+            "value": "0,1"
+          },
+          {
+            "key": "010",
+            "value": "0"
+          },
+          {
+            "key": "02",
+            "value": "0,2"
+          },
+          {
+            "key": "03",
+            "value": "0,3"
+          }
+        ]
+      },
+      {
+        "file": "includes/MeasValsStates_FR.LNG",
+        "entries": 1804,
+        "sample": [
+          {
+            "key": "��0\u0000",
+            "value": "\u00000\u0000%\u0000\r\u0000"
+          },
+          {
+            "key": "\u00000\u00001\u0000",
+            "value": "\u00000\u0000,\u00001\u0000\r\u0000"
+          },
+          {
+            "key": "\u00000\u00001\u00000\u0000",
+            "value": "\u00000\u0000\r\u0000"
+          },
+          {
+            "key": "\u00000\u00002\u0000",
+            "value": "\u00000\u0000,\u00002\u0000\r\u0000"
+          },
+          {
+            "key": "\u00000\u00003\u0000",
+            "value": "\u00000\u0000,\u00003\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/MeasVals_CZ.lng",
+        "entries": 4190,
+        "sample": [
+          {
+            "key": "��a\u0000B\u0000u\u0000t\u0000t\u0000o\u0000n\u0000",
+            "value": "\u0000T\u0000l\u0000a\u0000\r\u0001�\u0000t\u0000k\u0000o\u0000 \u0000A\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000C\u0000",
+            "value": "\u0000K\u0000l\u0000i\u0000m\u0000a\u0000t\u0000i\u0000z\u0000a\u0000c\u0000e\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000C\u0000B\u0000u\u0000t\u0000t\u0000o\u0000n\u0000",
+            "value": "\u0000T\u0000l\u0000a\u0000\r\u0001�\u0000t\u0000k\u0000o\u0000 \u0000k\u0000l\u0000i\u0000m\u0000a\u0000t\u0000i\u0000z\u0000a\u0000c\u0000e\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000C\u0000C\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000s\u0000o\u0000r\u0000",
+            "value": "\u0000K\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000o\u0000r\u0000 \u0000k\u0000l\u0000i\u0000m\u0000a\u0000t\u0000i\u0000z\u0000a\u0000c\u0000e\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000C\u0000C\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000s\u0000o\u0000r\u0000A\u0000c\u0000t\u0000i\u0000v\u0000a\u0000t\u0000i\u0000o\u0000n\u0000F\u0000r\u0000o\u0000m\u0000D\u0000d\u0000e\u0000",
+            "value": "\u0000A\u0000k\u0000t\u0000i\u0000v\u0000a\u0000c\u0000e\u0000 \u0000k\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000o\u0000r\u0000u\u0000 \u0000k\u0000l\u0000i\u0000m\u0000a\u0000t\u0000i\u0000z\u0000a\u0000c\u0000e\u0000 \u0000z\u0000 \u0000D\u0000D\u0000E\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/MeasVals_EN.lng",
+        "entries": 8636,
+        "sample": [
+          {
+            "key": "5vReferenceVoltageB",
+            "value": "5V reference voltage B"
+          },
+          {
+            "key": "aButton",
+            "value": "A button"
+          },
+          {
+            "key": "aC",
+            "value": "A/C"
+          },
+          {
+            "key": "aCActualFanSpeed",
+            "value": "A/C actual fan speed"
+          },
+          {
+            "key": "aCButton",
+            "value": "A/C button"
+          }
+        ]
+      },
+      {
+        "file": "includes/MeasVals_FR.lng",
+        "entries": 5305,
+        "sample": [
+          {
+            "key": "��5\u0000v\u0000R\u0000e\u0000f\u0000e\u0000r\u0000e\u0000n\u0000c\u0000e\u0000V\u0000o\u0000l\u0000t\u0000a\u0000g\u0000e\u0000B\u0000",
+            "value": "\u0000T\u0000e\u0000n\u0000s\u0000i\u0000o\u0000n\u0000 \u0000d\u0000e\u0000 \u0000r\u0000�\u0000f\u0000�\u0000r\u0000e\u0000n\u0000c\u0000e\u0000 \u00005\u0000V\u0000 \u0000B\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000B\u0000u\u0000t\u0000t\u0000o\u0000n\u0000",
+            "value": "\u0000B\u0000o\u0000u\u0000t\u0000o\u0000n\u0000 \u0000A\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000C\u0000",
+            "value": "\u0000A\u0000/\u0000C\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000C\u0000A\u0000c\u0000t\u0000u\u0000a\u0000l\u0000F\u0000a\u0000n\u0000S\u0000p\u0000e\u0000e\u0000d\u0000",
+            "value": "\u0000V\u0000i\u0000t\u0000e\u0000s\u0000s\u0000e\u0000 \u0000a\u0000c\u0000t\u0000u\u0000e\u0000l\u0000l\u0000e\u0000 \u0000d\u0000u\u0000 \u0000v\u0000e\u0000n\u0000t\u0000i\u0000l\u0000a\u0000t\u0000e\u0000u\u0000r\u0000 \u0000d\u0000e\u0000 \u0000c\u0000l\u0000i\u0000m\u0000a\u0000t\u0000i\u0000s\u0000a\u0000t\u0000i\u0000o\u0000n\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000C\u0000B\u0000u\u0000t\u0000t\u0000o\u0000n\u0000",
+            "value": "\u0000B\u0000o\u0000u\u0000t\u0000o\u0000n\u0000 \u0000A\u0000/\u0000C\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "MeasVals_EN.lng",
+        "entries": 8636,
+        "sample": [
+          {
+            "key": "5vReferenceVoltageB",
+            "value": "5V reference voltage B"
+          },
+          {
+            "key": "aButton",
+            "value": "A button"
+          },
+          {
+            "key": "aC",
+            "value": "A/C"
+          },
+          {
+            "key": "aCActualFanSpeed",
+            "value": "A/C actual fan speed"
+          },
+          {
+            "key": "aCButton",
+            "value": "A/C button"
+          }
+        ]
+      }
+    ],
+    "freezeFrame": [
+      {
+        "file": "FreezeFrame_EN.lng",
+        "entries": 1,
+        "sample": [
+          {
+            "key": "faultCodeRepetitions",
+            "value": "Fault code repetitions"
+          }
+        ]
+      },
+      {
+        "file": "includes/FreezeFrameStates_DA.lng",
+        "entries": 0,
+        "sample": []
+      },
+      {
+        "file": "includes/FreezeFrameStates_EN.lng",
+        "entries": 0,
+        "sample": []
+      },
+      {
+        "file": "includes/FreezeFrame_DA.lng",
+        "entries": 2,
+        "sample": [
+          {
+            "key": "��f\u0000a\u0000u\u0000l\u0000t\u0000C\u0000o\u0000d\u0000e\u0000R\u0000e\u0000p\u0000e\u0000t\u0000i\u0000t\u0000i\u0000o\u0000n\u0000s\u0000",
+            "value": "\u0000F\u0000e\u0000j\u0000l\u0000k\u0000o\u0000d\u0000e\u0000 \u0000g\u0000e\u0000n\u0000t\u0000a\u0000g\u0000e\u0000l\u0000s\u0000e\u0000r\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "includes/FreezeFrame_EN.lng",
+        "entries": 1,
+        "sample": [
+          {
+            "key": "faultCodeRepetitions",
+            "value": "Fault code repetitions"
+          }
+        ]
+      }
+    ],
+    "identification": [
+      {
+        "file": "Identification_EN.lng",
+        "entries": 77,
+        "sample": [
+          {
+            "key": "aC",
+            "value": "A/C"
+          },
+          {
+            "key": "automaticClimateControlEquipment",
+            "value": "Automatic climate control, equipment"
+          },
+          {
+            "key": "boschBbNumber",
+            "value": "Bosch BB number"
+          },
+          {
+            "key": "busIndex",
+            "value": "BUS: index"
+          },
+          {
+            "key": "cameraSerialNumber",
+            "value": "Camera serial number"
+          }
+        ]
+      },
+      {
+        "file": "includes/IdentificationStates_CZ.lng",
+        "entries": 46,
+        "sample": [
+          {
+            "key": "��1\u00001\u00005\u0000K\u0000w\u0000",
+            "value": "\u00001\u00001\u00005\u0000 \u0000k\u0000W\u0000\r\u0000"
+          },
+          {
+            "key": "\u00005\u0000t\u0000h\u0000G\u0000e\u0000a\u0000r\u0000",
+            "value": "\u00005\u0000.\u0000 \u0000r\u0000y\u0000c\u0000h\u0000l\u0000o\u0000s\u0000t\u0000n\u0000�\u0000 \u0000s\u0000t\u0000u\u0000p\u0000e\u0000H\u0001\r\u0000"
+          },
+          {
+            "key": "\u00006\u0000t\u0000h\u0000G\u0000e\u0000a\u0000r\u0000",
+            "value": "\u00006\u0000.\u0000 \u0000r\u0000y\u0000c\u0000h\u0000l\u0000o\u0000s\u0000t\u0000n\u0000�\u0000 \u0000s\u0000t\u0000u\u0000p\u0000e\u0000H\u0001\r\u0000"
+          },
+          {
+            "key": "\u00006\u00006\u0000K\u0000w\u0000",
+            "value": "\u00006\u00006\u0000 \u0000k\u0000W\u0000\r\u0000"
+          },
+          {
+            "key": "\u00008\u00005\u0000K\u0000w\u0000",
+            "value": "\u00008\u00005\u0000 \u0000k\u0000W\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/IdentificationStates_DA.lng",
+        "entries": 57,
+        "sample": [
+          {
+            "key": "��1\u00001\u00005\u0000K\u0000w\u0000",
+            "value": "\u00001\u00001\u00005\u0000 \u0000k\u0000W\u0000\r\u0000"
+          },
+          {
+            "key": "\u00005\u0000t\u0000h\u0000G\u0000e\u0000a\u0000r\u0000",
+            "value": "\u00005\u0000'\u0000 \u0000g\u0000e\u0000a\u0000r\u0000\r\u0000"
+          },
+          {
+            "key": "\u00006\u00006\u0000K\u0000w\u0000",
+            "value": "\u00006\u00006\u0000 \u0000k\u0000W\u0000\r\u0000"
+          },
+          {
+            "key": "\u00006\u0000t\u0000h\u0000G\u0000e\u0000a\u0000r\u0000",
+            "value": "\u00006\u0000'\u0000 \u0000g\u0000e\u0000a\u0000r\u0000\r\u0000"
+          },
+          {
+            "key": "\u00008\u00005\u0000K\u0000w\u0000",
+            "value": "\u00008\u00005\u0000 \u0000k\u0000W\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/IdentificationStates_EN.lng",
+        "entries": 50,
+        "sample": [
+          {
+            "key": "115Kw",
+            "value": "115 kW"
+          },
+          {
+            "key": "5thGear",
+            "value": "5th gear"
+          },
+          {
+            "key": "66Kw",
+            "value": "66 kW"
+          },
+          {
+            "key": "6thGear",
+            "value": "6th gear"
+          },
+          {
+            "key": "85Kw",
+            "value": "85 kW"
+          }
+        ]
+      },
+      {
+        "file": "includes/IdentificationStates_FR.LNG",
+        "entries": 60,
+        "sample": [
+          {
+            "key": "��1\u00001\u00005\u0000K\u0000w\u0000",
+            "value": "\u00001\u00001\u00005\u0000 \u0000k\u0000W\u0000\r\u0000"
+          },
+          {
+            "key": "\u00005\u0000t\u0000h\u0000G\u0000e\u0000a\u0000r\u0000",
+            "value": "\u00005\u0000�\u0000m\u0000e\u0000 \u0000v\u0000i\u0000t\u0000e\u0000s\u0000s\u0000e\u0000\r\u0000"
+          },
+          {
+            "key": "\u00006\u00006\u0000K\u0000w\u0000",
+            "value": "\u00006\u00006\u0000 \u0000k\u0000W\u0000\r\u0000"
+          },
+          {
+            "key": "\u00006\u0000t\u0000h\u0000G\u0000e\u0000a\u0000r\u0000",
+            "value": "\u00006\u0000�\u0000m\u0000e\u0000 \u0000v\u0000i\u0000t\u0000e\u0000s\u0000s\u0000e\u0000\r\u0000"
+          },
+          {
+            "key": "\u00008\u00005\u0000K\u0000w\u0000",
+            "value": "\u00008\u00005\u0000 \u0000k\u0000W\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/Identification_CZ.lng",
+        "entries": 54,
+        "sample": [
+          {
+            "key": "��a\u0000C\u0000",
+            "value": "\u0000K\u0000l\u0000i\u0000m\u0000a\u0000t\u0000i\u0000z\u0000a\u0000c\u0000e\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000u\u0000t\u0000o\u0000m\u0000a\u0000t\u0000i\u0000c\u0000C\u0000l\u0000i\u0000m\u0000a\u0000t\u0000e\u0000C\u0000o\u0000n\u0000t\u0000r\u0000o\u0000l\u0000E\u0000q\u0000u\u0000i\u0000p\u0000m\u0000e\u0000n\u0000t\u0000",
+            "value": "\u0000A\u0000u\u0000t\u0000o\u0000m\u0000a\u0000t\u0000i\u0000c\u0000k\u0000�\u0000 \u0000k\u0000l\u0000i\u0000m\u0000a\u0000t\u0000i\u0000z\u0000a\u0000c\u0000e\u0000,\u0000 \u0000v\u0000�\u0000b\u0000a\u0000v\u0000a\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000b\u0000o\u0000s\u0000c\u0000h\u0000B\u0000b\u0000N\u0000u\u0000m\u0000b\u0000e\u0000r\u0000",
+            "value": "\u0000B\u0000o\u0000s\u0000h\u0000 \u0000B\u0000B\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000c\u0000a\u0000m\u0000e\u0000r\u0000a\u0000S\u0000e\u0000r\u0000i\u0000a\u0000l\u0000N\u0000u\u0000m\u0000b\u0000e\u0000r\u0000",
+            "value": "\u0000K\u0000a\u0000m\u0000e\u0000r\u0000a\u0000 \u0000-\u0000 \u0000s\u0000�\u0000r\u0000i\u0000o\u0000v\u0000�\u0000 \u0000\r\u0001�\u0000s\u0000l\u0000o\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000c\u0000a\u0000r\u0000R\u0000a\u0000d\u0000i\u0000o\u0000I\u0000d\u0000e\u0000n\u0000t\u0000i\u0000f\u0000i\u0000c\u0000a\u0000t\u0000i\u0000o\u0000n\u0000N\u0000u\u0000m\u0000b\u0000e\u0000r\u0000C\u0000r\u0000i\u0000n\u0000",
+            "value": "\u0000R\u0000�\u0000d\u0000i\u0000o\u0000 \u0000-\u0000 \u0000i\u0000d\u0000e\u0000n\u0000t\u0000i\u0000f\u0000i\u0000k\u0000a\u0000\r\u0001n\u0000�\u0000 \u0000\r\u0001�\u0000s\u0000l\u0000o\u0000 \u0000(\u0000C\u0000R\u0000I\u0000N\u0000)\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/Identification_DA.lng",
+        "entries": 58,
+        "sample": [
+          {
+            "key": "��a\u0000C\u0000",
+            "value": "\u0000A\u0000/\u0000C\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000u\u0000t\u0000o\u0000m\u0000a\u0000t\u0000i\u0000c\u0000C\u0000l\u0000i\u0000m\u0000a\u0000t\u0000e\u0000C\u0000o\u0000n\u0000t\u0000r\u0000o\u0000l\u0000E\u0000q\u0000u\u0000i\u0000p\u0000m\u0000e\u0000n\u0000t\u0000",
+            "value": "\u0000A\u0000u\u0000t\u0000o\u0000m\u0000a\u0000t\u0000i\u0000s\u0000k\u0000 \u0000k\u0000l\u0000i\u0000m\u0000a\u0000a\u0000n\u0000l\u0000�\u0000g\u0000,\u0000 \u0000u\u0000d\u0000s\u0000t\u0000y\u0000r\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000b\u0000o\u0000s\u0000c\u0000h\u0000B\u0000b\u0000N\u0000u\u0000m\u0000b\u0000e\u0000r\u0000",
+            "value": "\u0000B\u0000o\u0000s\u0000c\u0000h\u0000 \u0000r\u0000e\u0000s\u0000v\u0000.\u0000n\u0000u\u0000m\u0000m\u0000e\u0000r\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000b\u0000u\u0000s\u0000I\u0000n\u0000d\u0000e\u0000x\u0000",
+            "value": "\u0000B\u0000U\u0000S\u0000:\u0000 \u0000I\u0000n\u0000d\u0000e\u0000k\u0000s\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000c\u0000a\u0000m\u0000e\u0000r\u0000a\u0000S\u0000e\u0000r\u0000i\u0000a\u0000l\u0000N\u0000u\u0000m\u0000b\u0000e\u0000r\u0000",
+            "value": "\u0000K\u0000a\u0000m\u0000e\u0000r\u0000a\u0000 \u0000s\u0000e\u0000r\u0000i\u0000e\u0000n\u0000u\u0000m\u0000m\u0000e\u0000r\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/Identification_EN.lng",
+        "entries": 77,
+        "sample": [
+          {
+            "key": "aC",
+            "value": "A/C"
+          },
+          {
+            "key": "automaticClimateControlEquipment",
+            "value": "Automatic climate control, equipment"
+          },
+          {
+            "key": "boschBbNumber",
+            "value": "Bosch BB number"
+          },
+          {
+            "key": "busIndex",
+            "value": "BUS: index"
+          },
+          {
+            "key": "cameraSerialNumber",
+            "value": "Camera serial number"
+          }
+        ]
+      },
+      {
+        "file": "includes/Identification_FR.LNG",
+        "entries": 68,
+        "sample": [
+          {
+            "key": "��a\u0000C\u0000",
+            "value": "\u0000A\u0000 \u0000/\u0000 \u0000C\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000u\u0000t\u0000o\u0000m\u0000a\u0000t\u0000i\u0000c\u0000C\u0000l\u0000i\u0000m\u0000a\u0000t\u0000e\u0000C\u0000o\u0000n\u0000t\u0000r\u0000o\u0000l\u0000E\u0000q\u0000u\u0000i\u0000p\u0000m\u0000e\u0000n\u0000t\u0000",
+            "value": "\u0000C\u0000l\u0000i\u0000m\u0000a\u0000t\u0000i\u0000s\u0000a\u0000t\u0000i\u0000o\u0000n\u0000 \u0000a\u0000u\u0000t\u0000o\u0000m\u0000a\u0000t\u0000i\u0000q\u0000u\u0000e\u0000,\u0000 \u0000�\u0000q\u0000u\u0000i\u0000p\u0000e\u0000m\u0000e\u0000n\u0000t\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000b\u0000o\u0000s\u0000c\u0000h\u0000B\u0000b\u0000N\u0000u\u0000m\u0000b\u0000e\u0000r\u0000",
+            "value": "\u0000N\u0000u\u0000m\u0000�\u0000r\u0000o\u0000 \u0000B\u0000B\u0000 \u0000B\u0000o\u0000s\u0000c\u0000h\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000c\u0000a\u0000m\u0000e\u0000r\u0000a\u0000S\u0000e\u0000r\u0000i\u0000a\u0000l\u0000N\u0000u\u0000m\u0000b\u0000e\u0000r\u0000",
+            "value": "\u0000N\u0000u\u0000m\u0000�\u0000r\u0000o\u0000 \u0000d\u0000e\u0000 \u0000s\u0000�\u0000r\u0000i\u0000e\u0000 \u0000d\u0000e\u0000 \u0000l\u0000a\u0000 \u0000c\u0000a\u0000m\u0000�\u0000r\u0000a\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000c\u0000a\u0000r\u0000R\u0000a\u0000d\u0000i\u0000o\u0000I\u0000d\u0000e\u0000n\u0000t\u0000i\u0000f\u0000i\u0000c\u0000a\u0000t\u0000i\u0000o\u0000n\u0000N\u0000u\u0000m\u0000b\u0000e\u0000r\u0000C\u0000r\u0000i\u0000n\u0000",
+            "value": "\u0000N\u0000u\u0000m\u0000�\u0000r\u0000o\u0000 \u0000d\u0000'\u0000i\u0000d\u0000e\u0000n\u0000t\u0000i\u0000f\u0000i\u0000c\u0000a\u0000t\u0000i\u0000o\u0000n\u0000 \u0000d\u0000e\u0000 \u0000l\u0000'\u0000a\u0000u\u0000t\u0000o\u0000r\u0000a\u0000d\u0000i\u0000o\u0000 \u0000(\u0000C\u0000R\u0000I\u0000N\u0000)\u0000\r\u0000"
+          }
+        ]
+      }
+    ],
+    "actuators": [
+      {
+        "file": "includes/ActuatorsHints_DA.lng",
+        "entries": 3,
+        "sample": [
+          {
+            "key": "��c\u0000l\u0000u\u0000b\u0000m\u0000a\u0000n\u0000O\u0000n\u0000l\u0000y\u0000",
+            "value": "\u0000K\u0000u\u0000n\u0000 \u0000C\u0000l\u0000u\u0000b\u0000m\u0000a\u0000n\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000o\u0000n\u0000l\u0000y\u0000I\u0000f\u0000F\u0000i\u0000t\u0000t\u0000e\u0000d\u0000O\u0000n\u0000l\u0000y\u0000W\u0000i\u0000t\u0000h\u0000o\u0000u\u0000t\u0000S\u0000e\u0000a\u0000t\u0000M\u0000o\u0000d\u0000u\u0000l\u0000e\u0000",
+            "value": "\u0000K\u0000u\u0000n\u0000 \u0000h\u0000v\u0000i\u0000s\u0000 \u0000m\u0000o\u0000n\u0000t\u0000e\u0000r\u0000e\u0000t\u0000,\u0000 \u0000k\u0000u\u0000n\u0000 \u0000u\u0000d\u0000e\u0000n\u0000 \u0000s\u0000�\u0000d\u0000e\u0000 \u0000m\u0000o\u0000d\u0000u\u0000l\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "includes/ActuatorsHints_EN.lng",
+        "entries": 3,
+        "sample": [
+          {
+            "key": "clubmanOnly",
+            "value": "Clubman only"
+          },
+          {
+            "key": "engineRunning",
+            "value": "engine running"
+          },
+          {
+            "key": "onlyIfFittedOnlyWithoutSeatModule",
+            "value": "Only if fitted, only without seat module"
+          }
+        ]
+      },
+      {
+        "file": "includes/ActuatorsHints_FR.LNG",
+        "entries": 4,
+        "sample": [
+          {
+            "key": "��c\u0000l\u0000u\u0000b\u0000m\u0000a\u0000n\u0000O\u0000n\u0000l\u0000y\u0000",
+            "value": "\u0000R\u0000�\u0000s\u0000e\u0000r\u0000v\u0000�\u0000 \u0000a\u0000u\u0000 \u0000m\u0000e\u0000n\u0000b\u0000r\u0000e\u0000s\u0000 \u0000d\u0000u\u0000 \u0000c\u0000l\u0000u\u0000b\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000e\u0000n\u0000g\u0000i\u0000n\u0000e\u0000R\u0000u\u0000n\u0000n\u0000i\u0000n\u0000g\u0000",
+            "value": "\u0000m\u0000o\u0000t\u0000e\u0000u\u0000r\u0000 \u0000t\u0000o\u0000u\u0000r\u0000n\u0000a\u0000n\u0000t\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000o\u0000n\u0000l\u0000y\u0000I\u0000f\u0000F\u0000i\u0000t\u0000t\u0000e\u0000d\u0000O\u0000n\u0000l\u0000y\u0000W\u0000i\u0000t\u0000h\u0000o\u0000u\u0000t\u0000S\u0000e\u0000a\u0000t\u0000M\u0000o\u0000d\u0000u\u0000l\u0000e\u0000",
+            "value": "\u0000U\u0000n\u0000i\u0000q\u0000u\u0000e\u0000m\u0000e\u0000n\u0000t\u0000 \u0000s\u0000i\u0000 \u0000�\u0000q\u0000u\u0000i\u0000p\u0000�\u0000,\u0000 \u0000u\u0000n\u0000i\u0000q\u0000u\u0000e\u0000m\u0000e\u0000n\u0000t\u0000 \u0000s\u0000a\u0000n\u0000s\u0000 \u0000l\u0000e\u0000 \u0000m\u0000o\u0000d\u0000u\u0000l\u0000e\u0000 \u0000d\u0000e\u0000 \u0000s\u0000i\u0000�\u0000g\u0000e\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "includes/Actuators_CZ.lng",
+        "entries": 1292,
+        "sample": [
+          {
+            "key": "aCClutch",
+            "value": "Spojka klimatizace"
+          },
+          {
+            "key": "aCCompressor",
+            "value": "Kompresor klimatizace"
+          },
+          {
+            "key": "aCCompressorButton",
+            "value": "Tla��tko kompresoru klimatizace"
+          },
+          {
+            "key": "aCCompressorControlValve",
+            "value": "Ventil ovl�d�n� kompresoru klimatizace"
+          },
+          {
+            "key": "aCCompressorCutOff",
+            "value": "Odpojen� kompresoru klimatizace"
+          }
+        ]
+      },
+      {
+        "file": "includes/Actuators_EN.lng",
+        "entries": 2014,
+        "sample": [
+          {
+            "key": "aCClutch",
+            "value": "A/C clutch"
+          },
+          {
+            "key": "aCCompressor",
+            "value": "A/C compressor"
+          },
+          {
+            "key": "aCCompressorButton",
+            "value": "A/C compressor button"
+          },
+          {
+            "key": "aCCompressorControlValve",
+            "value": "A/C compressor control valve"
+          },
+          {
+            "key": "aCCompressorCutOff",
+            "value": "A/C compressor cut-off"
+          }
+        ]
+      },
+      {
+        "file": "includes/Actuators_FR.lng",
+        "entries": 1494,
+        "sample": [
+          {
+            "key": "��a\u0000C\u0000C\u0000l\u0000u\u0000t\u0000c\u0000h\u0000",
+            "value": "\u0000E\u0000m\u0000b\u0000r\u0000a\u0000y\u0000a\u0000g\u0000e\u0000 \u0000A\u0000/\u0000C\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000C\u0000C\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000s\u0000o\u0000r\u0000",
+            "value": "\u0000C\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000s\u0000e\u0000u\u0000r\u0000 \u0000A\u0000/\u0000C\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000C\u0000C\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000s\u0000o\u0000r\u0000B\u0000u\u0000t\u0000t\u0000o\u0000n\u0000",
+            "value": "\u0000B\u0000o\u0000u\u0000t\u0000o\u0000n\u0000 \u0000d\u0000u\u0000 \u0000c\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000s\u0000e\u0000u\u0000r\u0000 \u0000A\u0000/\u0000C\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000C\u0000C\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000s\u0000o\u0000r\u0000C\u0000o\u0000n\u0000t\u0000r\u0000o\u0000l\u0000V\u0000a\u0000l\u0000v\u0000e\u0000",
+            "value": "\u0000V\u0000a\u0000n\u0000n\u0000e\u0000 \u0000d\u0000e\u0000 \u0000c\u0000o\u0000n\u0000t\u0000r\u0000�\u0000l\u0000e\u0000 \u0000d\u0000u\u0000 \u0000c\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000s\u0000e\u0000u\u0000r\u0000 \u0000d\u0000e\u0000 \u0000c\u0000l\u0000i\u0000m\u0000a\u0000t\u0000i\u0000s\u0000e\u0000u\u0000r\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000C\u0000C\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000s\u0000o\u0000r\u0000C\u0000u\u0000t\u0000O\u0000f\u0000f\u0000",
+            "value": "\u0000A\u0000r\u0000r\u0000�\u0000t\u0000 \u0000d\u0000u\u0000 \u0000c\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000s\u0000e\u0000u\u0000r\u0000 \u0000d\u0000e\u0000 \u0000c\u0000l\u0000i\u0000m\u0000a\u0000t\u0000i\u0000s\u0000e\u0000u\u0000r\u0000\r\u0000"
+          }
+        ]
+      }
+    ],
+    "configuration": [
+      {
+        "file": "includes/ConfigurationStates_CZ.lng",
+        "entries": 122,
+        "sample": [
+          {
+            "key": "��1\u00009\u00009\u00007\u0000",
+            "value": "\u00001\u00009\u00009\u00007\u0000\r\u0000"
+          },
+          {
+            "key": "\u00001\u00009\u00009\u00008\u0000",
+            "value": "\u00001\u00009\u00009\u00008\u0000\r\u0000"
+          },
+          {
+            "key": "\u00001\u00009\u00009\u00009\u0000",
+            "value": "\u00001\u00009\u00009\u00009\u0000\r\u0000"
+          },
+          {
+            "key": "\u00002\u00000\u00000\u00000\u0000",
+            "value": "\u00002\u00000\u00000\u00000\u0000\r\u0000"
+          },
+          {
+            "key": "\u00002\u00000\u00000\u00001\u0000",
+            "value": "\u00002\u00000\u00000\u00001\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/ConfigurationStates_DA.lng",
+        "entries": 163,
+        "sample": [
+          {
+            "key": "��1\u00000\u00005\u0000A\u0000h\u0000A\u0000g\u0000m\u0000",
+            "value": "\u00001\u00000\u00005\u0000 \u0000A\u0000h\u0000 \u0000(\u0000A\u0000G\u0000M\u0000)\u0000\r\u0000"
+          },
+          {
+            "key": "\u00001\u00001\u00000\u0000A\u0000h\u0000",
+            "value": "\u00001\u00001\u00000\u0000 \u0000A\u0000h\u0000\r\u0000"
+          },
+          {
+            "key": "\u00001\u00002\u0000H\u0000o\u0000u\u0000r\u0000s\u0000",
+            "value": "\u00001\u00002\u0000 \u0000t\u0000i\u0000m\u0000e\u0000r\u0000\r\u0000"
+          },
+          {
+            "key": "\u00001\u00002\u0000H\u0000o\u0000u\u0000r\u0000s\u0000A\u0000m\u0000P\u0000m\u0000",
+            "value": "\u00001\u00002\u0000 \u0000t\u0000i\u0000m\u0000e\u0000r\u0000 \u0000(\u0000A\u0000M\u0000/\u0000P\u0000M\u0000)\u0000\r\u0000"
+          },
+          {
+            "key": "\u00001\u00003\u0000L\u0000i\u0000t\u0000e\u0000r\u0000s\u0000",
+            "value": "\u00001\u00003\u0000 \u0000l\u0000i\u0000t\u0000e\u0000r\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/ConfigurationStates_EN.lng",
+        "entries": 376,
+        "sample": [
+          {
+            "key": "105AhAgm",
+            "value": "105 Ah (AGM)"
+          },
+          {
+            "key": "110Ah",
+            "value": "110 Ah"
+          },
+          {
+            "key": "12Hours",
+            "value": "12 hours"
+          },
+          {
+            "key": "12HoursAmPm",
+            "value": "12 hours (AM/PM)"
+          },
+          {
+            "key": "12KmH",
+            "value": "12 km/h"
+          }
+        ]
+      },
+      {
+        "file": "includes/ConfigurationStates_FR.LNG",
+        "entries": 188,
+        "sample": [
+          {
+            "key": "��1\u00000\u00005\u0000A\u0000h\u0000A\u0000g\u0000m\u0000",
+            "value": "\u00001\u00000\u00005\u0000 \u0000A\u0000h\u0000 \u0000(\u0000A\u0000G\u0000M\u0000)\u0000\r\u0000"
+          },
+          {
+            "key": "\u00001\u00001\u00000\u0000A\u0000h\u0000",
+            "value": "\u00001\u00001\u00000\u0000 \u0000A\u0000h\u0000\r\u0000"
+          },
+          {
+            "key": "\u00001\u00002\u0000H\u0000o\u0000u\u0000r\u0000s\u0000",
+            "value": "\u00001\u00002\u0000 \u0000h\u0000o\u0000u\u0000r\u0000s\u0000\r\u0000"
+          },
+          {
+            "key": "\u00001\u00002\u0000H\u0000o\u0000u\u0000r\u0000s\u0000A\u0000m\u0000P\u0000m\u0000",
+            "value": "\u00001\u00002\u0000 \u0000h\u0000o\u0000u\u0000r\u0000s\u0000 \u0000(\u0000A\u0000M\u0000/\u0000P\u0000M\u0000)\u0000\r\u0000"
+          },
+          {
+            "key": "\u00001\u00003\u0000L\u0000i\u0000t\u0000e\u0000r\u0000s\u0000",
+            "value": "\u00001\u00003\u0000 \u0000l\u0000i\u0000t\u0000e\u0000r\u0000s\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/ConfigurationStates_NL.lng",
+        "entries": 188,
+        "sample": [
+          {
+            "key": "��1\u00000\u00005\u0000A\u0000h\u0000A\u0000g\u0000m\u0000",
+            "value": "\u00001\u00000\u00005\u0000 \u0000A\u0000h\u0000 \u0000(\u0000A\u0000G\u0000M\u0000)\u0000\r\u0000"
+          },
+          {
+            "key": "\u00001\u00001\u00000\u0000A\u0000h\u0000",
+            "value": "\u00001\u00001\u00000\u0000 \u0000A\u0000h\u0000\r\u0000"
+          },
+          {
+            "key": "\u00001\u00002\u0000H\u0000o\u0000u\u0000r\u0000s\u0000",
+            "value": "\u00001\u00002\u0000 \u0000u\u0000r\u0000e\u0000n\u0000\r\u0000"
+          },
+          {
+            "key": "\u00001\u00002\u0000H\u0000o\u0000u\u0000r\u0000s\u0000A\u0000m\u0000P\u0000m\u0000",
+            "value": "\u00001\u00002\u0000 \u0000u\u0000r\u0000e\u0000n\u0000 \u0000(\u0000A\u0000M\u0000/\u0000P\u0000M\u0000)\u0000\r\u0000"
+          },
+          {
+            "key": "\u00001\u00003\u0000L\u0000i\u0000t\u0000e\u0000r\u0000s\u0000",
+            "value": "\u00001\u00003\u0000 \u0000l\u0000i\u0000t\u0000e\u0000r\u0000s\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/Configuration_CZ.lng",
+        "entries": 168,
+        "sample": [
+          {
+            "key": "��a\u0000d\u0000a\u0000p\u0000t\u0000i\u0000v\u0000e\u0000H\u0000e\u0000a\u0000d\u0000l\u0000i\u0000g\u0000h\u0000t\u0000s\u0000A\u0000h\u0000l\u0000C\u0000o\u0000r\u0000n\u0000e\u0000r\u0000i\u0000n\u0000g\u0000L\u0000i\u0000g\u0000h\u0000t\u0000s\u0000",
+            "value": "\u0000A\u0000d\u0000a\u0000p\u0000t\u0000i\u0000v\u0000n\u0000�\u0000 \u0000s\u0000v\u0000\u001b\u0001t\u0000l\u0000a\u0000 \u0000(\u0000A\u0000H\u0000L\u0000)\u0000,\u0000 \u0000n\u0000a\u0000t\u0000�\u0000\r\u0001e\u0000c\u0000�\u0000 \u0000s\u0000v\u0000\u001b\u0001t\u0000l\u0000a\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000c\u0000t\u0000i\u0000v\u0000e\u0000C\u0000r\u0000u\u0000i\u0000s\u0000e\u0000C\u0000o\u0000n\u0000t\u0000r\u0000o\u0000l\u0000A\u0000c\u0000c\u0000I\u0000n\u0000d\u0000i\u0000c\u0000a\u0000t\u0000o\u0000r\u0000",
+            "value": "\u0000A\u0000d\u0000a\u0000p\u0000t\u0000i\u0000v\u0000n\u0000�\u0000 \u0000t\u0000e\u0000m\u0000p\u0000o\u0000m\u0000a\u0000t\u0000 \u0000(\u0000A\u0000C\u0000C\u0000)\u0000 \u0000i\u0000n\u0000d\u0000i\u0000k\u0000�\u0000t\u0000o\u0000r\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000l\u0000i\u0000v\u0000e\u0000C\u0000o\u0000u\u0000n\u0000t\u0000e\u0000r\u0000F\u0000o\u0000r\u0000A\u0000c\u0000t\u0000i\u0000v\u0000e\u0000C\u0000r\u0000u\u0000i\u0000s\u0000e\u0000C\u0000o\u0000n\u0000t\u0000r\u0000o\u0000l\u0000A\u0000c\u0000c\u0000",
+            "value": "\u0000A\u0000l\u0000i\u0000v\u0000e\u0000 \u0000c\u0000o\u0000u\u0000n\u0000t\u0000e\u0000r\u0000 \u0000-\u0000 \u0000a\u0000d\u0000a\u0000p\u0000t\u0000i\u0000v\u0000n\u0000�\u0000 \u0000t\u0000e\u0000m\u0000p\u0000o\u0000m\u0000a\u0000t\u0000 \u0000(\u0000A\u0000C\u0000C\u0000)\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000l\u0000i\u0000v\u0000e\u0000C\u0000o\u0000u\u0000n\u0000t\u0000e\u0000r\u0000F\u0000o\u0000r\u0000A\u0000i\u0000r\u0000b\u0000a\u0000g\u0000",
+            "value": "\u0000A\u0000l\u0000i\u0000v\u0000e\u0000 \u0000c\u0000o\u0000u\u0000n\u0000t\u0000e\u0000r\u0000 \u0000-\u0000 \u0000a\u0000i\u0000r\u0000b\u0000a\u0000g\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000l\u0000i\u0000v\u0000e\u0000C\u0000o\u0000u\u0000n\u0000t\u0000e\u0000r\u0000F\u0000o\u0000r\u0000A\u0000c\u0000t\u0000i\u0000v\u0000e\u0000F\u0000r\u0000o\u0000n\u0000t\u0000S\u0000t\u0000e\u0000e\u0000r\u0000i\u0000n\u0000g\u0000A\u0000f\u0000s\u0000",
+            "value": "\u0000A\u0000l\u0000i\u0000v\u0000e\u0000 \u0000c\u0000o\u0000u\u0000n\u0000t\u0000e\u0000r\u0000 \u0000-\u0000 \u0000a\u0000k\u0000t\u0000i\u0000v\u0000n\u0000�\u0000 \u0000p\u0000Y\u0001e\u0000d\u0000n\u0000�\u0000 \u0000Y\u0001�\u0000z\u0000e\u0000n\u0000�\u0000 \u0000(\u0000A\u0000F\u0000S\u0000)\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/Configuration_DA.lng",
+        "entries": 300,
+        "sample": [
+          {
+            "key": "��2\u0000W\u0000i\u0000r\u0000e\u0000A\u0000n\u0000a\u0000l\u0000o\u0000g\u0000S\u0000t\u0000e\u0000e\u0000r\u0000i\u0000n\u0000g\u0000C\u0000o\u0000l\u0000u\u0000m\u0000n\u0000S\u0000t\u0000a\u0000l\u0000k\u0000",
+            "value": "\u00002\u0000-\u0000t\u0000r\u0000�\u0000d\u0000s\u0000 \u0000a\u0000n\u0000a\u0000l\u0000o\u0000g\u0000 \u0000r\u0000a\u0000t\u0000s\u0000t\u0000a\u0000m\u0000m\u0000e\u0000 \u0000a\u0000r\u0000m\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000C\u0000C\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000s\u0000o\u0000r\u0000M\u0000a\u0000g\u0000n\u0000e\u0000t\u0000i\u0000c\u0000C\u0000l\u0000u\u0000t\u0000c\u0000h\u0000",
+            "value": "\u0000K\u0000l\u0000i\u0000m\u0000a\u0000k\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000s\u0000o\u0000r\u0000 \u0000m\u0000a\u0000g\u0000n\u0000e\u0000t\u0000i\u0000s\u0000k\u0000 \u0000k\u0000o\u0000b\u0000l\u0000i\u0000n\u0000g\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000c\u0000o\u0000u\u0000s\u0000t\u0000i\u0000c\u0000A\u0000l\u0000a\u0000r\u0000m\u0000",
+            "value": "\u0000A\u0000k\u0000u\u0000s\u0000t\u0000i\u0000s\u0000k\u0000 \u0000a\u0000l\u0000a\u0000r\u0000m\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000c\u0000t\u0000i\u0000v\u0000e\u0000C\u0000r\u0000u\u0000i\u0000s\u0000e\u0000C\u0000o\u0000n\u0000t\u0000r\u0000o\u0000l\u0000A\u0000c\u0000c\u0000I\u0000n\u0000d\u0000i\u0000c\u0000a\u0000t\u0000o\u0000r\u0000",
+            "value": "\u0000A\u0000k\u0000t\u0000i\u0000v\u0000 \u0000f\u0000a\u0000r\u0000t\u0000p\u0000i\u0000l\u0000o\u0000t\u0000 \u0000(\u0000A\u0000C\u0000C\u0000)\u0000 \u0000i\u0000n\u0000d\u0000i\u0000k\u0000a\u0000t\u0000o\u0000r\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000d\u0000a\u0000p\u0000t\u0000i\u0000v\u0000e\u0000H\u0000e\u0000a\u0000d\u0000l\u0000i\u0000g\u0000h\u0000t\u0000s\u0000A\u0000h\u0000l\u0000C\u0000o\u0000r\u0000n\u0000e\u0000r\u0000i\u0000n\u0000g\u0000L\u0000i\u0000g\u0000h\u0000t\u0000s\u0000",
+            "value": "\u0000A\u0000d\u0000a\u0000p\u0000t\u0000i\u0000v\u0000 \u0000f\u0000o\u0000r\u0000l\u0000y\u0000s\u0000 \u0000(\u0000A\u0000H\u0000L\u0000)\u0000 \u0000d\u0000r\u0000e\u0000j\u0000e\u0000l\u0000y\u0000g\u0000t\u0000e\u0000r\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/Configuration_EN.lng",
+        "entries": 425,
+        "sample": [
+          {
+            "key": "2WireAnalogSteeringColumnStalk",
+            "value": "2-wire analog steering column stalk"
+          },
+          {
+            "key": "aCCompressorMagneticClutch",
+            "value": "A/C compressor magnetic clutch"
+          },
+          {
+            "key": "abortPowerWindowOneTouchMovementAfterDoorOpens",
+            "value": "Abort power window one-touch movement after door opens"
+          },
+          {
+            "key": "acousticAcknowledge10Milliseconds",
+            "value": "Acoustic acknowledge 10 milliseconds"
+          },
+          {
+            "key": "acousticAcknowledge20Milliseconds",
+            "value": "Acoustic acknowledge 20 milliseconds"
+          }
+        ]
+      },
+      {
+        "file": "includes/Configuration_FR.LNG",
+        "entries": 340,
+        "sample": [
+          {
+            "key": "��2\u0000W\u0000i\u0000r\u0000e\u0000A\u0000n\u0000a\u0000l\u0000o\u0000g\u0000S\u0000t\u0000e\u0000e\u0000r\u0000i\u0000n\u0000g\u0000C\u0000o\u0000l\u0000u\u0000m\u0000n\u0000S\u0000t\u0000a\u0000l\u0000k\u0000",
+            "value": "\u0000C\u0000o\u0000l\u0000o\u0000n\u0000n\u0000e\u0000 \u0000d\u0000e\u0000 \u0000d\u0000i\u0000r\u0000e\u0000c\u0000t\u0000i\u0000o\u0000n\u0000 \u0000a\u0000n\u0000a\u0000l\u0000o\u0000g\u0000i\u0000q\u0000u\u0000e\u0000 \u0000�\u0000 \u00002\u0000 \u0000f\u0000i\u0000l\u0000s\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000C\u0000C\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000s\u0000o\u0000r\u0000M\u0000a\u0000g\u0000n\u0000e\u0000t\u0000i\u0000c\u0000C\u0000l\u0000u\u0000t\u0000c\u0000h\u0000",
+            "value": "\u0000E\u0000m\u0000b\u0000r\u0000a\u0000y\u0000a\u0000g\u0000e\u0000 \u0000m\u0000a\u0000g\u0000n\u0000�\u0000t\u0000i\u0000q\u0000u\u0000e\u0000 \u0000d\u0000u\u0000 \u0000c\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000s\u0000e\u0000u\u0000r\u0000 \u0000A\u0000 \u0000/\u0000 \u0000C\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000c\u0000o\u0000u\u0000s\u0000t\u0000i\u0000c\u0000A\u0000l\u0000a\u0000r\u0000m\u0000",
+            "value": "\u0000A\u0000l\u0000a\u0000r\u0000m\u0000e\u0000 \u0000s\u0000o\u0000n\u0000o\u0000r\u0000e\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000c\u0000t\u0000i\u0000v\u0000e\u0000C\u0000r\u0000u\u0000i\u0000s\u0000e\u0000C\u0000o\u0000n\u0000t\u0000r\u0000o\u0000l\u0000A\u0000c\u0000c\u0000I\u0000n\u0000d\u0000i\u0000c\u0000a\u0000t\u0000o\u0000r\u0000",
+            "value": "\u0000I\u0000n\u0000d\u0000i\u0000c\u0000a\u0000t\u0000e\u0000u\u0000r\u0000 \u0000d\u0000e\u0000 \u0000r\u0000�\u0000g\u0000u\u0000l\u0000a\u0000t\u0000e\u0000u\u0000r\u0000 \u0000d\u0000e\u0000 \u0000v\u0000i\u0000t\u0000e\u0000s\u0000s\u0000e\u0000 \u0000a\u0000c\u0000t\u0000i\u0000f\u0000 \u0000(\u0000A\u0000C\u0000C\u0000)\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000a\u0000d\u0000a\u0000p\u0000t\u0000i\u0000v\u0000e\u0000H\u0000e\u0000a\u0000d\u0000l\u0000i\u0000g\u0000h\u0000t\u0000s\u0000A\u0000h\u0000l\u0000C\u0000o\u0000r\u0000n\u0000e\u0000r\u0000i\u0000n\u0000g\u0000L\u0000i\u0000g\u0000h\u0000t\u0000s\u0000",
+            "value": "\u0000P\u0000h\u0000a\u0000r\u0000e\u0000s\u0000 \u0000d\u0000e\u0000 \u0000v\u0000i\u0000r\u0000a\u0000g\u0000e\u0000 \u0000a\u0000d\u0000a\u0000p\u0000t\u0000a\u0000t\u0000i\u0000f\u0000s\u0000 \u0000(\u0000A\u0000H\u0000L\u0000)\u0000\r\u0000"
+          }
+        ]
+      }
+    ],
+    "coding": [
+      {
+        "file": "includes/SimpleCoding_CZ.lng",
+        "entries": 94,
+        "sample": [
+          {
+            "key": "��B\u0000a\u0000t\u0000R\u0000e\u0000p\u0000l\u0000a\u0000c\u0000e\u0000m\u0000e\u0000n\u0000t\u0000A\u0000d\u0000a\u0000p\u0000t\u0000a\u0000t\u0000i\u0000o\u0000n\u0000",
+            "value": "\u0000A\u0000d\u0000a\u0000p\u0000t\u0000a\u0000c\u0000e\u0000 \u0000v\u0000�\u0000m\u0000\u001b\u0001n\u0000y\u0000 \u0000b\u0000a\u0000t\u0000e\u0000r\u0000i\u0000e\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000L\u0000i\u0000m\u0000p\u0000H\u0000o\u0000m\u0000e\u0000M\u0000o\u0000d\u0000e\u0000A\u0000c\u0000t\u0000i\u0000v\u0000a\u0000t\u0000e\u0000",
+            "value": "\u0000A\u0000k\u0000t\u0000i\u0000v\u0000o\u0000v\u0000�\u0000n\u0000 \u0000n\u0000o\u0000u\u0000z\u0000o\u0000v\u0000�\u0000 \u0000r\u0000e\u0000~\u0001i\u0000m\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000S\u0000l\u0000e\u0000e\u0000p\u0000M\u0000o\u0000d\u0000e\u0000A\u0000c\u0000t\u0000i\u0000v\u0000a\u0000t\u0000i\u0000o\u0000n\u0000",
+            "value": "\u0000A\u0000k\u0000t\u0000i\u0000v\u0000o\u0000v\u0000a\u0000t\u0000 \u0000r\u0000e\u0000~\u0001i\u0000m\u0000 \u0000s\u0000p\u0000�\u0000n\u0000k\u0000u\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000u\u0000t\u0000o\u0000C\u0000a\u0000l\u0000i\u0000b\u0000",
+            "value": "\u0000A\u0000u\u0000t\u0000o\u0000k\u0000a\u0000l\u0000i\u0000b\u0000r\u0000a\u0000c\u0000e\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000D\u0000e\u0000a\u0000c\u0000t\u0000i\u0000v\u0000a\u0000t\u0000e\u0000L\u0000i\u0000m\u0000p\u0000H\u0000o\u0000m\u0000e\u0000M\u0000o\u0000d\u0000e\u0000",
+            "value": "\u0000D\u0000e\u0000a\u0000k\u0000t\u0000i\u0000v\u0000o\u0000v\u0000a\u0000t\u0000 \u0000n\u0000o\u0000u\u0000z\u0000o\u0000v\u0000�\u0000 \u0000r\u0000e\u0000~\u0001i\u0000m\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/SimpleCoding_DA.lng",
+        "entries": 96,
+        "sample": [
+          {
+            "key": "��A\u0000c\u0000t\u0000R\u0000e\u0000f\u0000r\u0000i\u0000g\u0000e\u0000r\u0000a\u0000n\u0000t\u0000C\u0000o\u0000m\u0000R\u0000u\u0000n\u0000I\u0000n\u0000P\u0000r\u0000o\u0000t\u0000e\u0000c\u0000t\u0000i\u0000o\u0000n\u0000F\u0000u\u0000n\u0000",
+            "value": "\u0000A\u0000k\u0000t\u0000i\u0000v\u0000e\u0000r\u0000 \u0000k\u0000�\u0000l\u0000e\u0000k\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000s\u0000o\u0000r\u0000 \u0000i\u0000n\u0000d\u0000k\u0000�\u0000r\u0000i\u0000n\u0000g\u0000s\u0000 \u0000b\u0000e\u0000s\u0000k\u0000y\u0000t\u0000t\u0000e\u0000l\u0000s\u0000e\u0000s\u0000 \u0000f\u0000u\u0000n\u0000k\u0000t\u0000i\u0000o\u0000n\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000d\u0000a\u0000p\u0000t\u0000i\u0000o\u0000n\u0000R\u0000e\u0000s\u0000e\u0000t\u0000",
+            "value": "\u0000T\u0000i\u0000l\u0000p\u0000a\u0000s\u0000n\u0000i\u0000n\u0000g\u0000s\u0000 \u0000n\u0000u\u0000l\u0000s\u0000t\u0000i\u0000l\u0000l\u0000i\u0000n\u0000g\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000i\u0000r\u0000c\u0000o\u0000n\u0000A\u0000C\u0000F\u0000I\u0000T\u0000T\u0000E\u0000D\u0000",
+            "value": "\u0000K\u0000l\u0000i\u0000m\u0000a\u0000a\u0000n\u0000l\u0000�\u0000g\u0000 \u0000(\u0000A\u0000/\u0000C\u0000)\u0000 \u0000I\u0000N\u0000S\u0000T\u0000A\u0000L\u0000L\u0000E\u0000R\u0000E\u0000T\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000i\u0000r\u0000c\u0000o\u0000n\u0000A\u0000C\u0000N\u0000O\u0000T\u0000F\u0000I\u0000T\u0000T\u0000E\u0000D\u0000",
+            "value": "\u0000K\u0000l\u0000i\u0000m\u0000a\u0000a\u0000n\u0000l\u0000�\u0000g\u0000 \u0000(\u0000A\u0000/\u0000C\u0000)\u0000 \u0000I\u0000K\u0000K\u0000E\u0000 \u0000I\u0000N\u0000S\u0000T\u0000A\u0000L\u0000L\u0000E\u0000R\u0000E\u0000T\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000l\u0000l\u0000U\u0000s\u0000e\u0000r\u0000U\u0000p\u0000d\u0000a\u0000t\u0000e\u0000D\u0000e\u0000l\u0000e\u0000t\u0000e\u0000",
+            "value": "\u0000A\u0000l\u0000l\u0000e\u0000 \u0000b\u0000r\u0000u\u0000g\u0000e\u0000r\u0000 \u0000o\u0000p\u0000d\u0000a\u0000t\u0000e\u0000r\u0000i\u0000n\u0000g\u0000e\u0000r\u0000 \u0000s\u0000l\u0000e\u0000t\u0000t\u0000e\u0000s\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/SimpleCoding_EN.lng",
+        "entries": 192,
+        "sample": [
+          {
+            "key": "��A\u0000c\u0000t\u0000R\u0000e\u0000f\u0000r\u0000i\u0000g\u0000e\u0000r\u0000a\u0000n\u0000t\u0000C\u0000o\u0000m\u0000R\u0000u\u0000n\u0000I\u0000n\u0000P\u0000r\u0000o\u0000t\u0000e\u0000c\u0000t\u0000i\u0000o\u0000n\u0000F\u0000u\u0000n\u0000",
+            "value": "\u0000A\u0000c\u0000t\u0000i\u0000v\u0000a\u0000t\u0000e\u0000 \u0000r\u0000e\u0000f\u0000r\u0000i\u0000g\u0000e\u0000r\u0000a\u0000n\u0000t\u0000 \u0000c\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000s\u0000o\u0000r\u0000 \u0000r\u0000u\u0000n\u0000-\u0000i\u0000n\u0000 \u0000p\u0000r\u0000o\u0000t\u0000e\u0000c\u0000t\u0000i\u0000o\u0000n\u0000 \u0000f\u0000u\u0000n\u0000c\u0000t\u0000i\u0000o\u0000n\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000d\u0000a\u0000p\u0000t\u0000i\u0000o\u0000n\u0000R\u0000e\u0000s\u0000e\u0000t\u0000",
+            "value": "\u0000A\u0000d\u0000a\u0000p\u0000t\u0000a\u0000t\u0000i\u0000o\u0000n\u0000 \u0000r\u0000e\u0000s\u0000e\u0000t\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000i\u0000r\u0000c\u0000o\u0000n\u0000A\u0000C\u0000F\u0000I\u0000T\u0000T\u0000E\u0000D\u0000",
+            "value": "\u0000A\u0000i\u0000r\u0000 \u0000c\u0000o\u0000n\u0000d\u0000i\u0000t\u0000i\u0000o\u0000n\u0000i\u0000n\u0000g\u0000 \u0000(\u0000A\u0000/\u0000C\u0000)\u0000 \u0000F\u0000I\u0000T\u0000T\u0000E\u0000D\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000i\u0000r\u0000c\u0000o\u0000n\u0000A\u0000C\u0000N\u0000O\u0000T\u0000F\u0000I\u0000T\u0000T\u0000E\u0000D\u0000",
+            "value": "\u0000A\u0000i\u0000r\u0000 \u0000c\u0000o\u0000n\u0000d\u0000i\u0000t\u0000i\u0000o\u0000n\u0000i\u0000n\u0000g\u0000 \u0000(\u0000A\u0000/\u0000C\u0000)\u0000 \u0000N\u0000O\u0000T\u0000 \u0000F\u0000I\u0000T\u0000T\u0000E\u0000D\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000l\u0000l\u0000U\u0000s\u0000e\u0000r\u0000U\u0000p\u0000d\u0000a\u0000t\u0000e\u0000D\u0000e\u0000l\u0000e\u0000t\u0000e\u0000",
+            "value": "\u0000A\u0000l\u0000l\u0000 \u0000u\u0000s\u0000e\u0000r\u0000 \u0000u\u0000p\u0000d\u0000a\u0000t\u0000e\u0000s\u0000 \u0000d\u0000e\u0000l\u0000e\u0000t\u0000e\u0000\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/SimpleCoding_FR.LNG",
+        "entries": 156,
+        "sample": [
+          {
+            "key": "��A\u0000c\u0000t\u0000R\u0000e\u0000f\u0000r\u0000i\u0000g\u0000e\u0000r\u0000a\u0000n\u0000t\u0000C\u0000o\u0000m\u0000R\u0000u\u0000n\u0000I\u0000n\u0000P\u0000r\u0000o\u0000t\u0000e\u0000c\u0000t\u0000i\u0000o\u0000n\u0000F\u0000u\u0000n\u0000",
+            "value": "\u0000A\u0000c\u0000t\u0000i\u0000v\u0000e\u0000r\u0000 \u0000l\u0000a\u0000 \u0000f\u0000o\u0000n\u0000c\u0000t\u0000i\u0000o\u0000n\u0000 \u0000d\u0000e\u0000 \u0000p\u0000r\u0000o\u0000t\u0000e\u0000c\u0000t\u0000i\u0000o\u0000n\u0000 \u0000d\u0000e\u0000 \u0000r\u0000o\u0000d\u0000a\u0000g\u0000e\u0000 \u0000d\u0000u\u0000 \u0000c\u0000o\u0000m\u0000p\u0000r\u0000e\u0000s\u0000s\u0000e\u0000u\u0000r\u0000 \u0000d\u0000e\u0000 \u0000r\u0000�\u0000f\u0000r\u0000i\u0000g\u0000�\u0000r\u0000a\u0000n\u0000t\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000d\u0000a\u0000p\u0000t\u0000i\u0000o\u0000n\u0000R\u0000e\u0000s\u0000e\u0000t\u0000",
+            "value": "\u0000R\u0000e\u0000m\u0000i\u0000s\u0000e\u0000 \u0000�\u0000 \u0000z\u0000�\u0000r\u0000o\u0000 \u0000d\u0000e\u0000 \u0000l\u0000'\u0000a\u0000d\u0000a\u0000p\u0000t\u0000a\u0000t\u0000i\u0000o\u0000n\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000i\u0000r\u0000c\u0000o\u0000n\u0000A\u0000C\u0000F\u0000I\u0000T\u0000T\u0000E\u0000D\u0000",
+            "value": "\u0000C\u0000l\u0000i\u0000m\u0000a\u0000t\u0000i\u0000s\u0000a\u0000t\u0000i\u0000o\u0000n\u0000 \u0000(\u0000A\u0000 \u0000/\u0000 \u0000C\u0000)\u0000 \u0000:\u0000 \u0000E\u0000q\u0000u\u0000i\u0000p\u0000�\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000i\u0000r\u0000c\u0000o\u0000n\u0000A\u0000C\u0000N\u0000O\u0000T\u0000F\u0000I\u0000T\u0000T\u0000E\u0000D\u0000",
+            "value": "\u0000C\u0000l\u0000i\u0000m\u0000a\u0000t\u0000i\u0000s\u0000a\u0000t\u0000i\u0000o\u0000n\u0000 \u0000(\u0000A\u0000 \u0000/\u0000 \u0000C\u0000)\u0000 \u0000:\u0000 \u0000n\u0000o\u0000n\u0000 \u0000�\u0000q\u0000u\u0000i\u0000p\u0000�\u0000e\u0000\r\u0000"
+          },
+          {
+            "key": "\u0000A\u0000l\u0000l\u0000U\u0000s\u0000e\u0000r\u0000U\u0000p\u0000d\u0000a\u0000t\u0000e\u0000D\u0000e\u0000l\u0000e\u0000t\u0000e\u0000",
+            "value": "\u0000T\u0000o\u0000u\u0000t\u0000e\u0000s\u0000 \u0000l\u0000e\u0000s\u0000 \u0000m\u0000i\u0000s\u0000e\u0000s\u0000 \u0000�\u0000 \u0000j\u0000o\u0000u\u0000r\u0000 \u0000d\u0000'\u0000u\u0000t\u0000i\u0000l\u0000i\u0000s\u0000a\u0000t\u0000e\u0000u\u0000r\u0000 \u0000s\u0000u\u0000p\u0000p\u0000r\u0000i\u0000m\u0000�\u0000e\u0000s\u0000\r\u0000"
+          }
+        ]
+      }
+    ],
+    "dtcText": [
+      {
+        "file": "includes/CZ_DiDi.lng",
+        "entries": 879,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000D\u0000i\u0000D\u0000i\u0000L\u0000i\u0000b\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00002\u00003\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "includes/DA_DiDi.lng",
+        "entries": 794,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000D\u0000i\u0000D\u0000i\u0000L\u0000i\u0000b\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00002\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00001\u00002\u0000-\u00002\u00000\u00002\u00003\u0000 \u0000N\u0000E\u0000t\u0000e\u0000c\u0000h\u0000 \u0000A\u0000p\u0000S\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "includes/DE_DiDi.lng",
+        "entries": 506,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000D\u0000i\u0000D\u0000i\u0000L\u0000i\u0000b\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00000\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "includes/EN_DiDi.lng",
+        "entries": 883,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000D\u0000i\u0000D\u0000i\u0000L\u0000i\u0000b\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00002\u00003\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "includes/ES_DiDi.lng",
+        "entries": 699,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000D\u0000i\u0000D\u0000i\u0000L\u0000i\u0000b\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00000\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "includes/FR_DiDi.lng",
+        "entries": 693,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000D\u0000i\u0000D\u0000i\u0000L\u0000i\u0000b\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00000\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "includes/GR_DiDi.lng",
+        "entries": 441,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000D\u0000i\u0000D\u0000i\u0000L\u0000i\u0000b\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00000\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "includes/HR_DiDi.lng",
+        "entries": 370,
+        "sample": [
+          {
+            "key": "�� \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000D\u0000i\u0000D\u0000i\u0000L\u0000i\u0000b\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00000\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "includes/HU_DiDi.lng",
+        "entries": 567,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000D\u0000i\u0000D\u0000i\u0000L\u0000i\u0000b\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00000\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "includes/IT_DiDi.lng",
+        "entries": 691,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000D\u0000i\u0000D\u0000i\u0000L\u0000i\u0000b\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00009\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "includes/JP_DiDi.lng",
+        "entries": 706,
+        "sample": [
+          {
+            "key": "��\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000[\u0000I\u0000D\u0000D\u0000_\u0000D\u0000I\u0000D\u0000I\u0000_\u0000S\u0000E\u0000T\u0000T\u0000I\u0000N\u0000G\u0000S\u0000]\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000D\u0000i\u0000a\u0000l\u0000o\u0000g\u0000N\u0000a\u0000m\u0000e\u0000S\u0000e\u0000t\u0000t\u0000i\u0000n\u0000g\u0000s\u0000",
+            "value": "\u0000�0�0�0�0�0�0�0�0-��[\r\u0000"
+          },
+          {
+            "key": "\u0000R\u0000e\u0000f\u0000r\u0000e\u0000s\u0000h\u0000I\u0000n\u0000t\u0000e\u0000r\u0000f\u0000a\u0000c\u0000e\u0000B\u0000u\u0000t\u0000t\u0000o\u0000n\u0000",
+            "value": "\u0000�Q��0��0\r\u0000"
+          },
+          {
+            "key": "\u0000U\u0000p\u0000g\u0000r\u0000a\u0000d\u0000e\u0000F\u0000i\u0000r\u0000m\u0000w\u0000a\u0000r\u0000e\u0000B\u0000u\u0000t\u0000t\u0000o\u0000n\u0000",
+            "value": "\u0000�0�0�0�0�0�0�0�0�0�0�0�0�0�0\r\u0000"
+          }
+        ]
+      },
+      {
+        "file": "includes/NL_DiDi.lng",
+        "entries": 523,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000D\u0000i\u0000D\u0000i\u0000L\u0000i\u0000b\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00000\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "includes/PL_DiDi.lng",
+        "entries": 503,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000D\u0000i\u0000D\u0000i\u0000L\u0000i\u0000b\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00000\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "includes/RU_DiDi.lng",
+        "entries": 497,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000D\u0000i\u0000D\u0000i\u0000L\u0000i\u0000b\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00000\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "includes/TR_DiDi.lng",
+        "entries": 367,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000D\u0000i\u0000D\u0000i\u0000L\u0000i\u0000b\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00000\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00001\u00001\u0000 \u0000O\u0000T\u0000O\u0000C\u0000H\u0000E\u0000C\u0000K\u0000 \u0000 \u0000A\u0000n\u0000k\u0000a\u0000r\u0000a\u0000 \u0000/\u0000T\u0000u\u0000r\u0000k\u0000i\u0000y\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000T\u0000u\u0000r\u0000k\u0000i\u0000s\u0000h\u0000 \u0000t\u0000r\u0000a\u0000n\u0000s\u0000l\u0000a\u0000t\u0000i\u0000o\u0000n\u0000 \u0000b\u0000y\u0000 \u0000M\u0000.\u0000C\u0000e\u0000v\u0000d\u0000e\u0000t\u0000 \u0000B\u0000A\u0000K\u0000A\u0000N\u0000 \u0000e\u0000-\u0000m\u0000a\u0000i\u0000l\u0000&\u0000m\u0000s\u0000n\u0000:\u0000 \u0000c\u0000e\u0000v\u0000d\u0000e\u0000t\u00005\u00008\u0000@\u0000m\u0000s\u0000n\u0000.\u0000c\u0000o\u0000m\u0000 \u0000t\u0000e\u0000l\u0000:\u00000\u00005\u00003\u00003\u0000-\u00004\u00009\u00009\u00007\u00006\u00004\u00003\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      }
+    ],
+    "serviceReset": [],
+    "unknown": [
+      {
+        "file": "CZ.lng",
+        "entries": 1739,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000B\u0000i\u0000m\u0000C\u0000O\u0000M\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00009\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "DA.lng",
+        "entries": 545,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000B\u0000i\u0000m\u0000C\u0000O\u0000M\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00004\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00001\u00004\u0000-\u00002\u00000\u00001\u00006\u0000 \u0000N\u0000E\u0000t\u0000e\u0000c\u0000h\u0000 \u0000A\u0000p\u0000S\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "DE.lng",
+        "entries": 578,
+        "sample": [
+          {
+            "key": "��#\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000B\u0000i\u0000m\u0000C\u0000O\u0000M\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00004\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "EN.lng",
+        "entries": 1729,
+        "sample": [
+          {
+            "key": "��#\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000B\u0000i\u0000m\u0000C\u0000O\u0000M\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00009\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "FR.lng",
+        "entries": 622,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000B\u0000i\u0000m\u0000C\u0000O\u0000M\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00004\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "JP.lng",
+        "entries": 790,
+        "sample": [
+          {
+            "key": "��#\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000B\u0000i\u0000m\u0000C\u0000O\u0000M\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00009\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "NL.lng",
+        "entries": 303,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000B\u0000i\u0000m\u0000C\u0000O\u0000M\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00004\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "file": "RU.lng",
+        "entries": 389,
+        "sample": [
+          {
+            "key": "��#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000B\u0000i\u0000m\u0000C\u0000O\u0000M\u0000 \u0000l\u0000a\u0000n\u0000g\u0000u\u0000a\u0000g\u0000e\u0000 \u0000f\u0000i\u0000l\u0000e\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000 \u0000C\u0000o\u0000p\u0000y\u0000r\u0000i\u0000g\u0000h\u0000t\u0000 \u0000(\u0000c\u0000)\u0000 \u00002\u00000\u00000\u00009\u0000-\u00002\u00000\u00001\u00005\u0000 \u0000S\u0000E\u0000C\u0000O\u0000N\u0000S\u0000 \u0000L\u0000t\u0000d\u0000.\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          },
+          {
+            "key": "\u0000#\u0000\r\u0000",
+            "value": ""
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,3386 @@
+[
+  {
+    "raw_key": "105AhAgm",
+    "canonical_key": "105_ah_agm",
+    "label": "105 Ah (AGM)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "110Ah",
+    "canonical_key": "110_ah",
+    "label": "110 Ah",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "12Hours",
+    "canonical_key": "12_hours",
+    "label": "12 hours",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "12HoursAmPm",
+    "canonical_key": "12_hours_am_pm",
+    "label": "12 hours (AM/PM)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "12KmH",
+    "canonical_key": "12_km_h",
+    "label": "12 km/h",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "13Liters",
+    "canonical_key": "13_liters",
+    "label": "13 liters",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "14Ddiesel",
+    "canonical_key": "14_ddiesel",
+    "label": "1.4 Ddiesel",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "14Diesel",
+    "canonical_key": "14_diesel",
+    "label": "1.4_diesel",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "14DieselSa988",
+    "canonical_key": "14_diesel_sa988",
+    "label": "1.4 Diesel SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "14Mini",
+    "canonical_key": "14_mini",
+    "label": "1.4_mini",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "14Mini1",
+    "canonical_key": "14_mini1",
+    "label": "1.4 mini",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "165Liters",
+    "canonical_key": "165_liters",
+    "label": "16.5 liters",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "16Cooper16MiniAuto",
+    "canonical_key": "16_cooper16_mini_auto",
+    "label": "1.6_cooper / 1.6_mini_auto",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "16Cooper16MiniAuto1",
+    "canonical_key": "16_cooper16_mini_auto1",
+    "label": "1.6 Cooper / 1.6 mini_auto",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "16CooperAuto",
+    "canonical_key": "16_cooper_auto",
+    "label": "1.6_cooper_auto",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "16CooperAuto1",
+    "canonical_key": "16_cooper_auto1",
+    "label": "1.6 Cooper Auto",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "16CooperS",
+    "canonical_key": "16_cooper_s",
+    "label": "1.6_cooper_s",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "16CooperS1",
+    "canonical_key": "16_cooper_s1",
+    "label": "1.6 Cooper S",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "16KmH",
+    "canonical_key": "16_km_h",
+    "label": "16 km/h",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "16Liters",
+    "canonical_key": "16_liters",
+    "label": "16 liters",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "16Mini",
+    "canonical_key": "16_mini",
+    "label": "1.6_mini",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "16Mini1",
+    "canonical_key": "16_mini1",
+    "label": "1.6 mini",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "18Liters",
+    "canonical_key": "18_liters",
+    "label": "18 liters",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "1997",
+    "canonical_key": "1997",
+    "label": "1997",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "1998",
+    "canonical_key": "1998",
+    "label": "1998",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "1999",
+    "canonical_key": "1999",
+    "label": "1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "19Liters",
+    "canonical_key": "19_liters",
+    "label": "19 liters",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "2000",
+    "canonical_key": "2000",
+    "label": "2000",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "2001",
+    "canonical_key": "2001",
+    "label": "2001",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "2002",
+    "canonical_key": "2002",
+    "label": "2002",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "2003",
+    "canonical_key": "2003",
+    "label": "2003",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "2004",
+    "canonical_key": "2004",
+    "label": "2004",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "2005",
+    "canonical_key": "2005",
+    "label": "2005",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "2006",
+    "canonical_key": "2006",
+    "label": "2006",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "20KmH",
+    "canonical_key": "20_km_h",
+    "label": "20 km/h",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "20Liters",
+    "canonical_key": "20_liters",
+    "label": "20 liters",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "22Liters",
+    "canonical_key": "22_liters",
+    "label": "22 liters",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "24Hours",
+    "canonical_key": "24_hours",
+    "label": "24 hours",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "24KmH",
+    "canonical_key": "24_km_h",
+    "label": "24 km/h",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "24Liters245Liters",
+    "canonical_key": "24_liters245_liters",
+    "label": "24 liters / 24.5 liters",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "25Liters",
+    "canonical_key": "25_liters",
+    "label": "25 liters",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "28KmH",
+    "canonical_key": "28_km_h",
+    "label": "28 km/h",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "35LiterAdvMue",
+    "canonical_key": "35_liter_adv_mue",
+    "label": "35_liter_adv_mue",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "37LiterK25adv",
+    "canonical_key": "37_liter_k25adv",
+    "label": "37_liter_k25adv",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "3ImpulsesPerRevolution",
+    "canonical_key": "3_impulses_per_revolution",
+    "label": "3 impulses per revolution",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "3Seconds",
+    "canonical_key": "3_seconds",
+    "label": "3 seconds",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "40AhAgm",
+    "canonical_key": "40_ah_agm",
+    "label": "40 Ah (AGM)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "46Ah",
+    "canonical_key": "46_ah",
+    "label": "46 Ah",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "4Cylinder",
+    "canonical_key": "4_cylinder",
+    "label": "4-cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "4ImpulsesPerRevolution",
+    "canonical_key": "4_impulses_per_revolution",
+    "label": "4 impulses per revolution",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "4KmH",
+    "canonical_key": "4_km_h",
+    "label": "4 km/h",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "4Or8Cylinder",
+    "canonical_key": "4_or8_cylinder",
+    "label": "4 or 8 cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "4SpeedAutomatic",
+    "canonical_key": "4_speed_automatic",
+    "label": "4-speed automatic",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "55Ah",
+    "canonical_key": "55_ah",
+    "label": "55 Ah",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "5Seconds",
+    "canonical_key": "5_seconds",
+    "label": "5 seconds",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "5SpeedAutomatic",
+    "canonical_key": "5_speed_automatic",
+    "label": "5-speed automatic",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "60AhAgm",
+    "canonical_key": "60_ah_agm",
+    "label": "60 Ah (AGM)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "6Cylinder",
+    "canonical_key": "6_cylinder",
+    "label": "6 cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "6Cylinder1",
+    "canonical_key": "6_cylinder1",
+    "label": "6-cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "6SpeedSteptronic",
+    "canonical_key": "6_speed_steptronic",
+    "label": "6-speed steptronic",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "70Ah",
+    "canonical_key": "70_ah",
+    "label": "70 Ah",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "70AhAgm",
+    "canonical_key": "70_ah_agm",
+    "label": "70 Ah (AGM)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "80Ah",
+    "canonical_key": "80_ah",
+    "label": "80 Ah",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "80AhAgm",
+    "canonical_key": "80_ah_agm",
+    "label": "80 Ah (AGM)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "8Cylinder",
+    "canonical_key": "8_cylinder",
+    "label": "8-cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "8KmH",
+    "canonical_key": "8_km_h",
+    "label": "8 km/h",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "90Ah",
+    "canonical_key": "90_ah",
+    "label": "90 Ah",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "90AhAgm",
+    "canonical_key": "90_ah_agm",
+    "label": "90 Ah (AGM)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "abElektronikSensor",
+    "canonical_key": "ab_elektronik_sensor",
+    "label": "AB Elektronik sensor",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "abElektronikSensorE53X5",
+    "canonical_key": "ab_elektronik_sensor_e53_x5",
+    "label": "AB Elektronik sensor E53 (X5)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "above",
+    "canonical_key": "above",
+    "label": "Above",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "absent",
+    "canonical_key": "absent",
+    "label": "Absent",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "automatic",
+    "canonical_key": "automatic",
+    "label": "Automatic",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "bar",
+    "canonical_key": "bar",
+    "label": "Bar",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "bmw",
+    "canonical_key": "bmw",
+    "label": "BMW",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "bmwM5",
+    "canonical_key": "bmw_m5",
+    "label": "BMW M5",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "bmwMMotorsport",
+    "canonical_key": "bmw_mmotorsport",
+    "label": "BMW M (Motorsport)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "bmwMSequential",
+    "canonical_key": "bmw_msequential",
+    "label": "BMW M sequential",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "cabrioS",
+    "canonical_key": "cabrio_s",
+    "label": "cabrio_s",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "calibration",
+    "canonical_key": "calibration",
+    "label": "Calibration",
+    "domain": "configuration_state",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "canBus",
+    "canonical_key": "can_bus",
+    "label": "CAN-bus",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "canada",
+    "canonical_key": "canada",
+    "label": "Canada",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "celsius",
+    "canonical_key": "celsius",
+    "label": "Celsius",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "characteristicCurve01",
+    "canonical_key": "characteristic_curve01",
+    "label": "Characteristic curve 01",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "characteristicCurve01CharacteristicCurve04E53CharacteristicCurve05E53",
+    "canonical_key": "characteristic_curve01_characteristic_curve04_e53_characteristic_curve05_e53",
+    "label": "Characteristic curve 01 / Characteristic curve 04 (E53) / Characteristic curve 05 (E53)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "characteristicCurve01E53",
+    "canonical_key": "characteristic_curve01_e53",
+    "label": "Characteristic curve 01 E53",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "characteristicCurve01E531",
+    "canonical_key": "characteristic_curve01_e531",
+    "label": "Characteristic curve 01 (E53)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "characteristicCurve02",
+    "canonical_key": "characteristic_curve02",
+    "label": "Characteristic curve 02",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "characteristicCurve03",
+    "canonical_key": "characteristic_curve03",
+    "label": "Characteristic curve 03",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "characteristicCurve03CharacteristicCurve03E53",
+    "canonical_key": "characteristic_curve03_characteristic_curve03_e53",
+    "label": "Characteristic curve 03 / Characteristic curve 03 E53",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "characteristicCurve03CharacteristicCurve03E531",
+    "canonical_key": "characteristic_curve03_characteristic_curve03_e531",
+    "label": "Characteristic curve 03 / Characteristic curve 03 (E53)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "characteristicCurve04",
+    "canonical_key": "characteristic_curve04",
+    "label": "Characteristic curve 04",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "characteristicCurve04E53",
+    "canonical_key": "characteristic_curve04_e53",
+    "label": "Characteristic curve 04 E53",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "characteristicCurve05",
+    "canonical_key": "characteristic_curve05",
+    "label": "Characteristic curve 05",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "characteristicCurve05E53",
+    "canonical_key": "characteristic_curve05_e53",
+    "label": "Characteristic curve 05 E53",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "characteristicCurve06",
+    "canonical_key": "characteristic_curve06",
+    "label": "Characteristic curve 06",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "codingCompleted",
+    "canonical_key": "coding_completed",
+    "label": "Coding completed",
+    "domain": "configuration_state",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "compactS",
+    "canonical_key": "compact_s",
+    "label": "compact_s",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "continuousTone",
+    "canonical_key": "continuous_tone",
+    "label": "Continuous tone",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "conventional",
+    "canonical_key": "conventional",
+    "label": "Conventional",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "convertible",
+    "canonical_key": "convertible",
+    "label": "Convertible",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "coupe",
+    "canonical_key": "coupe",
+    "label": "Coupe",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "coupeS",
+    "canonical_key": "coupe_s",
+    "label": "coupe_s",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "date",
+    "canonical_key": "date",
+    "label": "Date",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "daysCounter",
+    "canonical_key": "days_counter",
+    "label": "Days counter",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "degreesCelsiusC",
+    "canonical_key": "degrees_celsius_c",
+    "label": "Degrees Celsius (�C)",
+    "domain": "configuration_state",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "degreesCelsiusC1",
+    "canonical_key": "degrees_celsius_c1",
+    "label": "Degrees Celsius ('C)",
+    "domain": "configuration_state",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "degreesFahrenheitF",
+    "canonical_key": "degrees_fahrenheit_f",
+    "label": "Degrees Fahrenheit (�F)",
+    "domain": "configuration_state",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "degreesFahrenheitF1",
+    "canonical_key": "degrees_fahrenheit_f1",
+    "label": "Degrees Fahrenheit ('F)",
+    "domain": "configuration_state",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "diesel",
+    "canonical_key": "diesel",
+    "label": "Diesel",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "dieselDirectInjectionDieselIndirectInjection",
+    "canonical_key": "diesel_direct_injection_diesel_indirect_injection",
+    "label": "Diesel direct injection / Diesel indirect injection",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "dieselIndirectInjection",
+    "canonical_key": "diesel_indirect_injection",
+    "label": "Diesel indirect injection",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "disabled",
+    "canonical_key": "disabled",
+    "label": "Disabled",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "display",
+    "canonical_key": "display",
+    "label": "Display",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "distance",
+    "canonical_key": "distance",
+    "label": "Distance",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "doubleImpulse",
+    "canonical_key": "double_impulse",
+    "label": "Double impulse",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e363Series",
+    "canonical_key": "e363_series",
+    "label": "E36 (3 Series)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e387Series",
+    "canonical_key": "e387_series",
+    "label": "E38 (7 Series)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e395Series",
+    "canonical_key": "e395_series",
+    "label": "E39 (5 Series)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e395SeriesCharacteristicCurve1",
+    "canonical_key": "e395_series_characteristic_curve1",
+    "label": "E39 (5 Series) characteristic curve 1",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e395SeriesCharacteristicCurve2",
+    "canonical_key": "e395_series_characteristic_curve2",
+    "label": "E39 (5 Series) characteristic curve 2",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e811Series3DoorHatchback",
+    "canonical_key": "e811_series3_door_hatchback",
+    "label": "E81 (1 Series 3-door hatchback)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e811Series3DoorHatchback4Cylinder",
+    "canonical_key": "e811_series3_door_hatchback4_cylinder",
+    "label": "E81 (1 Series 3-door hatchback) 4-cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e811Series3DoorHatchback6Cylinder",
+    "canonical_key": "e811_series3_door_hatchback6_cylinder",
+    "label": "E81 (1 Series 3-door hatchback) 6-cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e821SeriesCoupe",
+    "canonical_key": "e821_series_coupe",
+    "label": "E82 (1 Series coupe)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e82Bev",
+    "canonical_key": "e82_bev",
+    "label": "e82_bev",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e84X1",
+    "canonical_key": "e84_x1",
+    "label": "E84 (X1)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e85Z4Roadster",
+    "canonical_key": "e85_z4_roadster",
+    "label": "E85 (Z4 roadster)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e871Series5DoorHatchback",
+    "canonical_key": "e871_series5_door_hatchback",
+    "label": "E87 (1 Series 5-door hatchback)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e871Series5DoorHatchback4Cylinder",
+    "canonical_key": "e871_series5_door_hatchback4_cylinder",
+    "label": "E87 (1 Series 5-door hatchback) 4-cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e871Series5DoorHatchback6Cylinder",
+    "canonical_key": "e871_series5_door_hatchback6_cylinder",
+    "label": "E87 (1 Series 5-door hatchback) 6-cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e881SeriesConvertible",
+    "canonical_key": "e881_series_convertible",
+    "label": "E88 (1 Series convertible)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e881SeriesConvertible4Cylinder",
+    "canonical_key": "e881_series_convertible4_cylinder",
+    "label": "E88 (1 Series convertible) 4-cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e881SeriesConvertible6Cylinder",
+    "canonical_key": "e881_series_convertible6_cylinder",
+    "label": "E88 (1 Series convertible) 6-cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e89Z4Roadster",
+    "canonical_key": "e89_z4_roadster",
+    "label": "E89 (Z4 roadster)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e903Series",
+    "canonical_key": "e903_series",
+    "label": "E90 (3 Series)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e903Series4Cylinder",
+    "canonical_key": "e903_series4_cylinder",
+    "label": "E90 (3 Series) 4-cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e903Series4CylinderSport",
+    "canonical_key": "e903_series4_cylinder_sport",
+    "label": "E90 (3 Series) 4-cylinder sport",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e903Series6Cylinder",
+    "canonical_key": "e903_series6_cylinder",
+    "label": "E90 (3 Series) 6-cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e903Series6CylinderSport",
+    "canonical_key": "e903_series6_cylinder_sport",
+    "label": "E90 (3 Series) 6-cylinder sport",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e913SeriesTouring",
+    "canonical_key": "e913_series_touring",
+    "label": "E91 (3 Series touring)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e913SeriesTouring4Cylinder",
+    "canonical_key": "e913_series_touring4_cylinder",
+    "label": "E91 (3 Series touring) 4-cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e913SeriesTouring6Cylinder",
+    "canonical_key": "e913_series_touring6_cylinder",
+    "label": "E91 (3 Series touring) 6-cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e923SeriesCoupe",
+    "canonical_key": "e923_series_coupe",
+    "label": "E92 (3 Series coupe)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e923SeriesCoupe4Cylinder",
+    "canonical_key": "e923_series_coupe4_cylinder",
+    "label": "E92 (3 Series coupe) 4-cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e923SeriesCoupe6Cylinder",
+    "canonical_key": "e923_series_coupe6_cylinder",
+    "label": "E92 (3 Series coupe) 6-cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e933SeriesConvertible",
+    "canonical_key": "e933_series_convertible",
+    "label": "E93 (3 Series convertible)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e933SeriesConvertible4Cylinder",
+    "canonical_key": "e933_series_convertible4_cylinder",
+    "label": "E93 (3 Series convertible) 4-cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "e933SeriesConvertible6Cylinder",
+    "canonical_key": "e933_series_convertible6_cylinder",
+    "label": "E93 (3 Series convertible) 6-cylinder",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "eepromConfiguration",
+    "canonical_key": "eeprom_configuration",
+    "label": "EEPROM (Configuration)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "enabled",
+    "canonical_key": "enabled",
+    "label": "Enabled",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "english",
+    "canonical_key": "english",
+    "label": "English",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "europe",
+    "canonical_key": "europe",
+    "label": "Europe",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "fahrenheit",
+    "canonical_key": "fahrenheit",
+    "label": "Fahrenheit",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "french",
+    "canonical_key": "french",
+    "label": "French",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "gallonUnitedKingdom",
+    "canonical_key": "gallon_united_kingdom",
+    "label": "Gallon (United Kingdom)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "gallonUsa",
+    "canonical_key": "gallon_usa",
+    "label": "Gallon (USA)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "gas",
+    "canonical_key": "gas",
+    "label": "Gas",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "gasoline",
+    "canonical_key": "gasoline",
+    "label": "Gasoline",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "gasolineDirectInjectionGasolineIndirectInjection",
+    "canonical_key": "gasoline_direct_injection_gasoline_indirect_injection",
+    "label": "Gasoline direct injection / Gasoline indirect injection",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "gasolineIndirectInjection",
+    "canonical_key": "gasoline_indirect_injection",
+    "label": "Gasoline indirect injection",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "german",
+    "canonical_key": "german",
+    "label": "German",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "helagSensor",
+    "canonical_key": "helag_sensor",
+    "label": "Helag  sensor",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "helagSensor1",
+    "canonical_key": "helag_sensor1",
+    "label": "Helag sensor",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "hide",
+    "canonical_key": "hide",
+    "label": "Hide",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "hourlyBeepSignalFromInstrumentCluster",
+    "canonical_key": "hourly_beep_signal_from_instrument_cluster",
+    "label": "Hourly beep signal from instrument cluster",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "hourlyBeepSignalFromLightControlModuleLcmAndShortlyShowTimeInCheckControlDisplay",
+    "canonical_key": "hourly_beep_signal_from_light_control_module_lcm_and_shortly_show_time_in_check_control_display",
+    "label": "Hourly beep signal from light control module (LCM) and shortly show time in check control display",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "informationOverCanBus",
+    "canonical_key": "information_over_can_bus",
+    "label": "Information over CAN-bus",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "intermittentTone",
+    "canonical_key": "intermittent_tone",
+    "label": "Intermittent tone",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "italian",
+    "canonical_key": "italian",
+    "label": "Italian",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "japan",
+    "canonical_key": "japan",
+    "label": "Japan",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k21",
+    "canonical_key": "k21",
+    "label": "k21",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k25Adv",
+    "canonical_key": "k25_adv",
+    "label": "k25_adv",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k25R1200gs",
+    "canonical_key": "k25_r1200gs",
+    "label": "K25 (R1200GS)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k25Supermoto",
+    "canonical_key": "k25_supermoto",
+    "label": "k25_supermoto",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k26R900rtR1200rt",
+    "canonical_key": "k26_r900rt_r1200rt",
+    "label": "K26 (R900RT / R1200RT)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k27AbsAbschaltbar",
+    "canonical_key": "k27_abs_abschaltbar",
+    "label": "k27_abs_abschaltbar",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k27AbsAsc",
+    "canonical_key": "k27_abs_asc",
+    "label": "k27_abs_asc",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k27R1200r",
+    "canonical_key": "k27_r1200r",
+    "label": "K27 (R1200R)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k28R1200st",
+    "canonical_key": "k28_r1200st",
+    "label": "K28 (R1200ST)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k29Hp",
+    "canonical_key": "k29_hp",
+    "label": "k29_hp",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k29R1200sHp2Sport",
+    "canonical_key": "k29_r1200s_hp2_sport",
+    "label": "K29 (R1200S / HP2 Sport)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k40K1200sK1300s",
+    "canonical_key": "k40_k1200s_k1300s",
+    "label": "K40 (K1200S / K1300S)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k43K1200rK1300r",
+    "canonical_key": "k43_k1200r_k1300r",
+    "label": "K43 (K1200R / K1300R)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k44K1200gtK1300gt",
+    "canonical_key": "k44_k1200gt_k1300gt",
+    "label": "K44 (K1200GT / K1300GT)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k71AbsAbschaltbar",
+    "canonical_key": "k71_abs_abschaltbar",
+    "label": "k71_abs_abschaltbar",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k71F800sF800st",
+    "canonical_key": "k71_f800s_f800st",
+    "label": "K71 (F800S / F800ST)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k72650cc",
+    "canonical_key": "k72650cc",
+    "label": "k72_650cc",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k72800cc",
+    "canonical_key": "k72800cc",
+    "label": "k72_800cc",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k72StreetMoto",
+    "canonical_key": "k72_street_moto",
+    "label": "k72_street_moto",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k73AbsAbschaltbar",
+    "canonical_key": "k73_abs_abschaltbar",
+    "label": "k73_abs_abschaltbar",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "k73F800r",
+    "canonical_key": "k73_f800r",
+    "label": "K73 (F800R)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "kilometers",
+    "canonical_key": "kilometers",
+    "label": "Kilometers",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "kilometersPerLiter",
+    "canonical_key": "kilometers_per_liter",
+    "label": "Kilometers per liter",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "kilometersPerLiterMilesPerGallonUnitedKingdomMilesPerGallonUsa",
+    "canonical_key": "kilometers_per_liter_miles_per_gallon_united_kingdom_miles_per_gallon_usa",
+    "label": "Kilometers per liter / Miles per gallon (United Kingdom) / Miles per gallon (USA)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "kilopascal",
+    "canonical_key": "kilopascal",
+    "label": "Kilopascal",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "km",
+    "canonical_key": "km",
+    "label": "km",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "kmH",
+    "canonical_key": "km_h",
+    "label": "km/h",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "lKm",
+    "canonical_key": "l_km",
+    "label": "l/km",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "large",
+    "canonical_key": "large",
+    "label": "Large",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "leftHandDrive",
+    "canonical_key": "left_hand_drive",
+    "label": "Left-hand drive",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "limousineS",
+    "canonical_key": "limousine_s",
+    "label": "limousine_s",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "liters",
+    "canonical_key": "liters",
+    "label": "Liters",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "litersPer100Kilometers",
+    "canonical_key": "liters_per100_kilometers",
+    "label": "Liters per 100 kilometers",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "long",
+    "canonical_key": "long",
+    "label": "Long",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m43b1616LiterL4M43b1918LiterL4",
+    "canonical_key": "m43b1616_liter_l4_m43b1918_liter_l4",
+    "label": "M43B16 (1.6-liter L4) / M43B19 (1.8-liter L4)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m47d2020LL4Diesel",
+    "canonical_key": "m47d2020_ll4_diesel",
+    "label": "M47D20 (2.0 l L4 diesel)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m47d2020LiterL4DieselAutomaticE395SeriesSedanFromModelYear1999M57d3030LiterL6DieselManual",
+    "canonical_key": "m47d2020_liter_l4_diesel_automatic_e395_series_sedan_from_model_year1999_m57d3030_liter_l6_diesel_manual",
+    "label": "M47D20 (2.0-liter L4 diesel) automatic E39 (5 Series) sedan from model year 1999 / M57D30 (3.0-liter L6 diesel) manual",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m47d2020LiterL4DieselAutomaticE395SeriesSedanWithSa984",
+    "canonical_key": "m47d2020_liter_l4_diesel_automatic_e395_series_sedan_with_sa984",
+    "label": "M47D20 (2.0-liter L4 diesel) automatic E39 (5 Series) sedan with SA984",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m47d2020LiterL4DieselAutomaticE395SeriesSedanWithSa988",
+    "canonical_key": "m47d2020_liter_l4_diesel_automatic_e395_series_sedan_with_sa988",
+    "label": "M47D20 (2.0-liter L4 diesel) automatic E39 (5 Series) sedan with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m47d2020LiterL4DieselAutomaticE395SeriesTouringFromModelYear1999M47d2020LiterL4DieselManualE395SeriesTouringFromModelYear1999",
+    "canonical_key": "m47d2020_liter_l4_diesel_automatic_e395_series_touring_from_model_year1999_m47d2020_liter_l4_diesel_manual_e395_series_touring_from_model_year1999",
+    "label": "M47D20 (2.0-liter L4 diesel) automatic E39 (5 Series) touring from model year 1999 / M47D20 (2.0-liter L4 diesel) manual E39 (5 Series) touring from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m47d2020LiterL4DieselAutomaticE395SeriesTouringWithSa984M47d2020LiterL4DieselManualE395SeriesTouringWithSa984",
+    "canonical_key": "m47d2020_liter_l4_diesel_automatic_e395_series_touring_with_sa984_m47d2020_liter_l4_diesel_manual_e395_series_touring_with_sa984",
+    "label": "M47D20 (2.0-liter L4 diesel) automatic E39 (5 Series) touring with SA984 / M47D20 (2.0-liter L4 diesel) manual E39 (5 Series) touring with SA984",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m47d2020LiterL4DieselAutomaticE395SeriesTouringWithSa988M47d2020LiterL4DieselManualE395SeriesTouringWithSa988",
+    "canonical_key": "m47d2020_liter_l4_diesel_automatic_e395_series_touring_with_sa988_m47d2020_liter_l4_diesel_manual_e395_series_touring_with_sa988",
+    "label": "M47D20 (2.0-liter L4 diesel) automatic E39 (5 Series) touring with SA988 / M47D20 (2.0-liter L4 diesel) manual E39 (5 Series) touring with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m47d2020LiterL4DieselM57d3030LiterL6Diesel",
+    "canonical_key": "m47d2020_liter_l4_diesel_m57d3030_liter_l6_diesel",
+    "label": "M47D20 (2.0-liter L4 diesel) / M57D30 (3.0-liter L6 diesel)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m47d2020LiterL4DieselManualE395SeriesSedanFromModelYear1999",
+    "canonical_key": "m47d2020_liter_l4_diesel_manual_e395_series_sedan_from_model_year1999",
+    "label": "M47D20 (2.0-liter L4 diesel) manual E39 (5 Series) sedan from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m47d2020LiterL4DieselManualE395SeriesSedanWithSa984",
+    "canonical_key": "m47d2020_liter_l4_diesel_manual_e395_series_sedan_with_sa984",
+    "label": "M47D20 (2.0-liter L4 diesel) manual E39 (5 Series) sedan with SA984",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m47d2020LiterL4DieselManualE395SeriesSedanWithSa988",
+    "canonical_key": "m47d2020_liter_l4_diesel_manual_e395_series_sedan_with_sa988",
+    "label": "M47D20 (2.0-liter L4 diesel) manual E39 (5 Series) sedan with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m51d2525LiterL6Diesel",
+    "canonical_key": "m51d2525_liter_l6_diesel",
+    "label": "M51D25 (2.5-liter L6 diesel)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m51d2525LiterL6DieselAutomaticE387Series",
+    "canonical_key": "m51d2525_liter_l6_diesel_automatic_e387_series",
+    "label": "M51D25 (2.5-liter L6 diesel) automatic E38 (7 Series",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m51d2525LiterL6DieselAutomaticE387SeriesIndia",
+    "canonical_key": "m51d2525_liter_l6_diesel_automatic_e387_series_india",
+    "label": "M51D25 (2.5-liter L6 diesel) automatic E38 7 Series) India",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m51d2525LiterL6DieselAutomaticE395Series",
+    "canonical_key": "m51d2525_liter_l6_diesel_automatic_e395_series",
+    "label": "M51D25 (2.5-liter L6 diesel) automatic E39 (5 Series)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m51d2525LiterL6DieselAutomaticE395SeriesIndiaM57d3030LiterL6DieselE387SeriesWithSa988M57d3030LiterL6DieselManualE53X5WithSa988",
+    "canonical_key": "m51d2525_liter_l6_diesel_automatic_e395_series_india_m57d3030_liter_l6_diesel_e387_series_with_sa988_m57d3030_liter_l6_diesel_manual_e53_x5_with_sa988",
+    "label": "M51D25 (2.5-liter L6 diesel) automatic E39 (5 Series) India / M57D30 (3.0-liter L6 diesel) E38 (7 Series) with SA988 / M57D30 (3.0-liter L6 diesel) manual E53 (X5) with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m51d2525LiterL6DieselManualE387Series",
+    "canonical_key": "m51d2525_liter_l6_diesel_manual_e387_series",
+    "label": "M51D25 (2.5-liter L6 diesel) manual E38 (7 Series)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m51d2525LiterL6DieselManualE387SeriesIndia",
+    "canonical_key": "m51d2525_liter_l6_diesel_manual_e387_series_india",
+    "label": "M51D25 (2.5-liter L6 diesel) manual E38 (7 Series) India",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m51d2525LiterL6DieselManualE395Series",
+    "canonical_key": "m51d2525_liter_l6_diesel_manual_e395_series",
+    "label": "M51D25 (2.5-liter L6 diesel) manual E39 (5 Series)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m51d2525LiterL6DieselManualE395SeriesIndia",
+    "canonical_key": "m51d2525_liter_l6_diesel_manual_e395_series_india",
+    "label": "M51D25 (2.5-liter L6 diesel) manual E39 (5 Series India",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m52b2020LiterL6AutomaticE395SeriesSedanFromModelYear1999M54b2222LiterL6AutomaticE395SeriesSedanM54b3030LiterL6ManualE395SeriesTouring",
+    "canonical_key": "m52b2020_liter_l6_automatic_e395_series_sedan_from_model_year1999_m54b2222_liter_l6_automatic_e395_series_sedan_m54b3030_liter_l6_manual_e395_series_touring",
+    "label": "M52B20 (2.0-liter L6) automatic E39 (5 Series) sedan from model year 1999 / M54B22 (2.2-liter L6) automatic E39 (5 Series) sedan / M54B30 (3.0-liter L6) manual E39 (5 Series) touring",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m52b2020LiterL6AutomaticE395SeriesTouringFromModelYear1999M52b2828LiterL6AutomaticE395SeriesSedanFromModelYear1999M54b2525LiterL6AutomaticE395SeriesTouring",
+    "canonical_key": "m52b2020_liter_l6_automatic_e395_series_touring_from_model_year1999_m52b2828_liter_l6_automatic_e395_series_sedan_from_model_year1999_m54b2525_liter_l6_automatic_e395_series_touring",
+    "label": "M52B20 (2.0-liter L6) automatic E39 (5 Series) touring from model year 1999 / M52B28 (2.8-liter L6) automatic E39 (5 Series) sedan from model year 1999 / M54B25 (2.5-liter L6) automatic E39 (5 Series) touring",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m52b2020LiterL6M52b2525LiterL6",
+    "canonical_key": "m52b2020_liter_l6_m52b2525_liter_l6",
+    "label": "M52B20 (2.0-liter L6) / M52B25 (2.5-liter L6)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m52b2020LiterL6M52b2525LiterL6M52b2828LiterL6E395Series",
+    "canonical_key": "m52b2020_liter_l6_m52b2525_liter_l6_m52b2828_liter_l6_e395_series",
+    "label": "M52B20 (2.0-liter L6) / M52B25 (2.5-liter L6) / M52B28 (2.8-liter L6) E39 (5 Series)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m52b2020LiterL6M52b2525LiterL6M54b2222LiterL6M54b2525LiterL6M54b3030LiterL6",
+    "canonical_key": "m52b2020_liter_l6_m52b2525_liter_l6_m54b2222_liter_l6_m54b2525_liter_l6_m54b3030_liter_l6",
+    "label": "M52B20 (2.0-liter L6) / M52B25 (2.5-liter L6) / M54B22 (2.2-liter L6) / M54B25 (2.5-liter L6) / M54B30 (3.0-liter L6)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m52b2020LiterL6ManualE395SeriesSedanFromModelYear1999M54b2222LiterL6ManualE395SeriesSedan",
+    "canonical_key": "m52b2020_liter_l6_manual_e395_series_sedan_from_model_year1999_m54b2222_liter_l6_manual_e395_series_sedan",
+    "label": "M52B20 (2.0-liter L6) manual E39 (5 Series) sedan from model year 1999 / M54B22 (2.2-liter L6) manual E39 (5 Series) sedan",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m52b2020LiterL6ManualE395SeriesTouringFromModelYear1999",
+    "canonical_key": "m52b2020_liter_l6_manual_e395_series_touring_from_model_year1999",
+    "label": "M52B20 (2.0-liter L6) manual E39 (5 Series) touring from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m52b2525LiterL6AutomaticE395SeriesSedanFromModelYear1999M54b2525LiterL6AutomaticE395SeriesSedan",
+    "canonical_key": "m52b2525_liter_l6_automatic_e395_series_sedan_from_model_year1999_m54b2525_liter_l6_automatic_e395_series_sedan",
+    "label": "M52B25 (2.5-liter L6) automatic E39 (5 Series) sedan from model year 1999 / M54B25 (2.5-liter L6) automatic E39 (5 Series) sedan",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m52b2525LiterL6AutomaticE395SeriesTouringFromModelYear1999M52b2828LiterL6AutomaticE395SeriesTouringFromModelYear1999M54b3030LiterL6AutomaticE395SeriesSedan",
+    "canonical_key": "m52b2525_liter_l6_automatic_e395_series_touring_from_model_year1999_m52b2828_liter_l6_automatic_e395_series_touring_from_model_year1999_m54b3030_liter_l6_automatic_e395_series_sedan",
+    "label": "M52B25 (2.5-liter L6) automatic E39 (5 Series) touring from model year 1999 / M52B28 (2.8-liter L6) automatic E39 (5 Series) touring from model year 1999 / M54B30 (3.0-liter L6) automatic E39 (5 Series) sedan",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m52b2525LiterL6ManualE395SeriesSedanFromModelYear1999M54b2525LiterL6ManualE395SeriesSedan",
+    "canonical_key": "m52b2525_liter_l6_manual_e395_series_sedan_from_model_year1999_m54b2525_liter_l6_manual_e395_series_sedan",
+    "label": "M52B25 (2.5-liter L6) manual E39 (5 Series) sedan from model year 1999 / M54B25 (2.5-liter L6) manual E39 (5 Series) sedan",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m52b2525LiterL6ManualE395SeriesTouringFromModelYear1999M52b2828LiterL6ManualE395SeriesTouringFromModelYear1999M54b2525LiterL6ManualE395SeriesTouring",
+    "canonical_key": "m52b2525_liter_l6_manual_e395_series_touring_from_model_year1999_m52b2828_liter_l6_manual_e395_series_touring_from_model_year1999_m54b2525_liter_l6_manual_e395_series_touring",
+    "label": "M52B25 (2.5-liter L6) manual E39 (5 Series) touring from model year 1999 / M52B28 (2.8-liter L6) manual E39 (5 Series) touring from model year 1999 / M54B25 (2.5-liter L6) manual E39 (5 Series) touring",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m52b2828LiterL6AutomaticE387SeriesFromModelYear1999",
+    "canonical_key": "m52b2828_liter_l6_automatic_e387_series_from_model_year1999",
+    "label": "M52B28 (2.8-liter L6) automatic E38 (7 Series) from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m52b2828LiterL6E387Series",
+    "canonical_key": "m52b2828_liter_l6_e387_series",
+    "label": "M52B28 (2.8-liter L6) E38 (7 Series)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m52b2828LiterL6M60b3030LiterV8M60b4040LiterV8M62b3535LiterV8M62b4444LiterV8",
+    "canonical_key": "m52b2828_liter_l6_m60b3030_liter_v8_m60b4040_liter_v8_m62b3535_liter_v8_m62b4444_liter_v8",
+    "label": "M52B28 (2.8-liter L6) / M60B30 (3.0-liter V8) / M60B40 (4.0-liter V8) / M62B35 (3.5-liter V8) / M62B44 (4.4-liter V8)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m52b2828LiterL6ManualE387SeriesFromModelYear1999",
+    "canonical_key": "m52b2828_liter_l6_manual_e387_series_from_model_year1999",
+    "label": "M52B28 (2.8-liter L6) manual E38 (7 Series) from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m52b2828LiterL6ManualE395SeriesSedanFromModelYear1999M54b2222LiterL6ManualE395SeriesTouringM54b3030LiterL6ManualE395SeriesSedan",
+    "canonical_key": "m52b2828_liter_l6_manual_e395_series_sedan_from_model_year1999_m54b2222_liter_l6_manual_e395_series_touring_m54b3030_liter_l6_manual_e395_series_sedan",
+    "label": "M52B28 (2.8-liter L6) manual E39 (5 Series) sedan from model year 1999 / M54B22 (2.2-liter L6) manual E39 (5 Series) touring / M54B30 (3.0-liter L6) manual E39 (5 Series) sedan",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m54b2222LiterL6AutomaticE395SeriesTouring",
+    "canonical_key": "m54b2222_liter_l6_automatic_e395_series_touring",
+    "label": "M54B22 (2.2-liter L6) automatic E39 5 Series touring",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m54b3030LiterL6AutomaticE395SeriesTouring",
+    "canonical_key": "m54b3030_liter_l6_automatic_e395_series_touring",
+    "label": "M54B30 (3.0-liter L6) automatic E39 (5 Series) touring",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m54b3030LiterL6AutomaticE53X5S62b5050LiterV8FromModelYear1999",
+    "canonical_key": "m54b3030_liter_l6_automatic_e53_x5_s62b5050_liter_v8_from_model_year1999",
+    "label": "M54B30 (3.0-liter L6) automatic E53 (X5) / S62B50 (5.0-liter V8) from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m54b3030LiterL6AutomaticE53X5WithSa8st",
+    "canonical_key": "m54b3030_liter_l6_automatic_e53_x5_with_sa8st",
+    "label": "M54B30 (3.0-liter L6) automatic E53 (X5) with SA8ST",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m54b3030LiterL6AutomaticE53X5WithSa988",
+    "canonical_key": "m54b3030_liter_l6_automatic_e53_x5_with_sa988",
+    "label": "M54B30 (3.0-liter L6) automatic E53 (X5) with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m54b3030LiterL6ManualE53X5M5730dMueE53",
+    "canonical_key": "m54b3030_liter_l6_manual_e53_x5_m5730d_mue_e53",
+    "label": "M54B30 (3.0-liter L6) manual E53 (X5) / m57_30d_mue_e53",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m54b3030LiterL6ManualE53X5WithSa8st",
+    "canonical_key": "m54b3030_liter_l6_manual_e53_x5_with_sa8st",
+    "label": "M54B30 (3.0-liter L6) manual E53 (X5) with SA8ST",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m54b3030LiterL6ManualE53X5WithSa988",
+    "canonical_key": "m54b3030_liter_l6_manual_e53_x5_with_sa988",
+    "label": "M54B30 (3.0-liter L6) manual E53 (X5) with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m5730dMueE53984988",
+    "canonical_key": "m5730d_mue_e53984988",
+    "label": "m57_30d_mue_e53_984_988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m5730daMueE53",
+    "canonical_key": "m5730da_mue_e53",
+    "label": "m57_30da_mue_e53",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m5730daMueE53984988",
+    "canonical_key": "m5730da_mue_e53984988",
+    "label": "m57_30da_mue_e53_984_988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d2525LiterL6DieselAutomaticE395SeriesSedanFromModelYear1999",
+    "canonical_key": "m57d2525_liter_l6_diesel_automatic_e395_series_sedan_from_model_year1999",
+    "label": "M57D25 (2.5-liter L6 diesel) automatic E39 (5 Series) sedan from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d2525LiterL6DieselAutomaticE395SeriesSedanWithSa984",
+    "canonical_key": "m57d2525_liter_l6_diesel_automatic_e395_series_sedan_with_sa984",
+    "label": "M57D25 (2.5-liter L6 diesel) automatic E39 (5 Series) sedan with SA984",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d2525LiterL6DieselAutomaticE395SeriesSedanWithSa988",
+    "canonical_key": "m57d2525_liter_l6_diesel_automatic_e395_series_sedan_with_sa988",
+    "label": "M57D25 (2.5-liter L6 diesel) automatic E39 (5 Series) sedan with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d2525LiterL6DieselAutomaticE395SeriesTouringFromModelYear1999",
+    "canonical_key": "m57d2525_liter_l6_diesel_automatic_e395_series_touring_from_model_year1999",
+    "label": "M57D25 (2.5-liter L6 diesel) automatic E39 (5 Series) touring from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d2525LiterL6DieselAutomaticE395SeriesTouringWithSa984",
+    "canonical_key": "m57d2525_liter_l6_diesel_automatic_e395_series_touring_with_sa984",
+    "label": "M57D25 (2.5-liter L6 diesel) automatic E39 (5 Series) touring with SA984",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d2525LiterL6DieselAutomaticE395SeriesTouringWithSa988",
+    "canonical_key": "m57d2525_liter_l6_diesel_automatic_e395_series_touring_with_sa988",
+    "label": "M57D25 (2.5-liter L6 diesel) automatic E39 (5 Series) touring with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d2525LiterL6DieselManualE395SeriesSedanFromModelYear1999",
+    "canonical_key": "m57d2525_liter_l6_diesel_manual_e395_series_sedan_from_model_year1999",
+    "label": "M57D25 (2.5-liter L6 diesel) manual E39 (5 Series) sedan from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d2525LiterL6DieselManualE395SeriesSedanWithSa984",
+    "canonical_key": "m57d2525_liter_l6_diesel_manual_e395_series_sedan_with_sa984",
+    "label": "M57D25 (2.5-liter L6 diesel) manual E39 (5 Series) sedan with SA984",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d2525LiterL6DieselManualE395SeriesSedanWithSa988",
+    "canonical_key": "m57d2525_liter_l6_diesel_manual_e395_series_sedan_with_sa988",
+    "label": "M57D25 (2.5-liter L6 diesel) manual E39 (5 Series) sedan with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d2525LiterL6DieselManualE395SeriesTouringFromModelYear1999",
+    "canonical_key": "m57d2525_liter_l6_diesel_manual_e395_series_touring_from_model_year1999",
+    "label": "M57D25 (2.5-liter L6 diesel) manual E39 (5 Series) touring from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d2525LiterL6DieselManualE395SeriesTouringWithSa984",
+    "canonical_key": "m57d2525_liter_l6_diesel_manual_e395_series_touring_with_sa984",
+    "label": "M57D25 (2.5-liter L6 diesel) manual E39 (5 Series) touring with SA984",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d2525LiterL6DieselManualE395SeriesTouringWithSa988",
+    "canonical_key": "m57d2525_liter_l6_diesel_manual_e395_series_touring_with_sa988",
+    "label": "M57D25 (2.5-liter L6 diesel) manual E39 (5 Series) touring with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselAutomatic",
+    "canonical_key": "m57d3030_liter_l6_diesel_automatic",
+    "label": "M57D30 (3.0-liter L6 diesel) automatic",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselAutomaticE395SeriesSedanFromModelYear1999",
+    "canonical_key": "m57d3030_liter_l6_diesel_automatic_e395_series_sedan_from_model_year1999",
+    "label": "M57D30 (3.0-liter L6 diesel) automatic E39 (5 Series) sedan from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselAutomaticE395SeriesSedanWithSa984",
+    "canonical_key": "m57d3030_liter_l6_diesel_automatic_e395_series_sedan_with_sa984",
+    "label": "M57D30 (3.0-liter L6 diesel) automatic E39 (5 Series) sedan with SA984",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselAutomaticE395SeriesSedanWithSa988",
+    "canonical_key": "m57d3030_liter_l6_diesel_automatic_e395_series_sedan_with_sa988",
+    "label": "M57D30 (3.0-liter L6 diesel) automatic E39 (5 Series) sedan with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselAutomaticE395SeriesTouringFromModelYear1999",
+    "canonical_key": "m57d3030_liter_l6_diesel_automatic_e395_series_touring_from_model_year1999",
+    "label": "M57D30 (3.0-liter L6 diesel) automatic E39 (5 Series) touring from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselAutomaticE395SeriesTouringWithSa984",
+    "canonical_key": "m57d3030_liter_l6_diesel_automatic_e395_series_touring_with_sa984",
+    "label": "M57D30 (3.0-liter L6 diesel) automatic E39 (5 Series) touring with SA984",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselAutomaticE395SeriesTouringWithSa988",
+    "canonical_key": "m57d3030_liter_l6_diesel_automatic_e395_series_touring_with_sa988",
+    "label": "M57D30 (3.0-liter L6 diesel) automatic E39 (5 Series) touring with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselAutomaticE53X5",
+    "canonical_key": "m57d3030_liter_l6_diesel_automatic_e53_x5",
+    "label": "M57D30 (3.0-liter L6 diesel) automatic E53 (X5)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselAutomaticE53X5WithSa984",
+    "canonical_key": "m57d3030_liter_l6_diesel_automatic_e53_x5_with_sa984",
+    "label": "M57D30 (3.0-liter L6 diesel) automatic E53 (X5) with SA984",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselAutomaticE53X5WithSa988",
+    "canonical_key": "m57d3030_liter_l6_diesel_automatic_e53_x5_with_sa988",
+    "label": "M57D30 (3.0-liter L6 diesel) automatic E53 (X5) with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselE387SeriesFromModelYear1999M57d3030LiterL6DieselManualE53X5",
+    "canonical_key": "m57d3030_liter_l6_diesel_e387_series_from_model_year1999_m57d3030_liter_l6_diesel_manual_e53_x5",
+    "label": "M57D30 (3.0-liter L6 diesel) E38 (7 Series) from model year 1999 / M57D30 (3.0-liter L6 diesel) manual E53 (X5)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselE387SeriesWithSa984M57d3030LiterL6DieselManualE53X5WithSa984",
+    "canonical_key": "m57d3030_liter_l6_diesel_e387_series_with_sa984_m57d3030_liter_l6_diesel_manual_e53_x5_with_sa984",
+    "label": "M57D30 (3.0-liter L6 diesel) E38 (7 Series) with SA984 / M57D30 (3.0-liter L6 diesel) manual E53 (X5) with SA984",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselManualE395SeriesSedanFromModelYear1999",
+    "canonical_key": "m57d3030_liter_l6_diesel_manual_e395_series_sedan_from_model_year1999",
+    "label": "M57D30 (3.0-liter L6 diesel) manual E39 (5 Series) sedan from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselManualE395SeriesSedanWithSa984",
+    "canonical_key": "m57d3030_liter_l6_diesel_manual_e395_series_sedan_with_sa984",
+    "label": "M57D30 (3.0-liter L6 diesel) manual E39 (5 Series) sedan with SA984",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselManualE395SeriesSedanWithSa988",
+    "canonical_key": "m57d3030_liter_l6_diesel_manual_e395_series_sedan_with_sa988",
+    "label": "M57D30 (3.0-liter L6 diesel) manual E39 (5 Series) sedan with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselManualE395SeriesTouringFromModelYear1999",
+    "canonical_key": "m57d3030_liter_l6_diesel_manual_e395_series_touring_from_model_year1999",
+    "label": "M57D30 (3.0-liter L6 diesel) manual E39 (5 Series) touring from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselManualE395SeriesTouringWithSa984",
+    "canonical_key": "m57d3030_liter_l6_diesel_manual_e395_series_touring_with_sa984",
+    "label": "M57D30 (3.0-liter L6 diesel) manual E39 (5 Series) touring with SA984",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m57d3030LiterL6DieselManualE395SeriesTouringWithSa988",
+    "canonical_key": "m57d3030_liter_l6_diesel_manual_e395_series_touring_with_sa988",
+    "label": "M57D30 (3.0-liter L6 diesel) manual E39 (5 Series) touring with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m60b3030LiterV8",
+    "canonical_key": "m60b3030_liter_v8",
+    "label": "M60B30 (3.0-liter V8)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m60b4040LiterV8",
+    "canonical_key": "m60b4040_liter_v8",
+    "label": "M60B40 (4.0-liter V8)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m62b3535LiterV8E387Series",
+    "canonical_key": "m62b3535_liter_v8_e387_series",
+    "label": "M62B35 (3.5-liter V8) E38 (7 Series)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m62b3535LiterV8E387SeriesFromModelYear1999M62b4444LiterV8E395SeriesSedanFromModelYear1999",
+    "canonical_key": "m62b3535_liter_v8_e387_series_from_model_year1999_m62b4444_liter_v8_e395_series_sedan_from_model_year1999",
+    "label": "M62B35 (3.5-liter V8) E38 (7 Series) from model year 1999 / M62B44 (4.4-liter V8) E39 (5 Series) Sedan from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m62b3535LiterV8E395Series",
+    "canonical_key": "m62b3535_liter_v8_e395_series",
+    "label": "M62B35 (3.5-liter V8) E39 (5 Series)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m62b3535LiterV8E395SeriesFromModelYear1999",
+    "canonical_key": "m62b3535_liter_v8_e395_series_from_model_year1999",
+    "label": "M62B35 (3.5-liter V8) E39 (5 Series) from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m62b4444LiterV8E387Series",
+    "canonical_key": "m62b4444_liter_v8_e387_series",
+    "label": "M62B44 (4.4-liter V8) E38 (7 Series)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m62b4444LiterV8E387SeriesFromModelYear1999M62b4444LiterV8E395SeriesTouringFromModelYear1999",
+    "canonical_key": "m62b4444_liter_v8_e387_series_from_model_year1999_m62b4444_liter_v8_e395_series_touring_from_model_year1999",
+    "label": "M62B44 (4.4-liter V8) E38 (7 Series) from model year 1999 / M62B44 (4.4-liter V8) E39 (5 Series) Touring from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m62b4444LiterV8E395Series",
+    "canonical_key": "m62b4444_liter_v8_e395_series",
+    "label": "M62B44 (4.4-liter V8) E39 (5 Series)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m62b4444LiterV8E53X5",
+    "canonical_key": "m62b4444_liter_v8_e53_x5",
+    "label": "M62B44 (4.4-liter V8) E53 (X5)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m62b4444LiterV8E53X5WithSa8st",
+    "canonical_key": "m62b4444_liter_v8_e53_x5_with_sa8st",
+    "label": "M62B44 (4.4-liter V8) E53 (X5) with SA8ST",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m62b4444LiterV8E53X5WithSa988",
+    "canonical_key": "m62b4444_liter_v8_e53_x5_with_sa988",
+    "label": "M62B44 (4.4-liter V8) E53 (X5) with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m62b4646LiterV8E53X5",
+    "canonical_key": "m62b4646_liter_v8_e53_x5",
+    "label": "M62B46 (4.6-liter V8) E53 (X5)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m62b4646LiterV8E53X5WithSa8st",
+    "canonical_key": "m62b4646_liter_v8_e53_x5_with_sa8st",
+    "label": "M62B46 (4.6-liter V8) E53 (X5) with SA8ST",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m62b4646LiterV8E53X5WithSa988",
+    "canonical_key": "m62b4646_liter_v8_e53_x5_with_sa988",
+    "label": "M62B46 (4.6-liter V8) E53 (X5) with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m67d3939LiterV8Diesel",
+    "canonical_key": "m67d3939_liter_v8_diesel",
+    "label": "M67D39 (3.9-liter V8 diesel)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m67d3939LiterV8DieselFromModelYear1999",
+    "canonical_key": "m67d3939_liter_v8_diesel_from_model_year1999",
+    "label": "M67D39 (3.9-liter V8 diesel) from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m67d3939LiterV8DieselWithSa984",
+    "canonical_key": "m67d3939_liter_v8_diesel_with_sa984",
+    "label": "M67D39 (3.9-liter V8 diesel) with SA984",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m67d3939LiterV8DieselWithSa988",
+    "canonical_key": "m67d3939_liter_v8_diesel_with_sa988",
+    "label": "M67D39 (3.9-liter V8 diesel) with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m73b5454LiterV12",
+    "canonical_key": "m73b5454_liter_v12",
+    "label": "M73B54 (5.4-liter V12)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "m73b5454LiterV12E387SeriesFromModelYear1999",
+    "canonical_key": "m73b5454_liter_v12_e387_series_from_model_year1999",
+    "label": "M73B54 (5.4-liter V12) E38 (7 Series) from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "manualTransmission",
+    "canonical_key": "manual_transmission",
+    "label": "Manual transmission",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "miles",
+    "canonical_key": "miles",
+    "label": "Miles",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "milesPerGallonUnitedKingdom",
+    "canonical_key": "miles_per_gallon_united_kingdom",
+    "label": "Miles per gallon (United Kingdom)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "milesPerGallonUsa",
+    "canonical_key": "miles_per_gallon_usa",
+    "label": "Miles per gallon (USA)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "mph",
+    "canonical_key": "mph",
+    "label": "mph",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "n40b1616LiterL4N42b1818LiterL4N42b2020LiterL4N43b2020LiterL4N44b2020LiterL4",
+    "canonical_key": "n40b1616_liter_l4_n42b1818_liter_l4_n42b2020_liter_l4_n43b2020_liter_l4_n44b2020_liter_l4",
+    "label": "N40B16 (1.6-liter L4) / N42B18 (1.8-liter L4) / N42B20 (2.0-liter L4) / N43B20 (2.0-liter L4) / N44B20 (2.0-liter L4)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "n43b2020LiterL4AutomaticE395SeriesSedanFromModelYear1999",
+    "canonical_key": "n43b2020_liter_l4_automatic_e395_series_sedan_from_model_year1999",
+    "label": "N43B20 (2.0-liter L4) automatic E39 (5 Series) sedan from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "n43b2020LiterL4AutomaticE395SeriesTouringFromModelYear1999",
+    "canonical_key": "n43b2020_liter_l4_automatic_e395_series_touring_from_model_year1999",
+    "label": "N43B20 (2.0-liter L4) automatic E39 (5 Series) touring from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "n43b2020LiterL4ManualE395SeriesSedanFromModelYear1999",
+    "canonical_key": "n43b2020_liter_l4_manual_e395_series_sedan_from_model_year1999",
+    "label": "N43B20 (2.0-liter L4) manual E39 (5 Series) sedan from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "n43b2020LiterL4ManualE395SeriesTouringFromModelYear1999",
+    "canonical_key": "n43b2020_liter_l4_manual_e395_series_touring_from_model_year1999",
+    "label": "N43B20 (2.0-liter L4) manual E39 (5 Series) touring from model year 1999",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "n46b2020LL4",
+    "canonical_key": "n46b2020_ll4",
+    "label": "N46B20 (2.0 l L4)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "n52b3030LL6",
+    "canonical_key": "n52b3030_ll6",
+    "label": "N52B30 (3.0 l L6)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "n54b3030LL6",
+    "canonical_key": "n54b3030_ll6",
+    "label": "N54B30 (3.0 l L6)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "n62b4444LiterV8AutomaticE53X5N62b4848LiterV8AutomaticE53X5",
+    "canonical_key": "n62b4444_liter_v8_automatic_e53_x5_n62b4848_liter_v8_automatic_e53_x5",
+    "label": "N62B44 (4.4-liter V8) automatic E53 (X5) / N62B48 (4.8-liter V8) automatic E53 (X5)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "n62b4444LiterV8AutomaticE53X5WithSa8st",
+    "canonical_key": "n62b4444_liter_v8_automatic_e53_x5_with_sa8st",
+    "label": "N62B44 (4.4-liter V8) automatic E53 (X5) with SA8ST",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "n62b4444LiterV8AutomaticE53X5WithSa988",
+    "canonical_key": "n62b4444_liter_v8_automatic_e53_x5_with_sa988",
+    "label": "N62B44 (4.4-liter V8) automatic E53 (X5) with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "n62b4848LiterV8AutomaticE53X5WithSa8st",
+    "canonical_key": "n62b4848_liter_v8_automatic_e53_x5_with_sa8st",
+    "label": "N62B48 (4.8-liter V8) automatic E53 (X5) with SA8ST",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "n62b4848LiterV8AutomaticE53X5WithSa988",
+    "canonical_key": "n62b4848_liter_v8_automatic_e53_x5_with_sa988",
+    "label": "N62B48 (4.8-liter V8) automatic E53 (X5) with SA988",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "noVehicleCoding",
+    "canonical_key": "no_vehicle_coding",
+    "label": "No vehicle coding",
+    "domain": "configuration_state",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "normal",
+    "canonical_key": "normal",
+    "label": "Normal",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "notAssigned",
+    "canonical_key": "not_assigned",
+    "label": "Not assigned",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "notCoded",
+    "canonical_key": "not_coded",
+    "label": "Not coded",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "oceania",
+    "canonical_key": "oceania",
+    "label": "Oceania",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "onBoardMonitorFromSeptember1996",
+    "canonical_key": "on_board_monitor_from_september1996",
+    "label": "On-board monitor (from September 1996)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "onBoardMonitorUpToSeptember1996WithoutOnBoardMonitor",
+    "canonical_key": "on_board_monitor_up_to_september1996_without_on_board_monitor",
+    "label": "On-board monitor (up to September 1996) / Without on-board monitor",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "onlyWithRemoteControl",
+    "canonical_key": "only_with_remote_control",
+    "label": "Only with remote control",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "others",
+    "canonical_key": "others",
+    "label": "Others",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "percentage",
+    "canonical_key": "percentage",
+    "label": "Percentage",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "persianGulfStates",
+    "canonical_key": "persian_gulf_states",
+    "label": "Persian Gulf States",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "poundsPerSquareInch",
+    "canonical_key": "pounds_per_square_inch",
+    "label": "Pounds per square inch",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "present",
+    "canonical_key": "present",
+    "label": "Present",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "r50Mini",
+    "canonical_key": "r50_mini",
+    "label": "R50 (Mini)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "r52MiniConvertible",
+    "canonical_key": "r52_mini_convertible",
+    "label": "R52 (Mini Convertible)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "r53MiniCooperS",
+    "canonical_key": "r53_mini_cooper_s",
+    "label": "R53 (Mini Cooper S)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "rightHandDrive",
+    "canonical_key": "right_hand_drive",
+    "label": "Right-hand drive",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "roadster",
+    "canonical_key": "roadster",
+    "label": "Roadster",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "roadsterCoupe",
+    "canonical_key": "roadster_coupe",
+    "label": "Roadster coupe",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "rom",
+    "canonical_key": "rom",
+    "label": "ROM",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "sedan",
+    "canonical_key": "sedan",
+    "label": "Sedan",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "sequential",
+    "canonical_key": "sequential",
+    "label": "Sequential",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "short",
+    "canonical_key": "short",
+    "label": "Short",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "singleImpulse",
+    "canonical_key": "single_impulse",
+    "label": "Single impulse",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "small",
+    "canonical_key": "small",
+    "label": "Small",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "spanish",
+    "canonical_key": "spanish",
+    "label": "Spanish",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "sportSequentialGearboxSsg",
+    "canonical_key": "sport_sequential_gearbox_ssg",
+    "label": "Sport sequential gearbox (SSG)",
+    "domain": "configuration_state",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "steeringColumnSlector",
+    "canonical_key": "steering_column_slector",
+    "label": "Steering column slector",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "steptronic",
+    "canonical_key": "steptronic",
+    "label": "Steptronic",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "terminalRAccessory",
+    "canonical_key": "terminal_raccessory",
+    "label": "Terminal R (accessory)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "test",
+    "canonical_key": "test",
+    "label": "Test",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "time",
+    "canonical_key": "time",
+    "label": "Time",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "toGeneralModuleGm",
+    "canonical_key": "to_general_module_gm",
+    "label": "To general module (GM)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "toPeripheryModulePm",
+    "canonical_key": "to_periphery_module_pm",
+    "label": "To periphery module (PM)",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "touring",
+    "canonical_key": "touring",
+    "label": "Touring",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "touringS",
+    "canonical_key": "touring_s",
+    "label": "touring_s",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "tropicalHotCountry",
+    "canonical_key": "tropical_hot_country",
+    "label": "Tropical/hot country",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "twiceOpensDriverPowerWindow",
+    "canonical_key": "twice_opens_driver_power_window",
+    "label": "Twice opens driver power window",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "twiceUnlocksAllDoors",
+    "canonical_key": "twice_unlocks_all_doors",
+    "label": "Twice unlocks all doors",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "under",
+    "canonical_key": "under",
+    "label": "Under",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "unitedKingdom",
+    "canonical_key": "united_kingdom",
+    "label": "United Kingdom",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "usa",
+    "canonical_key": "usa",
+    "label": "USA",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "value00",
+    "canonical_key": "value00",
+    "label": "Value 00",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "value01",
+    "canonical_key": "value01",
+    "label": "Value 01",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "value02",
+    "canonical_key": "value02",
+    "label": "Value 02",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "value02Value05",
+    "canonical_key": "value02_value05",
+    "label": "Value 02 / Value 05",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "value03",
+    "canonical_key": "value03",
+    "label": "Value 03",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "value04",
+    "canonical_key": "value04",
+    "label": "Value 04",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "valueFf",
+    "canonical_key": "value_ff",
+    "label": "Value FF",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "withKeyAndRemoteControl",
+    "canonical_key": "with_key_and_remote_control",
+    "label": "With key and remote control",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "withPeriodicInspection",
+    "canonical_key": "with_periodic_inspection",
+    "label": "With periodic inspection",
+    "domain": "configuration_state",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "withSeatBeltContact",
+    "canonical_key": "with_seat_belt_contact",
+    "label": "With seat belt contact",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "withoutPeriodicInspection",
+    "canonical_key": "without_periodic_inspection",
+    "label": "Without periodic inspection",
+    "domain": "configuration_state",
+    "risk_level": "critical_protected",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  },
+  {
+    "raw_key": "withoutSeatBeltContact",
+    "canonical_key": "without_seat_belt_contact",
+    "label": "Without seat belt contact",
+    "domain": "configuration_state",
+    "risk_level": "read_only",
+    "safe_mode_allowed": false,
+    "source_file": "ConfigurationStates_EN.lng"
+  }
+]
